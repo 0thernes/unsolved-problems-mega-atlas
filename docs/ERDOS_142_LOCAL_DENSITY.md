@@ -455,7 +455,96 @@ Classified strictly into the repository's ten classes: `bug`, `error`, `issue`, 
 
 ---
 
-## 10. Statement of non-claims
+## 10. Appendix: the owner-supplied Google-AI dump, audited
+
+The owner supplied `Google AI Search Ideas.txt` (3,644 lines, 377 KB, 59 answer blocks) - a
+long AI research session on Problem #142. It was audited line by line against the
+certified registers of the companion atlas (`0thernes/erdos-142-atlas`) and against the
+local-density tables computed here. **It is a quarry, not an authority.** Two independent
+seats audited it (Neon 4, Wave 4; MCode, second pass); their rows are now registered as
+`FINDINGS` `NT01`-`NT12` and `MC14`-`MC22` in the atlas, and `BOUND_ZOO` `NTB01`-`NTB14`
+carries the resulting theorems.
+
+### 10.1 Twelve concrete errors in the dump
+
+| Row | Class | The dump says | The truth |
+|---|---|---|---|
+| NT01 | error | Behrend `2 sqrt 2 = 2.828` and EHPS `2.667` inside `exp(-c sqrt(ln N))` | base-2 vs natural-log units. Natural-log: Behrend `2 sqrt(2 ln 2) = 2.354820`, EHPS `2 sqrt(ln(24/7)) = 2.220039`, 555tery `2 sqrt(ln(250/73)) = 2.219010`. The bases differ by exactly `sqrt(ln 2) = 0.8325546111576977` |
+| NT02 | error | Cantor-to-Behrend crossover at `N = 4.7 x 10^22` | inflated by seven orders of magnitude; the exact integer is `N = 27^11 = 5.56 x 10^15` at `(d, m) = (11, 14)`, and `r_3(10^4343)` scales as `10^4247`, not `10^4227` |
+| NT03 | error | `r_3(100) = 30`; nobody knows `r_3(150)`; the wall is at `N = 123` | `r_3(100) = 27`, `r_3(123) = 32`, `r_3(150) = 35`, exact through `r_3(211) = 43`; the certified wall is at least 212 |
+| NT04 | error | the dimension-rounding wobble is `O(1)` and blocks a smooth formula | `g(d) = d ln 2 + 2 ln N / d` is already the total exponent; the rounding loss is `Theta(1/sqrt(ln N))` and vanishes |
+| NT05 | error | `L^p` balls fail because `d/dp (p/2) = 0` | that derivative is `1/2`; the real split at `p = 2` gives an invariant shell count `d M^2` for every fractional `p` in `(1, 2]` |
+| NT06 | gap | Raghavan 2026 proves `N exp(-c (log N)^(1/6))` cleanly | Raghavan carries a `loglog` loss; Kiral, 555tery and OpenAI 2026 are all missing from the dump |
+| NT07 | bug | the Klein-bottle violation at `N = 20` is `2(22) - (10+14) = 20 = 2(10)` | that repeats `a = b = 10` and never uses 20; the true triple is `(4, 14, 10)`, and the palindromic sets at `N = 30, 41` do **not** self-destruct (`r_3^KB(30) = 12`, `r_3^KB(41) = 16`) |
+| NT08 | error | assorted counts: `N = 10` has value 4 beside a five-element set; palindrome pairs sum to 41; `d! = exp(sqrt(log N) loglog N)` | 5; they sum to 40; Stirling gives the missing factor `1/2` |
+| NT09 | error | `142.lean` uses an existential quantifier over `f` | it defines `answer := sorry`, omits `3 <= k`, and carries a stale research-open tag |
+| NT10 | conflict | forcing or large-cardinal independence for the truth of the asymptotics | every such statement is arithmetical and therefore absolute by Shoenfield absoluteness |
+| NT11 | error | 3-AP-freeness is an OR of conjunctions | accepting a free set is a conjunction of 3-CNF clauses; the OR detects the complement language |
+| NT12 | blindspot | object #20 is completely unstudied | Davis, Entringer, Graham and Simmons (1977) already proved it |
+
+### 10.2 What the dump contributes that survives
+
+- The **formula-class problem** (the Lean loophole `f := r`) is stated correctly and is
+  already canonical in the atlas. The dump misses the diagonalization point: no countable
+  grammar captures every sequence, so the class is a choice, not a discovery.
+- Four **leads** survive as leads: the integer-dimension ripple (with NT04's corrected
+  vanishing rate), the optimal constant as an infinite-dimensional entropy programme, the
+  Gaussian-tilted / annulus digit search, and the Sum-of-Squares + local-window hybrid.
+  None is a result.
+- **Twenty-five 'unstudied objects'** are formalizable but not new, and 12 of them are
+  now settled: the holographic membrane is exactly `r_3^partial(N) = 4` for `N >= 5`;
+  simultaneous midpoint erosion collapses to `{0, N-1}` in one tick; the carryless XOR
+  variant is `Theta(N)`, not sub-exponential; the monotone-permutation variant is `N` for
+  every `k >= 3`; the parity-locked variant is `Theta(N)`; the braid and prime-complexity
+  variants are `o(N)`; the syndetic gap obeys `tau_min(N) >= N / (r_3(N) + 1)`; the
+  AM-GM variant is sandwiched between `(6/pi^2 - o(1)) r_3(floor(N/2))` and `r_3(N)`; the
+  Klein-bottle variant is sandwiched between `r_3(floor(N/2))` and `r_3(N)`; the disjoint
+  two-shell variant breaks exactly at the van der Waerden threshold `W(3,2) = 9`; and the
+  golden-ratio variant is trivially `N`. **The remaining 13 gaps are preserved.**
+
+### 10.3 The dump does not know this document's subject
+
+The transcript is entirely unaware of the bounded-difference local density function: no
+`56/177`, no `8/27`, no Roth escape, no `2.220039`, no D-flow. It therefore contributes
+nothing about the local object computed in Section 3, and nothing in it can be used as
+evidence for or against the tables above.
+
+### 10.4 The MCode independent second pass
+
+Nine further findings, each **executed** rather than read, are registered as `MC14`-`MC22`:
+
+- **MC14 (bug).** `SOURCES.md` carried two rows under each of `S41`-`S48`: eight
+  identifiers each meaning two different sources. `CLAIMS.md` ADL1-ADL3 and
+  `92_cross_model_dedup.md` XG1-C-181 both cite `S46`/`S47`/`S48` for the pre-existing
+  block. Fixed: the dump block is now `S49`-`S56`; 56 rows, 56 unique identifiers.
+- **MC15 (gap).** The dump's own digest and all seven generated white-paper formats
+  asserted a `FINDINGS` block `GA01`-`GA10` that had never existed.
+- **MC16 (gap).** Two portals announced in a commit message and in the dump's ideas file
+  were never written to `PORTALS.csv`.
+- **MC17 (conflict).** The base-2 / natural-log constant convention, with the exact
+  conversion factor and the cross-reading hazard: `2.667` against `2.219010` looks like a
+  20 percent gain where the real gain is `0.001`.
+- **MC18 (error).** `arXiv:2302.07211` is Bloom-Sisask on Kelley-Meka (2023), **not** the
+  EHPS paper (`arXiv:2406.12290`) whose 2.667 constant the dump attributes to it.
+- **MC19 (error).** The computational wall is at least `N = 212`, not 123.
+- **MC20 (conflict).** The dump uses *twin sets* for two different objects.
+- **MC21 (error).** The dump's `r_3(20)` witness contains the 3-AP `(2, 11, 20)`:
+  `2 + 20 = 22 = 2*11`. The value 9 is right; the witness is invalid. The other twelve
+  printed witnesses were re-checked and are all valid and match OEIS.
+- **MC22 (bug).** The Klein-bottle rule is *defined* as `(2N+2) - (a+c) = 2b` but
+  *computed* with `2(N+2)` - 44 instead of 42 at `N = 20`. Under the correct constant the
+  witness is still invalid, but through `(2, 10, 20)`, `(4, 14, 10)`, `(5, 13, 11)`,
+  `(1, 14, 13)` and `(14, 4, 20)`.
+
+### 10.5 What this appendix does not claim
+
+It does not improve any bound, does not add a claim to the register in Section 9, and does
+not assert that the dump's surviving leads are theorems. It records that a second and
+third audit of the same document were performed, that their results are now in the
+registers rather than in prose, and that the 25 'unstudied objects' are 12 settled and
+13 still open - not 25 new open problems.
+
+## 11. Statement of non-claims
 
 This document explicitly does **not** claim:
 

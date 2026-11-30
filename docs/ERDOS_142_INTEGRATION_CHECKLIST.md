@@ -108,6 +108,24 @@ Plateaus, now exact rather than suspected: `alpha_{3,.}` is constant on `D in [4
 4. **Extend the bounded-period sweep beyond `p <= 40` - DONE, and the extension was then shown to be vacuous.** `mcode_roth_escape.py` computes the cyclic Roth function `cap_3(Z_p)` exactly by integer programming (59 periods) and answers a sharper question than the one proposed. The answer: a bounded-period sweep is a **lower-bound device**, so for any cutoff whose exact value is already certified - which is every `D <= 16` - widening the sweep is mathematically incapable of changing the recorded optimum. What does characterise the cutoff is the **minimal realising period** of the certified extremizer: `3, 3, 4, 9, 9, 9, 9, 9, 10, 11, 12, 177, 19, 19, 19, 19` for `D = 1..16`. At `D = 12` the period jumps to **177** and `D = 12` is the **unique** cutoff whose extremizer is not a genuine progression-free set (see the Roth-escape table in the white paper). The sweep was therefore not pushed past period 60, and the reason is recorded in the white paper rather than hidden.
 5. **Seek external review - DONE.** A GitHub issue was opened on this repository under the *Academic & Formal-Verification Review* template (finding class `concern`), listing the five claims most worth attacking - the cyclic-cap reformulation (Theorem 1), the certified sandwich (Theorem 2), the Roth-escape observation, the `2/3363` gap, and the explicit non-claim that no bound on `r_k(N)` is improved - together with the primary citations and the single re-verification command.
 
+6. **Audit the owner-supplied Google-AI dump and register the result - DONE.** The owner's
+   `Google AI Search Ideas.txt` (3,644 lines, 59 answer blocks) was audited line by line by
+   two seats. Neon 4's Wave 4 audit (12 errors `T01`-`T12`, 12 Lean 4.35.0 theorems, 314 exact
+   Rust records) and the MCode second pass (`MC14`-`MC22`) are now **registered** rather than
+   left in prose: `FINDINGS` `NT01`-`NT12` and `MC14`-`MC22`, `BOUND_ZOO` `NTB01`-`NTB14` in
+   `0thernes/erdos-142-atlas`, and Section 10 of the white paper. The dump's 25 'unstudied
+   objects' are **12 resolved or sandwiched and 13 still open**, not 25 new problems. Three
+   defects were fixed in the process: a source-identifier collision (`S41`-`S48` each named two
+   different sources), a dangling `GA01`-`GA10` register claimed by the digest and by all seven
+   generated white-paper formats, and 28 portals that had been announced but never written.
+   The decisive arithmetic is recorded: the dump's `2.828`/`2.667` are **base-2** coefficients
+   and the atlas's `2.3548`/`2.220039`/`2.219010` are **natural-log** ones, differing by exactly
+   `sqrt(ln 2) = 0.8325546111576977`; `arXiv:2302.07211` is Bloom-Sisask on Kelley-Meka (2023),
+   not the EHPS paper `arXiv:2406.12290`; the certified computational wall is at least `N = 212`,
+   not 123; and the dump's `r_3(20)` witness contains the 3-AP `(2, 11, 20)`. The white paper's
+   own subject is **absent from the dump**, which therefore contributes nothing about the local
+   density function.
+
 ## 8. Falsification conditions
 
 The white paper's claims are false if any of the following occurs:
