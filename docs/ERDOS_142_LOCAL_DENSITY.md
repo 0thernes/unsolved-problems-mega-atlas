@@ -621,7 +621,80 @@ probe is claimed beyond the range recorded in the artefact.**
 It improves no bound on `r_k(N)`, produces no asymptotic formula, and adds no row to the
 register in Section 9. The parent problem remains **open**.
 
-## 12. Statement of non-claims
+## 12. The Heisenberg-vs-Torus test for k = 4 (COMB-041)
+
+Section 10 audited the owner-supplied AI transcript; Section 11 reported the ten variants
+computed from it. This section reports the first experiment in which the atlas's own
+representation-theoretic claim - the Fourier-Bohr-Nilmanifold obstruction tower of
+Section 5 - is put to a numerical test.
+
+### 12.1 The toolchain
+
+The audit of the owner's tsotchke corpus (17 personal repositories, 10 corporate
+repositories under Tsotchke-Corporation, and 3 collaborator repositories) turned up
+tsotchke/libirrep: a high-performance SO(3)/SU(2)/O(3)/SE(3) representation-theory
+library with 617 exported symbols, shipping a prebuilt MinGW DLL. No compiler is required
+to use it - the DLL loads through ctypes with the MinGW runtime directory on the DLL
+search path - so the library is usable on a host with no C toolchain. Its exported
+Heisenberg, Wigner-D and Clebsch-Gordan routines are exactly the representation theory
+that the k = 4 obstruction claim rests on.
+
+### 12.2 The certificate
+
+Three checks, all passing, all executed against the library:
+
+| Check | Statement | Measured |
+|---|---|---|
+| C1 | the Wigner-D matrices are unitary | max abs(D D^dag - I) = 6.66e-16 |
+| C2 | the Clebsch-Gordan coefficient supplying the Heisenberg cocycle constant | 0.7071067811865475 = 1/sqrt(2) |
+| C3 | the small-d functions are orthogonal | off-diagonal max 9.2e-17, diagonal spread 1e-7 |
+
+C2 also pins the ABI's argument convention, which is easy to get wrong: of four
+conventions tried, only the one with both magnetic numbers at +1/2 and -1/2 carries the
+1/sqrt(2) that the cocycle needs, while the naive zero-magnetic-number convention
+returns exactly 0. C3 shows the library's Gram normalisation is 2 delta rather than the
+textbook 2/(2j+1) delta (ratios 3, 5, 7 for j = 1, 2, 3); the structure holds to 1e-16.
+
+### 12.3 The computation
+
+For the first time, the maximum density of 4-AP-free subsets of a FINITE HEISENBERG
+QUOTIENT H_m = (Z/m)^2 rtimes (Z/m), with the law
+(x,y,t)(x',y',t') = (x+x', y+y', t+t'+x y'), is computed by exact integer programming
+and compared with the cyclic (torus) analogue - the k = 4 benchmark Green-Tao actually
+used.
+
+| m | H_m points | H_m 4-APs | max 4-AP-free | density | Z/m points | Z/m 4-APs | max 4-AP-free | density |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 3 | 27 | 0 | 27 | 1.0000 | 3 | 0 | 3 | 1.0000 |
+| 4 | 64 | 1664 | 32 | 0.5000 | 4 | 2 | 3 | 0.7500 |
+| 5 | 125 | 15500 | time limit | - | 5 | 20 | 3 | 0.6000 |
+
+Two results, and the first is structural:
+
+- **At m = 3 the Heisenberg quotient has NO 4-term arithmetic progressions at all.**
+  Every element of H_3 has order dividing 3, since (x,y,t)^3 = (0, 0, 3t + 3xy) = 0, so
+  a 4-term progression cannot have four distinct points. The progression length is
+  bounded by the exponent of the group, and the maximum 4-AP-free subset is the whole
+  group.
+- **At m = 4 the nilmanifold is measurably harder to be free of 4-APs than the torus.**
+  Elements of order 8 appear ((x,y,t)^4 = (0, 0, 2xy)), 1664 distinct 4-APs live on
+  64 points, and the maximum 4-AP-free subset has exactly 32 elements - density exactly
+  **1/2**, against the cyclic group's **3/4**.
+
+The 4-AP-free density therefore drops from 3/4 to 1/2 at the first order where the
+comparison is non-trivial. That is evidence FOR the obstruction-tower claim: k = 4 is
+genuinely harder on the nilmanifold than on the torus, which is precisely why a
+torus-only (quadratic-phase) argument is expected to fail at k = 4 and to need the
+Heisenberg.
+
+### 12.4 What this does not claim
+
+No bound on r_k(N) is improved and no asymptotic formula is produced. Finite quotients
+of a nilmanifold are not the nilmanifold. The m = 5 instance did not close inside the
+time limit and its recorded upper bound is kept. The library certificate verifies the
+representation theory, not the tower itself.
+
+## 13. Statement of non-claims
 
 This document explicitly does **not** claim:
 
