@@ -40,12 +40,12 @@ abstract: >-
   witnesses and AdversarialTests refutations), kernel-checked by Lean, with the 9
   Palomar comparator targets also accepted by six kernel checks across five distinct
   implementations; no Lean statement refers to the atlas data or its graph. Also
-  included: an 11-page AMS-LaTeX white paper (15/15 title-verified citations),
+  included: an 12-page AMS-LaTeX white paper (15/15 title-verified citations),
   automated daily sync of 16 public open-problem trackers & all live Left to Solve fronts
   (26 fronts / 62,790 targets as of Nov 27, 2026), offline SQLite FTS5 hybrid search
   (100.0% MRR@5 on 25 benchmark queries), a 13-tool stdio MCP server (incl. 62,790-target
   daily Left to Solve mirror & 291-problem crosswalk), offline sovereign target radar,
-  3 finite Track B probes (LOG-002, NT-005, COMB-002), a rubric sensitivity diff tool,
+  4 finite Track B probes (LOG-002, NT-005, COMB-002, COMB-039), a rubric sensitivity diff tool,
   14/14 mutation testing, structurally verified DigiCert RFC 3161 and Bitcoin OTS v1
   timestamps, and an AutoResearch evaluation harness (AQS = 98.35). Zero (0/2,000)
   problems are claimed solved.

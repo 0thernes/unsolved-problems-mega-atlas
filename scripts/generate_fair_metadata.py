@@ -119,7 +119,7 @@ def build_croissant(df_cols: list[str], total_problems: int, total_edges: int) -
             "across 8 Macro-Pillars, 28 Superdomains, 8 Physical/Formal Substrates, and 7 Abstraction Layers, "
             f"wired into a {total_edges:,}-edge knowledge graph that Python/NetworkX audits as biconnected (0 articulation points, 0 dangling links), "
             "with 0thernes CSS & Titan Index rankings, gradients & margins, per-record epistemic verification flags, Nov 27, 2026 "
-            f"AI proof-claim audit & automated daily sync across 16 global registries + all 26 live Left to Solve fronts (lefttosolve.com/programs, 62,790-target local mirror, 291 crosswalk matches), sovereign formal-conjectures target radar, Hybrid RAG (100% MRR@5 on 25 benchmark queries), 13-tool MCP server, 14/14 mutation audit, 3 finite Track B probes (LOG-002, NT-005, COMB-002), "
+            f"AI proof-claim audit & automated daily sync across 16 global registries + all 26 live Left to Solve fronts (lefttosolve.com/programs, 62,790-target local mirror, 291 crosswalk matches), sovereign formal-conjectures target radar, Hybrid RAG (100% MRR@5 on 25 benchmark queries), 13-tool MCP server, 14/14 mutation audit, 4 finite Track B probes (LOG-002, NT-005, COMB-002, COMB-039), "
             f"AutoResearch harness, and {lean_n} audited zero-Mathlib Lean 4.35.0 software-model invariant theorems "
             f"(kernel-checked by Lean; 9 Palomar comparator targets accepted by six kernel checks across five distinct implementations). None of the {total_problems:,} problems is solved by this work."
         ),
@@ -216,7 +216,7 @@ def build_ro_crate(total_problems: int, total_edges: int) -> dict:
         ("outputs/MegaAtlas_Unsolved_Problems_V2.json.gz", "application/gzip", "Deterministic gzipped complete JSON dataset & knowledge graph"),
         ("outputs/MegaAtlas_Unsolved_Problems_V2.xlsx", "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet", "16-sheet live-formula Excel workbook (incl. LeftToSolve_Programs)"),
         ("outputs/MegaAtlas_Interactive_Dashboard_V2.html", "text/html", "WCAG 2.2 AA interactive web atlas (<4 MB, auto-hydrates daily registry JSON)"),
-        ("dist/Donahue_2026_unsolved_problems_mega_atlas.pdf", "application/pdf", "11-page AMS-LaTeX white paper (Tectonic, 0 overfull hboxes)"),
+        ("dist/Donahue_2026_unsolved_problems_mega_atlas.pdf", "application/pdf", "12-page AMS-LaTeX white paper (Tectonic, 0 overfull hboxes)"),
         ("dist/arxiv_submission.tar.gz", "application/gzip", "Deterministic clean-room arXiv source tarball"),
         ("blueprint/index.html", "text/html", "Interactive Lean 4.35.0 Proof Blueprint SVG DAG"),
         ("docs/WHITE_PAPER.md", "text/markdown", "Build White Paper & Archival Dossier (0TH-BUILD-007)"),
@@ -235,6 +235,8 @@ def build_ro_crate(total_problems: int, total_edges: int) -> dict:
         ("research/runs/LOG-002_antihydra_pilot/RESULTS.json", "application/json", "Track B finite exact probe: LOG-002 Antihydra recurrence"),
         ("research/runs/NT-005_collatz_parity_pilot/RESULTS.json", "application/json", "Track B finite exact probe: NT-005 Collatz sweep & Terras bijection"),
         ("research/runs/COMB-002_ramsey_witness_pilot/RESULTS.json", "application/json", "Track B finite exact probe: COMB-002 constructive Ramsey lower-bound witnesses"),
+        ("research/runs/COMB-039_erdos142_local_density/RESULTS.json", "application/json", "Track B finite exact probe: COMB-039 Erdos #142 bounded-difference local density function"),
+        ("docs/ERDOS_142_LOCAL_DENSITY.md", "text/markdown", "Academic white paper: Erdos #142 local density function, certified witnesses, findings register"),
         ("autoresearch/program.md", "text/markdown", "Karpathy-style autonomous research instruction manual"),
         ("autoresearch/evaluate.py", "text/x-python", "Immutable AutoResearch evaluation oracle"),
         ("autoresearch/results.tsv", "text/tab-separated-values", "Empirical AutoResearch experiment audit trail"),
@@ -257,7 +259,7 @@ def build_ro_crate(total_problems: int, total_edges: int) -> dict:
             "description": (
                 f"Unified cross-disciplinary open-problem atlas ({total_problems:,} problems, 8 Macro-Pillars, 28 Superdomains, "
                 f"8 Substrates, 7 Abstraction Layers, {total_edges:,} edges audited biconnected in Python/NetworkX, {lean_n} audited Lean 4.35.0 software-model theorems "
-                "(9 Palomar targets accepted by 6 kernel checks across 5 distinct implementations), 11-page AMS-LaTeX white paper, SQLite FTS5 Hybrid RAG, 13-tool MCP server, 14/14 mutation audit, daily 16-registry & 26-front Left to Solve sync (62,790-target mirror, 291 crosswalk matches), sovereign target radar, 3 finite Track B probes, and AutoResearch harness). "
+                "(9 Palomar targets accepted by 6 kernel checks across 5 distinct implementations), 12-page AMS-LaTeX white paper, SQLite FTS5 Hybrid RAG, 13-tool MCP server, 14/14 mutation audit, daily 16-registry & 26-front Left to Solve sync (62,790-target mirror, 291 crosswalk matches), sovereign target radar, 3 finite Track B probes, and AutoResearch harness). "
                 f"0/{total_problems:,} solved by this work."
             ),
             "url": PAGES_URL,
@@ -322,6 +324,7 @@ def write_data_manifest() -> None:
         "../research/runs/LOG-002_antihydra_pilot/RESULTS.json",
         "../research/runs/NT-005_collatz_parity_pilot/RESULTS.json",
         "../research/runs/COMB-002_ramsey_witness_pilot/RESULTS.json",
+        "../research/runs/COMB-039_erdos142_local_density/RESULTS.json",
     ]
     lines = []
     for rel in rels:

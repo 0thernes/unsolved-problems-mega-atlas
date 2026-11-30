@@ -17,7 +17,7 @@
       "name": "Unsolved Problems Mega-Atlas (V2.11.0)",
       "version": "2.11.0",
       "datePublished": "2026-11-27",
-      "description": "Unified cross-disciplinary open-problem atlas (2,000 problems, 8 Macro-Pillars, 28 Superdomains, 8 Substrates, 7 Abstraction Layers, 6,108 edges audited biconnected in Python/NetworkX, 103 audited Lean 4.35.0 software-model theorems (9 Palomar targets accepted by 6 kernel checks across 5 distinct implementations), 11-page AMS-LaTeX white paper, SQLite FTS5 Hybrid RAG, 13-tool MCP server, 14/14 mutation audit, daily 16-registry & 26-front Left to Solve sync (62,790-target mirror, 291 crosswalk matches), sovereign target radar, 3 finite Track B probes, and AutoResearch harness). 0/2,000 solved by this work.",
+      "description": "Unified cross-disciplinary open-problem atlas (2,000 problems, 8 Macro-Pillars, 28 Superdomains, 8 Substrates, 7 Abstraction Layers, 6,108 edges audited biconnected in Python/NetworkX, 103 audited Lean 4.35.0 software-model theorems (9 Palomar targets accepted by 6 kernel checks across 5 distinct implementations), 12-page AMS-LaTeX white paper, SQLite FTS5 Hybrid RAG, 13-tool MCP server, 14/14 mutation audit, daily 16-registry & 26-front Left to Solve sync (62,790-target mirror, 291 crosswalk matches), sovereign target radar, 3 finite Track B probes, and AutoResearch harness). 0/2,000 solved by this work.",
       "url": "https://0thernes.github.io/unsolved-problems-mega-atlas/",
       "identifier": "https://github.com/0thernes/unsolved-problems-mega-atlas",
       "license": {
@@ -101,6 +101,12 @@
         },
         {
           "@id": "research/runs/COMB-002_ramsey_witness_pilot/RESULTS.json"
+        },
+        {
+          "@id": "research/runs/COMB-039_erdos142_local_density/RESULTS.json"
+        },
+        {
+          "@id": "docs/ERDOS_142_LOCAL_DENSITY.md"
         },
         {
           "@id": "autoresearch/program.md"
@@ -191,10 +197,10 @@
       "@id": "dist/Donahue_2026_unsolved_problems_mega_atlas.pdf",
       "@type": "File",
       "name": "Donahue_2026_unsolved_problems_mega_atlas.pdf",
-      "description": "11-page AMS-LaTeX white paper (Tectonic, 0 overfull hboxes)",
+      "description": "12-page AMS-LaTeX white paper (Tectonic, 0 overfull hboxes)",
       "encodingFormat": "application/pdf",
-      "sha256": "e629384197fdd6f52a7452e8d325370f0e00f3e9ca346b279f784ece5c1a6833",
-      "contentSize": 745757
+      "sha256": "01e846223fd920cee285dafeb5b48825b5697278378ab86ba28add9daa6db494",
+      "contentSize": 750963
     },
     {
       "@id": "dist/arxiv_submission.tar.gz",
@@ -202,8 +208,8 @@
       "name": "arxiv_submission.tar.gz",
       "description": "Deterministic clean-room arXiv source tarball",
       "encodingFormat": "application/gzip",
-      "sha256": "a05b238935261902c960dd26235706ddc4db05dad33e9a17f11a0f90a78710c9",
-      "contentSize": 547069
+      "sha256": "1637f0a8e1fe8bf581c05dc4c4e6746dc371fbc2a5bb64092815ce7b7a1adc80",
+      "contentSize": 547535
     },
     {
       "@id": "blueprint/index.html",
@@ -220,7 +226,7 @@
       "name": "WHITE_PAPER.md",
       "description": "Build White Paper & Archival Dossier (0TH-BUILD-007)",
       "encodingFormat": "text/markdown",
-      "sha256": "6ee8f04585bebdb6bd1ef256c8f7aa476f4372763d5a4f82d91276ff47ea6c63",
+      "sha256": "727ffe54c8dc821cb9c637a037d8d1959769e9aed836f3573764bdba4089864e",
       "contentSize": 18744
     },
     {
@@ -229,7 +235,7 @@
       "name": "DATASHEET.md",
       "description": "Gebru et al. Datasheet for Datasets",
       "encodingFormat": "text/markdown",
-      "sha256": "24d1829f997d4201984da778885edf5e9c67aa2c0ea074a307c03c38d828fdee",
+      "sha256": "3bff6ae5344452872c6c1989dca549706bf7a4002287e879d03f14987440954d",
       "contentSize": 8552
     },
     {
@@ -247,8 +253,8 @@
       "name": "CLAIMS.md",
       "description": "Falsifiable Claims Ledger (C1-C10)",
       "encodingFormat": "text/markdown",
-      "sha256": "1a12f8714eb6455b96720d0e2de97a56eee5f5bd08f75662cd75509cd758897b",
-      "contentSize": 8692
+      "sha256": "761aac197f4f7999158c8f2fb856dd2d6b2e1ea2a0e3a9b4b0d22407f2accad2",
+      "contentSize": 10602
     },
     {
       "@id": "RANKING.md",
@@ -349,6 +355,24 @@
       "encodingFormat": "application/json",
       "sha256": "15093d399f33e0a87743047ae39b327fd7bbe31cb8d5d27ca1dee3f2ac27e5ea",
       "contentSize": 4325
+    },
+    {
+      "@id": "research/runs/COMB-039_erdos142_local_density/RESULTS.json",
+      "@type": "File",
+      "name": "RESULTS.json",
+      "description": "Track B finite exact probe: COMB-039 Erdos #142 bounded-difference local density function",
+      "encodingFormat": "application/json",
+      "sha256": "9eb92c74eb045b64f463a2f176364a4972cf3eabd0f66122c514ed253d6690fb",
+      "contentSize": 9113
+    },
+    {
+      "@id": "docs/ERDOS_142_LOCAL_DENSITY.md",
+      "@type": "File",
+      "name": "ERDOS_142_LOCAL_DENSITY.md",
+      "description": "Academic white paper: Erdos #142 local density function, certified witnesses, findings register",
+      "encodingFormat": "text/markdown",
+      "sha256": "796defaf30592ad3c3ce1fad2e5ca430562c46221a6e4b0f7b6407b5e655816c",
+      "contentSize": 42016
     },
     {
       "@id": "autoresearch/program.md",

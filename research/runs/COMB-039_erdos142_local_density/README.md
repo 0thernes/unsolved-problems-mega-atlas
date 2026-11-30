@@ -50,6 +50,30 @@
    **polynomial** progression of degree at most `D` - a different object from this probe's
    `alpha_{k,D}`. The two coincide only at `D = 1`. This probe reserves `alpha_{k,D}`.
 
+## The Roth-escape probe
+
+`mcode_roth_escape.py` asks whether the bounded-difference extremizers escape the Roth
+regime, i.e. whether they are genuinely free of 3-term progressions or merely free of the
+ones with small difference.
+
+- **Result:** for every cutoff `1 <= D <= 16` except `D = 12`, the certified extremizer is a
+  genuine progression-free set (its first progression difference equals its period) and its
+  density is exactly `cap_3(Z_p)/p` at the optimal period.
+- **`D = 12` is the unique Roth-escaping cutoff.** Its extremizer has 56 residues in `Z_177`
+  and *contains* a 3-term progression of common difference 13; the best fully
+  progression-free density at any period `p >= 13` is `cap_3(Z_19)/19 = 6/19`. The margin is
+  exactly `56/177 - 6/19 = 2/3363`, the same number Proposition 5 measures.
+- **Structural facts used:** (F1) if `D >= floor((p-1)/2)` then `cap_D(Z_p) = cap_3(Z_p)`; for
+  **even** `p` the degenerate difference `d = p/2` must be included, since an arithmetic
+  progression of common difference `p/2` is the genuine integer progression `x, x+p/2, x+p`.
+  Omitting it over-counts the cap (it reported `cap_3(Z_14) = 6` where the truth is `4`).
+- **Limit:** the comparison is exact for periods `p <= 60` (and `p = 177` where the solver
+  resolves it); the tail beyond that is not closed here.
+
+```bash
+python research/runs/COMB-039_erdos142_local_density/mcode_roth_escape.py
+```
+
 ## Verification architecture
 
 Three mutually independent routes plus two independent certificate checks:

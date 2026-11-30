@@ -362,12 +362,12 @@ def test_legal_identity_cure_no_fake_llc_in_code_or_metadata():
 
 
 def test_b07_regression_claims_md_and_paper_tex_id_parity():
-    """Ensure CLAIMS.md and paper/main.tex Table 1 declare the exact same C1..C10 claim IDs."""
+    """Ensure CLAIMS.md and paper/main.tex Table 1 declare the exact same C1..C11 claim IDs."""
     claims_txt = (ROOT / "CLAIMS.md").read_text(encoding="utf-8")
     tex_txt = (ROOT / "paper" / "main.tex").read_text(encoding="utf-8")
     md_ids = re.findall(r"^\|\s*\*\*(C\d+)\*\*\s*\|", claims_txt, flags=re.M)
     tex_ids = re.findall(r"^(C\d+)\s*&\s*\\tag", tex_txt, flags=re.M)
-    assert md_ids == [f"C{i}" for i in range(1, 11)]
+    assert md_ids == [f"C{i}" for i in range(1, 12)]
     assert tex_ids == md_ids, f"Claim ID drift: CLAIMS.md={md_ids} vs paper/main.tex={tex_ids}"
 
 

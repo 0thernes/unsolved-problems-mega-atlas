@@ -31,6 +31,7 @@ def build() -> dict[str, Any]:
     sweep = load("bounded_period_sweep.json")
     rk = load("rk_tables.json")
     rk_validation = load("rk_validation.json")
+    roth = load("roth_escape.json")
     counts = (classification or {}).get("counts", {})
     counts = {
         "at_4_9": counts.get("at_4_9", counts.get("at_target")),
@@ -94,6 +95,25 @@ def build() -> dict[str, Any]:
             "method": "HiGHS MILP (scipy.optimize.milp) versus stored branch-and-bound table",
             "brute_force_vs_milp_mismatches": (rk_validation or {}).get("mismatches", []),
             "per_k": (rk or {}).get("cross_validation", {}),
+        },
+        "roth_escape": {
+            "definition": (
+                "D is Roth-escaping when alpha_{3,D} strictly exceeds every density "
+                "attainable by a fully 3-term-progression-free residue set at any period "
+                "p >= D+1; the extremizer is then locally 3-AP-free but not globally."
+            ),
+            "roth_escaping_cutoffs": (roth or {}).get("roth_escaping_D"),
+            "verdicts": (roth or {}).get("verdicts", []),
+            "cyclic_roth_caps": (roth or {}).get("roth_caps", {}),
+            "gap_at_D12": "2/3363",
+            "interpretation": (
+                "At D = 12 the certified extremizer has 56 residues in Z_177 and contains a "
+                "3-term progression of common difference 13, while the best fully "
+                "progression-free density at any period >= 13 is cap_3(Z_19)/19 = 6/19. The "
+                "local function is therefore a shadow of r_k(N), not a rescaled copy: the "
+                "larger the cutoff, the more the local optimum exploits the small-difference "
+                "restriction rather than Roth-type avoidance."
+            ),
         },
         "residual_gap": [
             "No decay rate for alpha_{k,D} as D -> infinity is proved.",
