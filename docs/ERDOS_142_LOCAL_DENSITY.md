@@ -544,7 +544,84 @@ third audit of the same document were performed, that their results are now in t
 registers rather than in prose, and that the 25 'unstudied objects' are 12 settled and
 13 still open - not 25 new open problems.
 
-## 11. Statement of non-claims
+## 11. Ten exact variants of the extremal object, computed to settle the quarry
+
+Section 10 audited the owner-supplied AI transcript. That audit also produced a
+computable agenda, and this section reports what was actually computed for it: probe
+`COMB-040` in `research/runs/COMB-040_erdos142_variants/`, which computes **ten
+well-defined finite variants** of the progression-free object exactly, for small `N`,
+each by **two independent routes** that are cross-checked against each other, and settles
+**three numerical claims** the transcript made.
+
+| Quantity | Result |
+|---|---|
+| series computed | 21 (ten variants, several parameterised) |
+| instances checked | 504 |
+| disagreements between the two methods | **0** |
+| witness failures | **0** |
+| claim verdicts | CLAIM-1 **PARTIAL**, CLAIM-2 **TRUE**, CLAIM-3 **TRUE** |
+
+### 11.1 The two methods
+
+Method A is a pure-Python bitmask branch and bound over the forbidden 3-uniform
+hypergraph, with greedy seeding and admissible popcount bounds - the same device family as
+the prior art in `COMB-039`. Method B is a HiGHS integer programme through
+`scipy.optimize.milp`, but with a *different mathematical formulation per variant*:
+consecutive-pair indicators for the gap variant, a sliding-window row for the bounded-gap
+variant, a shared colour variable for the twin variant, support variables for the saturated
+set, residue indicators for the modular variant, and residue enumeration against the
+programme for that last one. The two routes share no code, and every witness is re-checked
+by a checker written from the definition of its variant rather than from the solver.
+
+### 11.2 The three claims, settled
+
+- **CLAIM-2 is TRUE.** The standard table `r_3(N)` for `N = 1..19` is reproduced exactly,
+  and agrees with the repository's own prior art `rk_tables.json` from `COMB-039` over the
+  overlapping range.
+- **CLAIM-3 is TRUE.** The transcript claims that the palindromic optimal sets at `N = 30`
+  and `N = 41` *self-destruct* under Klein-bottle wrapping. They do not: `r_3^KB(30) = 12`
+  and `r_3^KB(41) = 16`, and the canonical Cantor crystal survives the twist intact.
+- **CLAIM-1 is PARTIAL, and the distinction is the whole point.** The Klein-bottle value
+  `r_3^KB(20) = 8` against `r_3(20) = 9` is **right**, and `r_3^KB(N) = r_3(N)` for every
+  `N = 1..19` holds. But the transcript's *witness* for `r_3(20)`,
+  `{1, 2, 4, 5, 10, 11, 13, 14, 20}`, is **not 3-AP-free**: it contains `(2, 11, 20)`, since
+  `2 + 20 = 22 = 2*11`. Its *explanation* is also wrong twice over - the rule is defined as
+  `(2N+2) - (a+c) = 2b` but computed with `2(N+2)`, i.e. 44 instead of 42 at `N = 20`, and
+  the triple it names, `(10, 14, 20)`, is degenerate because its midpoint is an endpoint. The
+  six genuine reflection progressions inside that witness are `(1, 14, 13)`, `(2, 13, 14)`,
+  `(2, 10, 20)`, `(4, 14, 10)`, `(5, 13, 11)` and `(14, 4, 20)`. The claim also labels a
+  19-number list as the range `N = 1..22`, so it is three entries short, and the three
+  missing values are all 8.
+
+### 11.3 What the variants are, and one of them is redundant
+
+The ten variants are the erosion process, the gap-sequence constraint, the bounded-gap
+constraint, the carryless-XOR constraint, disjoint twin sets, maximal against saturated sets,
+the parity-locked constraint, the modular constraint, the Klein-bottle twist, and the
+AM-GM hybrid. One of the transcript's constructions turns out to be **redundant**: 3-AP
+freeness already forces `a` and `c` to share a parity, so the parity of the midpoint is
+never free, and the 'additional' prohibition adds nothing. The variant therefore reduces to
+3-AP-free sets with equally many even and odd elements.
+
+Three of the ten share their object with the transcript's own published sequences - the
+Klein-bottle, carryless-XOR and AM-GM variants - and all three agree with it on **every**
+overlapping value, with **0 disagreements**. The transcript's remaining three published
+sequences are not recomputed here and are not claimed to be.
+
+### 11.4 The limits of this computation
+
+The committed artefact is the `--quick` sweep: every series is computed for `N = 1..24`.
+The `--all` sweep was started but did not finish inside the session, because the HiGHS
+route for `r_3(N)` beyond `N = 24` is the known bottleneck - the prior art in `COMB-039`
+already records that the `N = 60` solve exceeds a 120 s time limit. **No number in this
+probe is claimed beyond the range recorded in the artefact.**
+
+### 11.5 What this section does not claim
+
+It improves no bound on `r_k(N)`, produces no asymptotic formula, and adds no row to the
+register in Section 9. The parent problem remains **open**.
+
+## 12. Statement of non-claims
 
 This document explicitly does **not** claim:
 
