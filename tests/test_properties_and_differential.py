@@ -827,6 +827,58 @@ def test_b07_regression_track_b_ramsey_witnesses_reproducible():
     assert not rp.has_clique_full(rp.complement_adj(c24), 5)
 
 
+def test_b07_regression_track_b_erdos142_local_density_reproducible():
+    """Verify Track B COMB-039 Erdos #142 local-density probe RESULTS.json and live re-check."""
+    res_path = ROOT / "research" / "runs" / "COMB-039_erdos142_local_density" / "RESULTS.json"
+    assert res_path.exists()
+    data = json.loads(res_path.read_text(encoding="utf-8"))
+    assert data["problem_id"] == "COMB-039"
+    assert "OPEN" in data["epistemic_status"]
+    assert len(data["sha256_canonical_json"]) == 64
+
+    new_vals = data["new_values_beyond_previous_range"]
+    assert new_vals["k=3,D=14"] == "6/19"
+    assert new_vals["k=3,D=15"] == "6/19"
+    assert new_vals["k=3,D=16"] == "6/19"
+    assert new_vals["k=4,D=7"] == "6/11"
+    assert new_vals["k=4,D=8"] == "6/11"
+    assert new_vals["k=5,D=6"] == "11/17"
+
+    fam = data["family_classification"]
+    assert fam["families_at_exactly_4_9"] == 54
+    assert fam["families_above_4_9"] == 202
+    assert fam["families_below_4_9"] == 0
+    assert len(fam["minimal_families_attaining_4_9"]) == 13
+    assert len(fam["maximal_families_above_4_9"]) == 19
+    assert fam["agrees_with_stored_lists"] == {"minimal": True, "maximal": True}
+    assert len(data["witness_tightness_audit"]) == 3
+
+    gap = data["bounded_period_methodology_gap"]
+    assert gap["exact_alpha_at_D12"] == "56/177"
+    assert gap["best_bounded_period_density_at_D12"] == "6/19"
+    assert gap["gap_exact_fraction"] == "2/3363"
+    assert gap["optimal_period_required"] == 177
+
+    rk = data["rk_cross_validation"]
+    assert rk["brute_force_vs_milp_mismatches"] == []
+    for key in ("k=3", "k=4", "k=5"):
+        assert rk["per_k"][key]["conflicts"] == []
+        assert rk["per_k"][key]["agreed"] > 0
+
+    sys.path.insert(0, str(ROOT / "research" / "runs" / "COMB-039_erdos142_local_density"))
+    import mcode_alpha as ma
+
+    for steps, want in (((1, 2, 3, 4), "4/9"), ((1,), "2/3")):
+        states, p1, p2, bits = ma.build_graph(3, steps)
+        ratio = ma.max_cycle_mean(states, p1, p2, bits)
+        assert str(ratio) == want
+        pot = ma.potential(states, p1, p2, bits, ratio)
+        assert ma.certificate_holds(states, p1, p2, bits, pot, ratio)
+        word = ma.tight_cycle_word(states, p1, p2, bits, pot, ratio)
+        assert ma.word_avoids(word, 3, steps)
+        assert f"{word.count('1')}/{len(word)}" == want
+
+
 def test_b07_regression_rubric_override_identity_and_sensitivity_diff():
     """Verify rubric_override_diff.py gives exact rho=1.0 on default weights and measurable sensitivity on sample override."""
     sys.path.insert(0, str(ROOT / "scripts"))
@@ -884,6 +936,13 @@ def test_b07_regression_track_b_probe_ids_match_dataset_names(master_data):
         "LOG-002": "Busy Beaver",
         "NT-005": "Collatz",
         "COMB-002": "Ramsey",
+        # COMB-039 is the atlas master record curated to the registry entry
+        # Erdos142.erdos_142 ("Erdos Problem 142") via the Left to Solve
+        # crosswalk (relation "primary", match_type "curated-override +
+        # normalized-title").  The keyword is accent-free on purpose so that it
+        # matches the record name "Sharp Quantitative Density Bounds for
+        # Szemeredi's Theorem (k >= 4 Arithmetic Progressions)".
+        "COMB-039": "Quantitative Density Bounds",
     }
     found_ids: set[str] = set()
     for res_file in sorted((ROOT / "research" / "runs").glob("*/RESULTS.json")):

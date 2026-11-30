@@ -1,0 +1,474 @@
+{
+  "bounded_period_methodology_gap": {
+    "best_bounded_period_density_at_D12": "6/19",
+    "bounded_period_sweep": [
+      {
+        "D": 1,
+        "agrees": true,
+        "bounded_period_density": "2/3",
+        "cap": 2,
+        "exact_alpha": "2/3",
+        "period": 3
+      },
+      {
+        "D": 2,
+        "agrees": true,
+        "bounded_period_density": "2/3",
+        "cap": 2,
+        "exact_alpha": "2/3",
+        "period": 3
+      },
+      {
+        "D": 3,
+        "agrees": true,
+        "bounded_period_density": "1/2",
+        "cap": 2,
+        "exact_alpha": "1/2",
+        "period": 4
+      },
+      {
+        "D": 4,
+        "agrees": true,
+        "bounded_period_density": "4/9",
+        "cap": 4,
+        "exact_alpha": "4/9",
+        "period": 9
+      },
+      {
+        "D": 5,
+        "agrees": true,
+        "bounded_period_density": "4/9",
+        "cap": 4,
+        "exact_alpha": "4/9",
+        "period": 9
+      },
+      {
+        "D": 6,
+        "agrees": true,
+        "bounded_period_density": "4/9",
+        "cap": 4,
+        "exact_alpha": "4/9",
+        "period": 9
+      },
+      {
+        "D": 7,
+        "agrees": true,
+        "bounded_period_density": "4/9",
+        "cap": 4,
+        "exact_alpha": "4/9",
+        "period": 9
+      },
+      {
+        "D": 8,
+        "agrees": true,
+        "bounded_period_density": "4/9",
+        "cap": 4,
+        "exact_alpha": "4/9",
+        "period": 9
+      },
+      {
+        "D": 9,
+        "agrees": true,
+        "bounded_period_density": "2/5",
+        "cap": 4,
+        "exact_alpha": "2/5",
+        "period": 10
+      },
+      {
+        "D": 10,
+        "agrees": true,
+        "bounded_period_density": "4/11",
+        "cap": 4,
+        "exact_alpha": "4/11",
+        "period": 11
+      },
+      {
+        "D": 11,
+        "agrees": true,
+        "bounded_period_density": "1/3",
+        "cap": 4,
+        "exact_alpha": "1/3",
+        "period": 12
+      },
+      {
+        "D": 12,
+        "agrees": false,
+        "bounded_period_density": "6/19",
+        "cap": 6,
+        "exact_alpha": "56/177",
+        "period": 19
+      },
+      {
+        "D": 13,
+        "agrees": true,
+        "bounded_period_density": "6/19",
+        "cap": 6,
+        "exact_alpha": "6/19",
+        "period": 19
+      },
+      {
+        "D": 14,
+        "agrees": true,
+        "bounded_period_density": "6/19",
+        "cap": 6,
+        "exact_alpha": "6/19",
+        "period": 19
+      },
+      {
+        "D": 15,
+        "agrees": true,
+        "bounded_period_density": "6/19",
+        "cap": 6,
+        "exact_alpha": "6/19",
+        "period": 19
+      },
+      {
+        "D": 16,
+        "agrees": true,
+        "bounded_period_density": "6/19",
+        "cap": 6,
+        "exact_alpha": "6/19",
+        "period": 19
+      }
+    ],
+    "exact_alpha_at_D12": "56/177",
+    "gap_decimal_approx": 0.000594707106155546,
+    "gap_exact_fraction": "2/3363",
+    "optimal_period_required": 177,
+    "statement": "A search over witness periods p <= 40 cannot see the exact optimum at D = 12: the exact value is 56/177 while the best bounded-period witness has density 6/19, a gap of 2/3363."
+  },
+  "epistemic_status": "OPEN - the parent problem Erdos #142 is untouched. This probe proves NO part of r_k(N) ~ f_k(N). It computes and certifies an auxiliary local object alpha_{k,D} (maximal density of a set avoiding k-term progressions of common difference in a bounded set) and quantifies the gap between that object and the global extremal function.",
+  "family_classification": {
+    "agrees_with_stored_lists": {
+      "maximal": true,
+      "minimal": true
+    },
+    "families_above_4_9": 202,
+    "families_at_exactly_4_9": 54,
+    "families_below_4_9": 0,
+    "maximal_families_above_4_9": [
+      [
+        1,
+        2,
+        3,
+        5,
+        6,
+        7
+      ],
+      [
+        1,
+        2,
+        3,
+        6,
+        8
+      ],
+      [
+        1,
+        2,
+        4,
+        5,
+        6
+      ],
+      [
+        1,
+        2,
+        4,
+        5,
+        7,
+        8
+      ],
+      [
+        1,
+        2,
+        4,
+        6,
+        7
+      ],
+      [
+        1,
+        2,
+        5,
+        6,
+        8
+      ],
+      [
+        1,
+        3,
+        4,
+        5,
+        8
+      ],
+      [
+        1,
+        3,
+        4,
+        6,
+        8
+      ],
+      [
+        1,
+        3,
+        4,
+        7,
+        8
+      ],
+      [
+        1,
+        3,
+        5,
+        6,
+        7,
+        8
+      ],
+      [
+        1,
+        4,
+        5,
+        6,
+        8
+      ],
+      [
+        1,
+        4,
+        6,
+        7,
+        8
+      ],
+      [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      [
+        2,
+        3,
+        4,
+        5,
+        8
+      ],
+      [
+        2,
+        3,
+        4,
+        7,
+        8
+      ],
+      [
+        2,
+        3,
+        6,
+        7,
+        8
+      ],
+      [
+        2,
+        4,
+        5,
+        6,
+        7
+      ],
+      [
+        2,
+        5,
+        6,
+        7,
+        8
+      ],
+      [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    ],
+    "minimal_families_attaining_4_9": [
+      [
+        1,
+        2,
+        3,
+        4
+      ],
+      [
+        1,
+        2,
+        3,
+        5,
+        8
+      ],
+      [
+        1,
+        2,
+        3,
+        7,
+        8
+      ],
+      [
+        1,
+        2,
+        6,
+        7,
+        8
+      ],
+      [
+        1,
+        3,
+        4,
+        5,
+        6
+      ],
+      [
+        1,
+        3,
+        4,
+        5,
+        7
+      ],
+      [
+        1,
+        3,
+        4,
+        6,
+        7
+      ],
+      [
+        1,
+        4,
+        5,
+        6,
+        7
+      ],
+      [
+        2,
+        3,
+        4,
+        5,
+        7
+      ],
+      [
+        2,
+        3,
+        4,
+        6,
+        7
+      ],
+      [
+        2,
+        3,
+        5,
+        6,
+        8
+      ],
+      [
+        2,
+        3,
+        5,
+        7,
+        8
+      ],
+      [
+        2,
+        4,
+        6,
+        8
+      ]
+    ],
+    "universe": "all F subset of {1,...,8}"
+  },
+  "independence_routes": [
+    "M1 max-plus cycle mean on the constraint graph (numpy) with potential certificate",
+    "M2 integer programming over Z_p (HiGHS MILP) - no shared code with M1",
+    "M3 linear-programming relaxation over Z_p - upper bound on M2",
+    "C1 potential inequality re-checked on every edge by an independent checker",
+    "C2 witness re-checked by brute force on a long finite segment"
+  ],
+  "new_values_beyond_previous_range": {
+    "k=3,D=14": "6/19",
+    "k=3,D=15": "6/19",
+    "k=3,D=16": "6/19",
+    "k=4,D=7": "6/11",
+    "k=4,D=8": "6/11",
+    "k=5,D=6": "11/17"
+  },
+  "problem_id": "COMB-039",
+  "problem_name": "Sharp Quantitative Density Bounds for Szemeredi's Theorem (k >= 4 Arithmetic Progressions) - atlas master record curated to the registry entry Erdos142.erdos_142 (Erdos Problem #142, OPEN)",
+  "registry_problem_id": "Erdos142.erdos_142",
+  "registry_problem_title": "Erdos Problem 142",
+  "registry_relation": "primary (curated-override + normalized-title crosswalk)",
+  "residual_gap": [
+    "No decay rate for alpha_{k,D} as D -> infinity is proved.",
+    "No converse to the local upper bound r_k(N) <= N * alpha_{k,D} is proved.",
+    "No explicit f_k with r_k(N) ~ f_k(N) is produced (that is Erdos #142 itself).",
+    "The period realising the optimum can exceed any searched bound (period 177 at D = 12)."
+  ],
+  "rk_cross_validation": {
+    "brute_force_vs_milp_mismatches": [],
+    "method": "HiGHS MILP (scipy.optimize.milp) versus stored branch-and-bound table",
+    "per_k": {
+      "k=3": {
+        "agreed": 30,
+        "compared": 30,
+        "conflicts": []
+      },
+      "k=4": {
+        "agreed": 22,
+        "compared": 22,
+        "conflicts": []
+      },
+      "k=5": {
+        "agreed": 17,
+        "compared": 17,
+        "conflicts": []
+      }
+    }
+  },
+  "sha256_canonical_json": "12753c0f712c742e0263029f2b16ae673dd87808dea944b292203a253065e911",
+  "track": "Track B - Reproducible Exact Finite Computation with Machine-Checkable Certificates",
+  "verification_command": "python research/runs/COMB-039_erdos142_local_density/mcode_verify.py --all",
+  "white_paper": "docs/ERDOS_142_LOCAL_DENSITY.md",
+  "witness_tightness_audit": [
+    {
+      "optimal_density": "6/11",
+      "optimal_witness": "00011100111",
+      "steps": [
+        2,
+        3,
+        4,
+        7,
+        8
+      ],
+      "stored_density": "5/11",
+      "stored_witness": "00001100111"
+    },
+    {
+      "optimal_density": "10/19",
+      "optimal_witness": "0001100111001110011",
+      "steps": [
+        2,
+        3,
+        6,
+        7,
+        8
+      ],
+      "stored_density": "1/2",
+      "stored_witness": "00011001110011"
+    },
+    {
+      "optimal_density": "6/11",
+      "optimal_witness": "00000111111",
+      "steps": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "stored_density": "5/11",
+      "stored_witness": "00000011111"
+    }
+  ]
+}

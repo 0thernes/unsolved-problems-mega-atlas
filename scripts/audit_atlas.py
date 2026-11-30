@@ -84,6 +84,7 @@ def collect_checksum_targets() -> list[Path]:
         "results/lean_axioms.txt",
         "results/registry_delta.json",
         "docs/WHITE_PAPER.md",
+        "docs/ERDOS_142_LOCAL_DENSITY.md",
         "docs/DATASHEET.md",
         "docs/FORENSIC_AUDIT_V2.3.md",
         "docs/PRESERVATION.md",
@@ -100,6 +101,7 @@ def collect_checksum_targets() -> list[Path]:
         "research/runs/LOG-002_antihydra_pilot/RESULTS.json",
         "research/runs/NT-005_collatz_parity_pilot/RESULTS.json",
         "research/runs/COMB-002_ramsey_witness_pilot/RESULTS.json",
+        "research/runs/COMB-039_erdos142_local_density/RESULTS.json",
     ]:
         p = ROOT / rel
         if p.exists():
@@ -126,6 +128,7 @@ DATA_MANIFEST_TARGETS = [
     "research/runs/LOG-002_antihydra_pilot/RESULTS.json",
     "research/runs/NT-005_collatz_parity_pilot/RESULTS.json",
     "research/runs/COMB-002_ramsey_witness_pilot/RESULTS.json",
+    "research/runs/COMB-039_erdos142_local_density/RESULTS.json",
 ]
 
 
