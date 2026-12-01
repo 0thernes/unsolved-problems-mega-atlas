@@ -695,7 +695,74 @@ of a nilmanifold are not the nilmanifold. The m = 5 instance did not close insid
 time limit and its recorded upper bound is kept. The library certificate verifies the
 representation theory, not the tower itself.
 
-## 13. Statement of non-claims
+## 14. The quantum-walk variant: are Behrend defects transparent or localising? (COMB-042)
+
+Section 11 settled ten of the transcript's variants by computation and Section 12 tested the
+atlas's own obstruction tower. This section answers the transcript's most physical question,
+object #23, by exact simulation.
+
+### 14.1 The question, and a defect in it
+
+The transcript asks: place phase-flip (Z) defects on the sites of a Behrend sphere, and
+decide whether the one-dimensional Hadamard quantum walk behaves as a TRANSPARENT
+DISORDERED MEDIUM (ballistic transport) or as an ANDERSON INSULATOR, with the objective
+that the quantum survival probability at step t = N stays strictly above 1/2.
+
+**That objective is vacuous.** A Z defect is unitary, so probability is conserved: the
+norm is 1.000000 in every run, for every defect set. The criterion is satisfied
+identically by all of them and cannot discriminate. The meaningful observables for a
+phase-flip defect are the spread, the inverse participation ratio, the return probability
+and the mass retained near the origin.
+
+### 14.2 Method
+
+Exact dense state-vector simulation of the standard discrete-time Hadamard walk on Z, on
+the interval [-60, 60] with absorbing walls, one coin qubit per site; a defect multiplies
+the coin state by -1 at that site. No sampling and no truncation error. Defect sites lie in
+{1..40}; every set is 3-AP-free except the control.
+
+### 14.3 Results at t = 40
+
+| defect set | size | 3-AP-free | IPR | spread <x^2> | P(return to 0) | mass within 5 sites |
+|---|---:|---|---:|---:|---:|---:|
+| none (free walk) | 0 | - | 15.0905 | 469.095 | 0.015523 | 0.0787 |
+| optimal r_3(40) | 15 | yes | 5.3173 | 95.424 | 0.444009 | 0.7493 |
+| base-3 Cantor | 15 | yes | 5.3173 | 95.424 | 0.444009 | 0.7493 |
+| random 3-AP-free (seed A) | 9 | yes | 7.0561 | 437.682 | 0.024620 | 0.1685 |
+| random 3-AP-free (seed B) | 11 | yes | 7.1124 | 438.393 | 0.022559 | 0.1609 |
+| contiguous block (control) | 15 | NO | 8.1654 | 215.536 | 0.015523 | 0.0788 |
+
+(Smaller IPR means a more concentrated, i.e. more localised, wavefunction.)
+
+### 14.4 The verdict: the hypothesis is refuted
+
+The optimal progression-free defect set is the MOST localising pattern tested, not the
+most transparent. Its IPR is 5.3173 against 7.0561 and 7.1124 for two seeded random
+progression-free sets and 8.1654 for a contiguous control; its return probability is
+0.444009 against 0.0246 and 0.0226 - a factor of about 19 higher than any other
+progression-free set tested - and it holds the spread roughly 4.6 times more tightly.
+Nearly three quarters of the probability stays trapped within five sites of the origin.
+
+The mechanism is straightforward once seen. A maximum-size progression-free set is, by
+construction, spread as evenly as it can be over {1..N} while containing no three equally
+spaced sites - and that maximal multiplicity at every scale is exactly what produces
+strong backscattering. A sparse random progression-free set is transparent precisely
+because it is sparse.
+
+**A bonus identity:** the base-3 Cantor set of {1..40} is EXACTLY the certified optimal
+r_3(40) = 15 set {1,3,4,9,10,12,13,27,28,30,31,36,37,39,40}. The Cantor set is optimal
+for r_3 at N = 40, which is why the two rows of the table coincide.
+
+### 14.5 What this does not claim
+
+No bound on r_k(N) is improved and #142 is untouched. The walk is simulated on a finite
+interval with absorbing walls and the observation times are short (t <= 80); no
+long-time localisation exponent is extracted. The defect model is a phase flip, not an
+absorbing defect - for genuinely absorbing defects the survival probability becomes
+meaningful and the comparison would have to be redone. The conclusion concerns the
+optimal r_3(40) set, not Behrend spheres in general.
+
+## 15. Statement of non-claims
 
 This document explicitly does **not** claim:
 
