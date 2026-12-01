@@ -205,7 +205,15 @@ def cyclic_4aps(m):
     return list(uniq.values())
 
 
-def max_free(n, aps, time_limit=900.0):
+def max_free(n, aps, time_limit=1800.0, fixed=None):
+    """Maximum size of a subset of [n] meeting no element of aps.
+
+    `fixed` optionally forces given 0-based indices into the set.  The Heisenberg
+    quotient is TRANSLATION INVARIANT (the group law is compatible with left
+    translation), so any optimum can be translated to contain the identity; fixing
+    it removes a factor of |H_m| from the search and is a restriction, not a
+    relaxation.
+    """
     if not aps:
         return {"size": n, "status": "optimal", "elapsed_s": 0.0, "witness": list(range(1, n + 1))}
     rows, cols, data = [], [], []
@@ -215,10 +223,18 @@ def max_free(n, aps, time_limit=900.0):
             cols.append(v)
             data.append(1.0)
     mat = coo_matrix((data, (rows, cols)), shape=(len(aps), n)).tocsr()
+    lb = np.zeros(n)
+    ub = np.ones(n)
+    if fixed:
+        # FIX the variable to 1 (do NOT drop it from the progression rows: that
+        # would delete the constraint instead of satisfying it).
+        for i in fixed:
+            lb[i] = 1.0
+            ub[i] = 1.0
     t0 = time.time()
     res = milp(c=-np.ones(n),
                constraints=LinearConstraint(mat, -np.inf, np.full(len(aps), 3.0)),
-               integrality=np.ones(n), bounds=Bounds(0, 1),
+               integrality=np.ones(n), bounds=Bounds(lb, ub),
                options={"time_limit": time_limit})
     el = round(time.time() - t0, 2)
     if res.status == 0:
@@ -243,7 +259,7 @@ def main() -> int:
     for m in (3, 4, 5):
         haps = heisenberg_4aps(m)
         caps = cyclic_4aps(m)
-        h = max_free(m ** 3, haps)
+        h = max_free(m ** 3, haps, fixed=[0])
         c = max_free(m, caps)
         row = {"m": m,
                "heisenberg": {"points": m ** 3, "aps": len(haps), "size": h["size"],

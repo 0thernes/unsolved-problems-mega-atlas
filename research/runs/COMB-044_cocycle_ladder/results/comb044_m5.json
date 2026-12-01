@@ -1,0 +1,27 @@
+{
+ "generated": "2026-11-30T19:18:54",
+ "runs": [
+  {
+   "m": 5,
+   "name": "A_m3_abelian",
+   "k": 4,
+   "points": 125,
+   "size": null,
+   "status": "timeout",
+   "elapsed_s": 1200.05,
+   "upper_bound": 56,
+   "constraints": 775
+  },
+  {
+   "m": 5,
+   "name": "A_m3_abelian",
+   "k": 5,
+   "points": 125,
+   "size": null,
+   "status": "timeout",
+   "elapsed_s": 1200.08,
+   "upper_bound": 87,
+   "constraints": 775
+  }
+ ]
+}

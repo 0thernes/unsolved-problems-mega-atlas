@@ -78,6 +78,45 @@
     "elapsed_s": 0.0,
     "density": 1.0
    }
+  },
+  {
+   "m": 5,
+   "points_per_group": 125,
+   "abelian_A_k4": {
+    "aps": 15500,
+    "size": null,
+    "status": "timeout",
+    "elapsed_s": 240.05,
+    "upper_bound": 63
+   },
+   "heisenberg_H_k4": {
+    "aps": 15500,
+    "size": null,
+    "status": "timeout",
+    "elapsed_s": 240.07,
+    "upper_bound": 63
+   },
+   "abelian_A_k5": {
+    "aps": 3100,
+    "size": null,
+    "status": "timeout",
+    "elapsed_s": 240.02,
+    "upper_bound": 89
+   },
+   "heisenberg_H_k5": {
+    "aps": 3100,
+    "size": null,
+    "status": "timeout",
+    "elapsed_s": 240.03,
+    "upper_bound": 89
+   },
+   "cyclic_k5": {
+    "aps": 4,
+    "size": 4,
+    "status": "optimal",
+    "elapsed_s": 0.0,
+    "density": 0.8
+   }
   }
  ]
 }
