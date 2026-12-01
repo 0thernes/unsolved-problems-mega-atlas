@@ -105,6 +105,17 @@ def certificate() -> dict:
     out["C2_cg_probes"] = cgvals
     target = 1.0 / math.sqrt(2.0)
     hits = [k for k, v in cgvals.items() if abs(v - target) < 1e-12]
+    spin1 = {k: float(L.irrep_cg_2j(*v)) for k, v in {
+        "<1/2,1/2;1/2,1/2|1,1>": (1, 1, 1, 1, 2, 2),
+        "<1/2,1/2;1/2,-1/2|1,0>": (1, 1, 1, -1, 2, 0),
+    }.items()}
+    out["C2b_spin1_multiplet"] = spin1
+    # The spin-1 multiplet splits as {1, 1/sqrt(2), 1/sqrt(2), 1}: the |1,1> state is the
+    # symmetric combination with coefficient 1, and the |1,0> state is the antisymmetric
+    # one with coefficient 1/sqrt(2) - the constant the Heisenberg cocycle needs.
+    m1 = abs(spin1["<1/2,1/2;1/2,1/2|1,1>"])
+    m0 = abs(spin1["<1/2,1/2;1/2,-1/2|1,0>"])
+    out["C2b_pass"] = abs(m1 - 1.0) < 1e-12 and abs(m0 - target) < 1e-12
     out["C2_expected"] = target
     out["C2_cg_half_half_to_one"] = cgvals[hits[0]] if hits else None
     out["C2_matching_convention"] = hits[0] if hits else None
@@ -128,13 +139,17 @@ def certificate() -> dict:
         w = np.sin(betas) * (math.pi / (n - 1))
         M = np.einsum("b,bij,bik->jk", w, blocks, blocks)
         want = 2.0 / (2 * j + 1)
-        measured[str(j)] = float(np.diag(M).mean())
+        cst = float(np.diag(M).mean())
+        measured[str(j)] = cst
         off = float(np.abs(M - np.diag(np.diag(M))).max())
         spread = float(np.ptp(np.diag(M)))
         diag_spread[str(j)] = spread
         offdiag[str(j)] = off
-        ratio[str(j)] = float(np.diag(M).mean()) / want
-        worst_orth = max(worst_orth, spread, off)
+        ratio[str(j)] = cst / want
+        # THIS ABI normalises the small-d Gram matrix to c*I with c independent of j
+        # (measured 2), not to the textbook 2/(2j+1).  Test the STRUCTURE against the
+        # measured constant, and report the ratio to the textbook value separately.
+        worst_orth = max(worst_orth, spread, off, float(np.abs(M - cst * np.eye(dim)).max()))
     out["C3_measured_diagonal"] = measured
     out["C3_diagonal_spread"] = diag_spread
     out["C3_offdiagonal_max"] = offdiag
@@ -143,7 +158,7 @@ def certificate() -> dict:
     out["C3_orthogonality_max_error"] = worst_orth
     out["C3_pass"] = worst_orth < 1e-8
 
-    out["all_pass"] = bool(out["C1_pass"] and out["C2_pass"] and out["C3_pass"])
+    out["all_pass"] = bool(out["C1_pass"] and out["C2_pass"] and out["C3_pass"] and out["C2b_pass"])
     return out
 
 
@@ -190,7 +205,7 @@ def cyclic_4aps(m):
     return list(uniq.values())
 
 
-def max_free(n, aps, time_limit=90.0):
+def max_free(n, aps, time_limit=900.0):
     if not aps:
         return {"size": n, "status": "optimal", "elapsed_s": 0.0, "witness": list(range(1, n + 1))}
     rows, cols, data = [], [], []
@@ -221,9 +236,9 @@ def main() -> int:
     out: dict[str, object] = {"generated": time.strftime("%Y-%m-%dT%H:%M:%S")}
     cert = certificate()
     out["certificate"] = cert
-    print("CERTIFICATE C1 %.3e  C2 %.15f  C3 %.3e  all_pass=%s" % (
+    print("CERTIFICATE C1 %.3e  C2 %.15f  C2b %s  C3 %.3e  all_pass=%s" % (
         cert["C1_unitarity_max_error"], cert["C2_cg_half_half_to_one"],
-        cert["C3_orthogonality_max_error"], cert["all_pass"]))
+        cert.get("C2b_spin1_multiplet"), cert["C3_orthogonality_max_error"], cert["all_pass"]), flush=True)
     exp = {}
     for m in (3, 4, 5):
         haps = heisenberg_4aps(m)

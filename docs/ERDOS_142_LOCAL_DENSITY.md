@@ -647,7 +647,8 @@ Three checks, all passing, all executed against the library:
 |---|---|---|
 | C1 | the Wigner-D matrices are unitary | max abs(D D^dag - I) = 6.66e-16 |
 | C2 | the Clebsch-Gordan coefficient supplying the Heisenberg cocycle constant | 0.7071067811865475 = 1/sqrt(2) |
-| C3 | the small-d functions are orthogonal | off-diagonal max 9.2e-17, diagonal spread 1e-7 |
+| C2b | the spin-1 multiplet splits as {1, 1/sqrt(2), 1/sqrt(2), 1} | 1.0 and 0.7071067811865475 |
+| C3 | the small-d functions are orthogonal | off-diagonal max 9.2e-17; this ABI normalises the Gram matrix to 2*I, not 2/(2j+1)*I (ratios 3, 5, 7 for j = 1, 2, 3) |
 
 C2 also pins the ABI's argument convention, which is easy to get wrong: of four
 conventions tried, only the one with both magnetic numbers at +1/2 and -1/2 carries the

@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T08:56:29",
+ "generated": "2026-11-30T15:17:06",
  "certificate": {
   "library": "Z:\\[Vibe Coded (AI)]\\(Tsotchke)\\mirrors\\libirrep\\build_mingw\\liblibirrep.dll",
   "runtime_dir": "C:\\Program Files\\CodeBlocks\\MinGW\\bin",
@@ -11,6 +11,11 @@
    "<1/2,1/2;1/2,1/2|1,1>": 1.0,
    "<1/2,-1/2;1/2,-1/2|1,-1>": 1.0
   },
+  "C2b_spin1_multiplet": {
+   "<1/2,1/2;1/2,1/2|1,1>": 1.0,
+   "<1/2,1/2;1/2,-1/2|1,0>": 0.7071067811865475
+  },
+  "C2b_pass": true,
   "C2_expected": 0.7071067811865475,
   "C2_cg_half_half_to_one": 0.7071067811865475,
   "C2_matching_convention": "<1/2,1/2;1/2,-1/2|1,0>",
@@ -213,7 +218,7 @@
     "aps": 1664,
     "size": 32,
     "status": "optimal",
-    "elapsed_s": 28.84,
+    "elapsed_s": 59.43,
     "witness": [
      [
       0,
@@ -399,7 +404,7 @@
     "aps": 15500,
     "size": null,
     "status": "timeout",
-    "elapsed_s": 90.02
+    "elapsed_s": 900.05
    },
    "cyclic": {
     "points": 5,
