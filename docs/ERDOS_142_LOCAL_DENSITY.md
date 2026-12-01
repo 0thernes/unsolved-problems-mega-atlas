@@ -762,7 +762,64 @@ absorbing defect - for genuinely absorbing defects the survival probability beco
 meaningful and the comparison would have to be redone. The conclusion concerns the
 optimal r_3(40) set, not Behrend spheres in general.
 
-## 15. Statement of non-claims
+## 15. The size-controlled comparison: isolating the nilpotent structure (COMB-043)
+
+Section 12 compared the Heisenberg group against the cyclic group. That comparison was
+confounded - the groups have different orders - so Section 15 removes the confound.
+
+### 15.1 The design
+
+Two groups with the SAME NUMBER OF POINTS, the same generators and the same underlying
+vector space:
+
+- **A_m = (Z/m)^2 x (Z/m)** - abelian, class 1, cocycle `x*y' = 0`;
+- **H_m = (Z/m)^2 rtimes (Z/m)** - class 2, cocycle `x*y' = 1`.
+
+The group law is `(x,y,t) . (x',y',t') = (x+x', y+y', t+t' + c*x*y')` with `c = 0` or `1`.
+They differ in EXACTLY ONE THING. A density difference between them is attributable to the
+nilpotent structure and to nothing else. Both optima are exact integer programs, with
+translation-symmetry breaking (both groups are translation invariant, so an optimum can be
+translated to contain the identity).
+
+### 15.2 Results at m = 4 (64 points per group)
+
+| k | group | progressions | max k-AP-free | density |
+|---:|---|---:|---:|---:|
+| 4 | A_4 (abelian) | 896 | **36** | **0.5625** |
+| 4 | H_4 (Heisenberg) | 1664 | **32** | **0.5000** |
+| 5 | A_4 (abelian) | **0** | **64** | **1.0000** |
+| 5 | H_4 (Heisenberg) | 1024 | **48** | **0.7500** |
+
+### 15.3 Two readings
+
+**(a) The nilpotent structure is a real, isolated cost.** At k = 4 the abelian group
+admits a 4-AP-free subset of 36 of 64 points while the Heisenberg group admits only 32.
+Same size, same generators, same vector space - only the cocycle differs. The nilpotency
+costs exactly 4 points, one sixteenth of the density, with nothing else changed. The
+COMB-041 comparison against Z/m was directionally right but size-confounded; this one is
+clean.
+
+**(b) The cocycle is not merely a constraint - it is the MECHANISM that CREATES longer
+progressions.** At k = 5 the contrast inverts, for a structural reason. The abelian group
+A_4 has NO 5-term progressions at all, because every element has order dividing 4, so its
+entire group of 64 points is 5-AP-free. The Heisenberg group H_4 has 1024 distinct 5-term
+progressions - its commutator has order 2, so its elements have order 8 - and its largest
+5-AP-free subset is 48 of 64.
+
+So the Heisenberg structure does not only forbid progressions more often: it manufactures
+progressions of LONGER length out of the very same 64 points that the abelian group leaves
+completely free. That is exactly the mechanism an obstruction tower needs. A nilmanifold is
+not a torus with extra bookkeeping; it is a different progression environment.
+
+### 15.4 What this does not claim
+
+No bound on r_k(N) is improved. These are finite quotients of order m^3, not the genuine
+nilmanifold, and no limit is claimed. Only one non-degenerate order (m = 4) has a controlled
+pair so far; m = 3 is degenerate (element orders divide 3, so neither group contains a
+4-AP or a 5-AP), and m = 5 is still running. The comparison is between two GROUP LAWS, not
+between two asymptotic regimes of the same problem.
+
+## 16. Statement of non-claims
 
 This document explicitly does **not** claim:
 
