@@ -1,10 +1,10 @@
 # The Local Density Function of Bounded-Difference Progression-Free Sets
 
-**Exact computation, machine-checkable certificates, and the residual gap to Erdos Problem #142**
+**Exact computation, machine-checkable certificates, and the residual gap to Erdős Problem #142**
 
 - **Principal Author & Responsible Human-in-the-Loop:** Alexander Stephen Donahue (`Independent Researcher, Spokane, WA, USA`; ORCID `0009-0006-8168-9648`)
 - **AI Assistance (disclosed, non-author):** MiniMax Code (MCode) - research execution, independent re-implementation, three-route cross-validation, and drafting under human supervision and accountability.
-- **Atlas Problem ID:** `COMB-039` (*Sharp Quantitative Density Bounds for Szemerédi's Theorem (k >= 4 Arithmetic Progressions)*) - the atlas master record that the curated Left to Solve crosswalk maps to the registry entry `Erdos142.erdos_142` (*Erdos Problem 142*; prize `10000 USD`; difficulty 83; status `open`) with relation `primary` (`curated-override + normalized-title`).
+- **Atlas Problem ID:** `COMB-039` (*Sharp Quantitative Density Bounds for Szemerédi's Theorem (k >= 4 Arithmetic Progressions)*) - the atlas master record that the curated Left to Solve crosswalk maps to the registry entry `Erdos142.erdos_142` (*Erdős Problem 142*; prize `10000 USD`; difficulty 83; status `open`) with relation `primary` (`curated-override + normalized-title`).
 - **Epistemic Status of THIS document:** `[program-audited]` for every number marked *certified*; `[registry-indexed]` for historical and frontier claims; `[inherited-unverified]` for claims carried over from concurrent dossiers and not re-derived here; `[conjectural]` for proposed directions.
 - **Dual License:** Data/Documents `CC-BY-4.0`; Code/Tests `Apache-2.0`.
 
@@ -12,7 +12,7 @@
 
 ## Abstract
 
-Erdos Problem #142 asks for an asymptotic formula for `r_k(N)`, the largest size of a subset of `{1,...,N}` containing no non-trivial `k`-term arithmetic progression. Erdos himself called it 'probably enormously difficult'; it is unsolved even for `k = 3`. This paper does **not** solve #142 and makes no claim to move it. What it does is isolate, formalise, compute exactly, and certify a *local shadow* of the global extremal function, and then measure exactly how far that shadow is from resolving the parent problem.
+Erdős Problem #142 asks for an asymptotic formula for `r_k(N)`, the largest size of a subset of `{1,...,N}` containing no non-trivial `k`-term arithmetic progression. Erdős himself called it 'probably enormously difficult'; it is unsolved even for `k = 3`. This paper does **not** solve #142 and makes no claim to move it. What it does is isolate, formalise, compute exactly, and certify a *local shadow* of the global extremal function, and then measure exactly how far that shadow is from resolving the parent problem.
 
 Define `alpha_{k,D}` to be the largest density of a set of integers containing no `k`-term arithmetic progression whose common difference lies in `{1,...,D}`. This is the object studied by Raff and Zeilberger as a finite analogue of Szemeredi's theorem, and it is the quantity a density-increment proof of Roth's theorem must confront at every scale.
 
@@ -46,15 +46,15 @@ Every quantitative statement falls into exactly one tier:
 
 ## 1. The parent problem, stated exactly
 
-**Erdos Problem #142** (`[registry-indexed]`):
+**Erdős Problem #142** (`[registry-indexed]`):
 
 > Let `r_k(N)` be the largest possible size of a subset of `{1,...,N}` that does not contain any non-trivial `k`-term arithmetic progression. Prove an asymptotic formula for `r_k(N)`.
 
 Registry notes that matter for what follows:
 
-- The problem was offered at 1000 USD in a 1997 source and at 10000 USD in a 1981 source, where Erdos calls it 'probably enormously difficult'. The 5000 USD figure attached to Problem #3 concerns a different statement, namely `r_k(N) = o_k(N / log N)`, proved for `k = 3` by Bloom and Sisask.
-- **An asymptotic formula is still out of reach even for `k = 3`.** The registry separately records that in the 1980 survey Erdos asked the weaker question of the *order of magnitude* of `r_k(N)`, and remarks that we do not know whether `r_k(n)/r_{k+1}(n)` tends to `0` for any `k >= 3`.
-- Problem #139 (`r_k(N) = o(N)`) was the Erdos-Turan conjecture, proved by Szemeredi.
+- The problem was offered at 1000 USD in a 1997 source and at 10000 USD in a 1981 source, where Erdős calls it 'probably enormously difficult'. The 5000 USD figure attached to Problem #3 concerns a different statement, namely `r_k(N) = o_k(N / log N)`, proved for `k = 3` by Bloom and Sisask.
+- **An asymptotic formula is still out of reach even for `k = 3`.** The registry separately records that in the 1980 survey Erdős asked the weaker question of the *order of magnitude* of `r_k(N)`, and remarks that we do not know whether `r_k(n)/r_{k+1}(n)` tends to `0` for any `k >= 3`.
+- Problem #139 (`r_k(N) = o(N)`) was the Erdős-Turan conjecture, proved by Szemeredi.
 
 So the parent problem has three nested layers, and it is worth keeping them separate because different methods attack different layers:
 
@@ -75,13 +75,13 @@ So the parent problem has three nested layers, and it is worth keeping them sepa
 
 For integers `k >= 3` and `D >= 1`, define
 
-    alpha_{k,D} = max { |A| / N : A subset of [N], A contains no non-trivial k-term
-                        arithmetic progression with common difference in {1,...,D} }
+ alpha_{k,D} = max { |A| / N : A subset of [N], A contains no non-trivial k-term
+ arithmetic progression with common difference in {1,...,D} }
 
 where the maximum is taken over all `N` as well, equivalently
 
-    alpha_{k,D} = sup { upper density of A : A subset of Z, A has no k-term
-                        arithmetic progression of common difference in {1,...,D} }.
+ alpha_{k,D} = sup { upper density of A : A subset of Z, A has no k-term
+ arithmetic progression of common difference in {1,...,D} }.
 
 Two facts make this object worth computing.
 
@@ -92,7 +92,7 @@ Two facts make this object worth computing.
 
 For `p >= 1` let `cap_{k,D}(Z_p)` be the largest size of a subset `B` of the cyclic group `Z_p` such that there is no `r` and no `d` in `{1,...,D}` with `r, r+d, ..., r+(k-1)d` all lying in `B`. Then
 
-    alpha_{k,D} = max over p >= 1 of  cap_{k,D}(Z_p) / p.
+ alpha_{k,D} = max over p >= 1 of cap_{k,D}(Z_p) / p.
 
 **Proof.**
 
@@ -197,7 +197,7 @@ The third row is the instructive one: the recorded witness has period 14, while 
 
 **Proposition 5.** Let `W(D) = max { cap_{3,D}(Z_p)/p : 1 <= p <= 40 }`, computed by exhaustive integer programming over the cyclic groups `Z_p` for `p <= 40`. Then `W(12) = 6/19`, whereas `alpha_{3,12} = 56/177`. Consequently
 
-    alpha_{3,12} - W(12) = 56/177 - 6/19 = 2/3363  approximately  5.95e-4.
+ alpha_{3,12} - W(12) = 56/177 - 6/19 = 2/3363 approximately 5.95e-4.
 
 **Proof.** `56 * 19 = 1064` and `6 * 177 = 1062`; the difference of cross-products is 2 over the denominator `177 * 19 = 3363`. The exact value `56/177` is certified by the potential certificate of Theorem 2 at `(k,D) = (3,12)`; the value `6/19` is certified by an explicit period-19 witness, and the exhaustion over `p <= 40` shows no better bounded-period witness exists. QED
 
@@ -253,7 +253,7 @@ Two structural facts make the comparison computable.
 
 **D = 12 is the unique Roth-escaping cutoff in 1 <= D <= 16**, and it escapes by exactly the margin that Proposition 5 measured:
 
-    56/177 - 6/19 = 2/3363.
+ 56/177 - 6/19 = 2/3363.
 
 Its certified extremizer has **56** residues in %%Z_177%% and **contains** a 3-term progression of common difference **13**; the best fully progression-free density at any period %%p >= 13%% is %%cap_3(Z_19)/19 = 6/19%%. Every other cutoff is Roth-attained: its extremizer is a genuine progression-free set (its first progression difference equals its period) and its density is exactly %%cap_3(Z_p)/p%% at the optimal period.
 
@@ -289,7 +289,7 @@ The central methodological risk in a computational mathematics write-up is that 
 
 O'Bryant's 2008 paper *Sets of integers that do not contain long arithmetic progressions* introduces
 
-    r_{k,D}(N) = the maximum size of a subset of [N] containing no k-term D-progression,
+ r_{k,D}(N) = the maximum size of a subset of [N] containing no k-term D-progression,
 
 where a **k-term D-progression** is a sequence `a_1,...,a_k` lying on a polynomial of degree at most `D` (equivalently, whose `(D+1)`-st differences vanish). This is **not** the object studied here. The difference-bounded object of this paper forbids `k`-term *arithmetic* progressions whose common difference lies in `{1,...,D}`. The two notions agree only at `D = 1`, where a degree-at-most-1 polynomial progression is exactly an arithmetic progression.
 
@@ -299,7 +299,7 @@ This matters because both objects are described in the same words - 'the maximum
 
 `[inherited-unverified]` - recorded from the concurrent dossier in this workspace and not re-derived here.
 
-The Pollard and OpenAI Codex manuscript *Counting progression-free subsets at almost every logarithmic scale* (27 November 2026) studies `I_k(n)`, the **number** of `k`-term-progression-free subsets of `[n]`, rather than their maximum size. Its Theorem 1 states, with `alpha = 1/ceil(log2 k)`, an averaged estimate for the mean of `log_2 I_k(n) / r_k(n)` weighted by `1/n` over `n <= X`, bounded by `O_k( log log X * (log X)^{1-alpha} )`, and asserts that along a set of logarithmic density one, `log_2 I_k(n) = (1+o(1)) r_k(n)`. The manuscript credits Morris, Ortega and Rue for the sharp exponent along an infinite sequence for `k >= 5` and for the upper bound `2^{O_k(r_k(n))}` at all lengths, and uses Theorem A of Campos and Samotij (hypergraph containers) as an input. It states explicitly that *the all-length counting question and the extremal asymptotic in Erdos Problem #142 both remain open*.
+The Pollard and OpenAI Codex manuscript *Counting progression-free subsets at almost every logarithmic scale* (27 November 2026) studies `I_k(n)`, the **number** of `k`-term-progression-free subsets of `[n]`, rather than their maximum size. Its Theorem 1 states, with `alpha = 1/ceil(log2 k)`, an averaged estimate for the mean of `log_2 I_k(n) / r_k(n)` weighted by `1/n` over `n <= X`, bounded by `O_k( log log X * (log X)^{1-alpha} )`, and asserts that along a set of logarithmic density one, `log_2 I_k(n) = (1+o(1)) r_k(n)`. The manuscript credits Morris, Ortega and Rue for the sharp exponent along an infinite sequence for `k >= 5` and for the upper bound `2^{O_k(r_k(n))}` at all lengths, and uses Theorem A of Campos and Samotij (hypergraph containers) as an input. It states explicitly that *the all-length counting question and the extremal asymptotic in Erdős Problem #142 both remain open*.
 
 This is a genuine adjacent portal rather than a restatement: counting `k`-AP-free subsets and bounding `r_k(N)` are different questions, and the manuscript's own mechanism - a short-range estimate on `f(s) = log(2s / r_k(2s))` for the dyadic density - is the same quantity that appears in the local-to-global comparison developed in the companion dossier `SCALE_COMPARISON.md` in this workspace.
 
@@ -315,7 +315,7 @@ Jenssen, Perkins, Potukuchi and Simkin (*The replica symmetric solution for hype
 
 Two shape-level questions are natural targets, and this paper supplies data for both without solving either.
 
-- **Erdos's r_k(n)/r_{k+1}(n) -> 0 question** (`[registry-indexed]`). The exact finite values in Table 5 give ratios `r_3(n)/r_4(n)` and `r_4(n)/r_5(n)` over a computable range, but a finite trend is not a limit. The companion dossier in this workspace derives, from the differing exponents of the upper and lower bounds, that `r_3(N)/r_m(N) -> 0` for every fixed `m >= 65`, and hence that some fixed `j in {3,...,64}` satisfies `liminf r_j(N)/r_{j+1}(N) = 0`. That is a genuine partial answer to the shape question; it does not identify `j`, and it does not show the ratio limit exists.
+- **Erdős's r_k(n)/r_{k+1}(n) -> 0 question** (`[registry-indexed]`). The exact finite values in Table 5 give ratios `r_3(n)/r_4(n)` and `r_4(n)/r_5(n)` over a computable range, but a finite trend is not a limit. The companion dossier in this workspace derives, from the differing exponents of the upper and lower bounds, that `r_3(N)/r_m(N) -> 0` for every fixed `m >= 65`, and hence that some fixed `j in {3,...,64}` satisfies `liminf r_j(N)/r_{j+1}(N) = 0`. That is a genuine partial answer to the shape question; it does not identify `j`, and it does not show the ratio limit exists.
 - **Strict subadditivity under doubling.** `r_k(2m) <= 2 r_k(m)` is immediate from partitioning, and it is strict for many small `m`; Table 5 and the stored half-extension table record the deficit `2 r_k(m) - r_k(2m)` exactly. Strictness is a *shape* fact rather than a *bound* fact, and it is the kind of fact an asymptotic formula would have to respect. `[conjectural]` We conjecture that the deficit is unbounded as `m -> infinity`; this is not proved and is not used anywhere in this paper.
 
 ---
@@ -333,7 +333,7 @@ This section exists to prevent the paper from being misread as progress toward #
 3. **No converse to (F1) is established.** The inequality `r_k(N) <= N alpha_{k,D}` is one-sided and strict in general. The companion dossier's window estimate bounds how often the local function misleads at the dyadic scale, but no result here says the local function *determines* the global asymptotic.
 4. **The period needed to realise the optimum can exceed any searched bound.** Proposition 5 measures this at `D = 12`. Every bounded-period claim is therefore conditional on the search bound, and the bound must be reported.
 
-**The honest summary.** The local function is exactly computable, and computation is not the bottleneck. The bottleneck is that no known argument turns a local density profile into a two-sided asymptotic for the global extremal function. That is the same gap Erdos described in 1980 when he called the problem 'probably unattackable at present'.
+**The honest summary.** The local function is exactly computable, and computation is not the bottleneck. The bottleneck is that no known argument turns a local density profile into a two-sided asymptotic for the global extremal function. That is the same gap Erdős described in 1980 when he called the problem 'probably unattackable at present'.
 
 ---
 
@@ -371,9 +371,9 @@ python research/runs/COMB-039_erdos142_local_density/mcode_verify.py --all
 
 ## 8. References
 
-1. T. F. Bloom, *Erdos Problem #142*, https://www.erdosproblems.com/142 (registry entry, accessed 2026-11-29).
-2. T. F. Bloom, *Erdos Problem #3* (`r_k(N) = o(N/log N)`), https://www.erdosproblems.com/3.
-3. T. F. Bloom, *Erdos Problem #139* (`r_k(N) = o(N)`), https://www.erdosproblems.com/139.
+1. T. F. Bloom, *Erdős Problem #142*, https://www.erdosproblems.com/142 (registry entry, accessed 2026-11-29).
+2. T. F. Bloom, *Erdős Problem #3* (`r_k(N) = o(N/log N)`), https://www.erdosproblems.com/3.
+3. T. F. Bloom, *Erdős Problem #139* (`r_k(N) = o(N)`), https://www.erdosproblems.com/139.
 4. P. Raff and D. Zeilberger, *Finite Analogs of Szemeredi's Theorem*, arXiv:0907.2831.
 5. B. O'Bryant, *Sets of integers that do not contain long arithmetic progressions*, arXiv:0811.3057.
 6. J. Pollard and OpenAI Codex, *Counting progression-free subsets at almost every logarithmic scale*, 27 November 2026.
@@ -384,8 +384,8 @@ python research/runs/COMB-039_erdos142_local_density/mcode_verify.py --all
 11. B. Green and T. Tao, *New bounds for Szemeredi's theorem, I: Progressions of length 4 in finite field geometries*, Proc. London Math. Soc. (2017).
 12. J. Leng, A. Sah and M. Sawhney, *Improved Bounds for Szemeredi's Theorem*, arXiv:2402.17995 (2024).
 13. K. Elsholtz, Z. Hunter, D. Proske and M. Sauermann, *Improving Behrend's construction: Sets without arithmetic progressions in integers and over finite fields*, arXiv:2406.12290 (2024).
-14. P. Erdos, *Some old and new problems in various branches of mathematics*, 1980.
-15. P. Erdos, *Problems and results in additive number theory*, 1981.
+14. P. Erdős, *Some old and new problems in various branches of mathematics*, 1980.
+15. P. Erdős, *Problems and results in additive number theory*, 1981.
 16. E. Szemeredi, *On sets of integers containing no k elements in arithmetic progression*, 1975.
 
 ---
@@ -412,8 +412,8 @@ Classified strictly into the repository's ten classes: `bug`, `error`, `issue`, 
 
 ### 9.4 problem
 
-- **P1.** *Erdos #142 is open, including for k = 3* (`[registry-indexed]`). No asymptotic formula for `r_k(N)` exists. This document does not change that.
-- **P2.** *The word 'asymptotic' is doing unexamined work in the problem statement* (`[registry-indexed]`). An asymptotic formula requires a specified `f_k`; Erdos's 1980 survey asked the weaker order-of-magnitude question, and a 2026 forum discussion asks whether a full-sequence asymptotic should be expected at all (`[inherited-unverified]`). A submission that supplies only bounds does not answer #142.
+- **P1.** *Erdős #142 is open, including for k = 3* (`[registry-indexed]`). No asymptotic formula for `r_k(N)` exists. This document does not change that.
+- **P2.** *The word 'asymptotic' is doing unexamined work in the problem statement* (`[registry-indexed]`). An asymptotic formula requires a specified `f_k`; Erdős's 1980 survey asked the weaker order-of-magnitude question, and a 2026 forum discussion asks whether a full-sequence asymptotic should be expected at all (`[inherited-unverified]`). A submission that supplies only bounds does not answer #142.
 
 ### 9.5 concern
 
@@ -485,22 +485,22 @@ carries the resulting theorems.
 ### 10.2 What the dump contributes that survives
 
 - The **formula-class problem** (the Lean loophole `f := r`) is stated correctly and is
-  already canonical in the atlas. The dump misses the diagonalization point: no countable
-  grammar captures every sequence, so the class is a choice, not a discovery.
+ already canonical in the atlas. The dump misses the diagonalization point: no countable
+ grammar captures every sequence, so the class is a choice, not a discovery.
 - Four **leads** survive as leads: the integer-dimension ripple (with NT04's corrected
-  vanishing rate), the optimal constant as an infinite-dimensional entropy programme, the
-  Gaussian-tilted / annulus digit search, and the Sum-of-Squares + local-window hybrid.
-  None is a result.
+ vanishing rate), the optimal constant as an infinite-dimensional entropy programme, the
+ Gaussian-tilted / annulus digit search, and the Sum-of-Squares + local-window hybrid.
+ None is a result.
 - **Twenty-five 'unstudied objects'** are formalizable but not new, and 12 of them are
-  now settled: the holographic membrane is exactly `r_3^partial(N) = 4` for `N >= 5`;
-  simultaneous midpoint erosion collapses to `{0, N-1}` in one tick; the carryless XOR
-  variant is `Theta(N)`, not sub-exponential; the monotone-permutation variant is `N` for
-  every `k >= 3`; the parity-locked variant is `Theta(N)`; the braid and prime-complexity
-  variants are `o(N)`; the syndetic gap obeys `tau_min(N) >= N / (r_3(N) + 1)`; the
-  AM-GM variant is sandwiched between `(6/pi^2 - o(1)) r_3(floor(N/2))` and `r_3(N)`; the
-  Klein-bottle variant is sandwiched between `r_3(floor(N/2))` and `r_3(N)`; the disjoint
-  two-shell variant breaks exactly at the van der Waerden threshold `W(3,2) = 9`; and the
-  golden-ratio variant is trivially `N`. **The remaining 13 gaps are preserved.**
+ now settled: the holographic membrane is exactly `r_3^partial(N) = 4` for `N >= 5`;
+ simultaneous midpoint erosion collapses to `{0, N-1}` in one tick; the carryless XOR
+ variant is `Theta(N)`, not sub-exponential; the monotone-permutation variant is `N` for
+ every `k >= 3`; the parity-locked variant is `Theta(N)`; the braid and prime-complexity
+ variants are `o(N)`; the syndetic gap obeys `tau_min(N) >= N / (r_3(N) + 1)`; the
+ AM-GM variant is sandwiched between `(6/pi^2 - o(1)) r_3(floor(N/2))` and `r_3(N)`; the
+ Klein-bottle variant is sandwiched between `r_3(floor(N/2))` and `r_3(N)`; the disjoint
+ two-shell variant breaks exactly at the van der Waerden threshold `W(3,2) = 9`; and the
+ golden-ratio variant is trivially `N`. **The remaining 13 gaps are preserved.**
 
 ### 10.3 The dump does not know this document's subject
 
@@ -514,26 +514,26 @@ evidence for or against the tables above.
 Nine further findings, each **executed** rather than read, are registered as `MC14`-`MC22`:
 
 - **MC14 (bug).** `SOURCES.md` carried two rows under each of `S41`-`S48`: eight
-  identifiers each meaning two different sources. `CLAIMS.md` ADL1-ADL3 and
+ identifiers each meaning two different sources. `CLAIMS.md` ADL1-ADL3 and
   `92_cross_model_dedup.md` XG1-C-181 both cite `S46`/`S47`/`S48` for the pre-existing
-  block. Fixed: the dump block is now `S49`-`S56`; 56 rows, 56 unique identifiers.
+ block. Fixed: the dump block is now `S49`-`S56`; 56 rows, 56 unique identifiers.
 - **MC15 (gap).** The dump's own digest and all seven generated white-paper formats
-  asserted a `FINDINGS` block `GA01`-`GA10` that had never existed.
+ asserted a `FINDINGS` block `GA01`-`GA10` that had never existed.
 - **MC16 (gap).** Two portals announced in a commit message and in the dump's ideas file
-  were never written to `PORTALS.csv`.
+ were never written to `PORTALS.csv`.
 - **MC17 (conflict).** The base-2 / natural-log constant convention, with the exact
-  conversion factor and the cross-reading hazard: `2.667` against `2.219010` looks like a
-  20 percent gain where the real gain is `0.001`.
+ conversion factor and the cross-reading hazard: `2.667` against `2.219010` looks like a
+ 20 percent gain where the real gain is `0.001`.
 - **MC18 (error).** `arXiv:2302.07211` is Bloom-Sisask on Kelley-Meka (2023), **not** the
-  EHPS paper (`arXiv:2406.12290`) whose 2.667 constant the dump attributes to it.
+ EHPS paper (`arXiv:2406.12290`) whose 2.667 constant the dump attributes to it.
 - **MC19 (error).** The computational wall is at least `N = 212`, not 123.
 - **MC20 (conflict).** The dump uses *twin sets* for two different objects.
 - **MC21 (error).** The dump's `r_3(20)` witness contains the 3-AP `(2, 11, 20)`:
   `2 + 20 = 22 = 2*11`. The value 9 is right; the witness is invalid. The other twelve
-  printed witnesses were re-checked and are all valid and match OEIS.
+ printed witnesses were re-checked and are all valid and match OEIS.
 - **MC22 (bug).** The Klein-bottle rule is *defined* as `(2N+2) - (a+c) = 2b` but
-  *computed* with `2(N+2)` - 44 instead of 42 at `N = 20`. Under the correct constant the
-  witness is still invalid, but through `(2, 10, 20)`, `(4, 14, 10)`, `(5, 13, 11)`,
+ *computed* with `2(N+2)` - 44 instead of 42 at `N = 20`. Under the correct constant the
+ witness is still invalid, but through `(2, 10, 20)`, `(4, 14, 10)`, `(5, 13, 11)`,
   `(1, 14, 13)` and `(14, 4, 20)`.
 
 ### 10.5 What this appendix does not claim
@@ -576,22 +576,22 @@ by a checker written from the definition of its variant rather than from the sol
 ### 11.2 The three claims, settled
 
 - **CLAIM-2 is TRUE.** The standard table `r_3(N)` for `N = 1..19` is reproduced exactly,
-  and agrees with the repository's own prior art `rk_tables.json` from `COMB-039` over the
-  overlapping range.
+ and agrees with the repository's own prior art `rk_tables.json` from `COMB-039` over the
+ overlapping range.
 - **CLAIM-3 is TRUE.** The transcript claims that the palindromic optimal sets at `N = 30`
-  and `N = 41` *self-destruct* under Klein-bottle wrapping. They do not: `r_3^KB(30) = 12`
-  and `r_3^KB(41) = 16`, and the canonical Cantor crystal survives the twist intact.
+ and `N = 41` *self-destruct* under Klein-bottle wrapping. They do not: `r_3^KB(30) = 12`
+ and `r_3^KB(41) = 16`, and the canonical Cantor crystal survives the twist intact.
 - **CLAIM-1 is PARTIAL, and the distinction is the whole point.** The Klein-bottle value
   `r_3^KB(20) = 8` against `r_3(20) = 9` is **right**, and `r_3^KB(N) = r_3(N)` for every
   `N = 1..19` holds. But the transcript's *witness* for `r_3(20)`,
   `{1, 2, 4, 5, 10, 11, 13, 14, 20}`, is **not 3-AP-free**: it contains `(2, 11, 20)`, since
   `2 + 20 = 22 = 2*11`. Its *explanation* is also wrong twice over - the rule is defined as
   `(2N+2) - (a+c) = 2b` but computed with `2(N+2)`, i.e. 44 instead of 42 at `N = 20`, and
-  the triple it names, `(10, 14, 20)`, is degenerate because its midpoint is an endpoint. The
-  six genuine reflection progressions inside that witness are `(1, 14, 13)`, `(2, 13, 14)`,
+ the triple it names, `(10, 14, 20)`, is degenerate because its midpoint is an endpoint. The
+ six genuine reflection progressions inside that witness are `(1, 14, 13)`, `(2, 13, 14)`,
   `(2, 10, 20)`, `(4, 14, 10)`, `(5, 13, 11)` and `(14, 4, 20)`. The claim also labels a
-  19-number list as the range `N = 1..22`, so it is three entries short, and the three
-  missing values are all 8.
+ 19-number list as the range `N = 1..22`, so it is three entries short, and the three
+ missing values are all 8.
 
 ### 11.3 What the variants are, and one of them is redundant
 
@@ -673,14 +673,14 @@ used.
 Two results, and the first is structural:
 
 - **At m = 3 the Heisenberg quotient has NO 4-term arithmetic progressions at all.**
-  Every element of H_3 has order dividing 3, since (x,y,t)^3 = (0, 0, 3t + 3xy) = 0, so
-  a 4-term progression cannot have four distinct points. The progression length is
-  bounded by the exponent of the group, and the maximum 4-AP-free subset is the whole
-  group.
+ Every element of H_3 has order dividing 3, since (x,y,t)^3 = (0, 0, 3t + 3xy) = 0, so
+ a 4-term progression cannot have four distinct points. The progression length is
+ bounded by the exponent of the group, and the maximum 4-AP-free subset is the whole
+ group.
 - **At m = 4 the nilmanifold is measurably harder to be free of 4-APs than the torus.**
-  Elements of order 8 appear ((x,y,t)^4 = (0, 0, 2xy)), 1664 distinct 4-APs live on
-  64 points, and the maximum 4-AP-free subset has exactly 32 elements - density exactly
-  **1/2**, against the cyclic group's **3/4**.
+ Elements of order 8 appear ((x,y,t)^4 = (0, 0, 2xy)), 1664 distinct 4-APs live on
+ 64 points, and the maximum 4-AP-free subset has exactly 32 elements - density exactly
+ **1/2**, against the cyclic group's **3/4**.
 
 The 4-AP-free density therefore drops from 3/4 to 1/2 at the first order where the
 comparison is non-trivial. That is evidence FOR the obstruction-tower claim: k = 4 is
@@ -823,7 +823,7 @@ between two asymptotic regimes of the same problem.
 
 This document explicitly does **not** claim:
 
-- to have solved, advanced, or improved upon Erdos Problem #142;
+- to have solved, advanced, or improved upon Erdős Problem #142;
 - to have proved any new bound on `r_k(N)`;
 - to have improved the state of the art for any three-term or longer progression bound;
 - that the local density function determines the global extremal function;
