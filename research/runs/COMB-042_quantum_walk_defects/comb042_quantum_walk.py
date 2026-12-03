@@ -34,6 +34,7 @@ import json
 import math
 import pathlib
 import time
+from typing import Any
 
 import numpy as np
 
@@ -47,7 +48,7 @@ def behrend_set(n: int, d: int = 4, m: int = 6) -> list[int]:
     """A Behrend-type 3-AP-free set: base-m digits in [0, m/2) on a fixed sphere."""
     half = m // 2
     digits = [tuple(x) for x in np.ndindex(*([half] * d))]
-    sums = {}
+    sums: dict[int, list[tuple[int, ...]]] = {}
     for v in digits:
         sums.setdefault(sum(t * t for t in v), []).append(v)
     best: list[int] = []
@@ -159,8 +160,8 @@ def main() -> int:
         "block_control": list(range(N // 2, N // 2 + size)),
     }
     for name, ds in sets.items():
-        rec = {"name": name, "size": len(ds), "defects": list(ds),
-               "ap_free": is_ap_free(ds) if name != "block_control" else False}
+        rec: dict[str, Any] = {"name": name, "size": len(ds), "defects": list(ds),
+                               "ap_free": is_ap_free(ds) if name != "block_control" else False}
         for t in (20, 40, 80):
             m = hadamard_walk(set(ds), t, half)
             rec["t%d" % t] = {k: round(v, 8) for k, v in m.items()}

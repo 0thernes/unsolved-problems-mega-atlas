@@ -1,6 +1,7 @@
 # SPDX-License-Identifier: Apache-2.0
 # Copyright (c) 2026 Alexander Stephen Donahue
-import pathlib, json
+import json
+import pathlib
 RUN = pathlib.Path(__file__).resolve().parent
 d = json.loads((RUN / "results" / "comb044.json").read_text(encoding="utf-8"))
 runs = {r["m"]: r for r in d["runs"]}

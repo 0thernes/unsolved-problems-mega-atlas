@@ -36,6 +36,7 @@ import json
 import math
 import pathlib
 import time
+from typing import Any
 
 import numpy as np
 from scipy.optimize import Bounds, LinearConstraint, milp
@@ -124,7 +125,7 @@ def main() -> int:
     out: dict[str, object] = {"generated": time.strftime("%Y-%m-%dT%H:%M:%S")}
     rows = []
     for m in (3, 4, 5):
-        rec = {"m": m, "points_per_group": m ** 3}
+        rec: dict[str, Any] = {"m": m, "points_per_group": m ** 3}
         for k in (4, 5):
             for tag, heis in (("abelian_A", False), ("heisenberg_H", True)):
                 els, aps = k_aps(m, k, heis)

@@ -36,6 +36,7 @@ import math
 import os
 import pathlib
 import time
+from typing import Any
 
 import numpy as np
 from scipy.optimize import Bounds, LinearConstraint, milp
@@ -263,7 +264,7 @@ def main() -> int:
         caps = cyclic_4aps(m)
         h = max_free(m ** 3, haps, fixed=[0])
         c = max_free(m, caps)
-        row = {"m": m,
+        row: dict[str, Any] = {"m": m,
                "heisenberg": {"points": m ** 3, "aps": len(haps), "size": h["size"],
                               "status": h["status"], "elapsed_s": h["elapsed_s"]},
                "cyclic": {"points": m, "aps": len(caps), "size": c["size"],

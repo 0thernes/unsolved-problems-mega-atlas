@@ -1,7 +1,9 @@
 # SPDX-License-Identifier: Apache-2.0
 # Copyright (c) 2026 Alexander Stephen Donahue
-import pathlib, re, json
+import json
 import os
+import pathlib
+import re
 MEGA = pathlib.Path(__file__).resolve().parents[3] / 'docs' / 'ERDOS_142_LOCAL_DENSITY.md'
 ATLAS = pathlib.Path(os.environ.get('ERDOS_142_ATLAS_MD', 'ERDOS_142_ATLAS.md'))
 
@@ -23,7 +25,7 @@ def audit(text):
     out = {}
     for label, pat in AUDIT.items():
         rx = re.compile(pat, re.M)
-        hits = [(i + 1, l.strip()) for i, l in enumerate(text.split(chr(10))) if rx.search(l)]
+        hits = [(i + 1, line.strip()) for i, line in enumerate(text.split(chr(10))) if rx.search(line)]
         out[label] = hits
     return out
 
@@ -31,7 +33,6 @@ def fix_prose(text):
     lines = text.split(chr(10))
     changed = 0
     for i, line in enumerate(lines):
-        orig = line
         in_table = line.lstrip().startswith('|')
         in_code = line.lstrip().startswith('~~~')
         if not in_table and not in_code:
@@ -46,7 +47,7 @@ def fix(text):
     # 2. spaced hyphen used as a dash -> em dash
     text = text.replace(' -- ', ' - ')
     # 3. strip trailing whitespace on every line
-    text = chr(10).join(l.rstrip() for l in text.split(chr(10)))
+    text = chr(10).join(line.rstrip() for line in text.split(chr(10)))
     # 4. collapse double spaces inside prose only (not table rows, not code fences)
     lines = text.split(chr(10))
     in_code = False
@@ -72,6 +73,6 @@ for p in (MEGA, ATLAS):
     report[str(p.name)]['changed'] = changed
     report[str(p.name)]['lines'] = len(before.split(chr(10)))
     for label in ('ai-jargon 1/1', 'ai-jargon brand-new', 'hyphen dash', 'Erdos unaccented', 'repeated word', 'e.g. comma'):
-        for i, l in a.get(label, [])[:4]:
-            report.setdefault('samples', {})[label + ' @' + str(i)] = l[:120]
+        for i, line in a.get(label, [])[:4]:
+            report.setdefault('samples', {})[label + ' @' + str(i)] = line[:120]
 print(json.dumps(report, indent=1, ensure_ascii=False))

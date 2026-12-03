@@ -38,9 +38,8 @@ import json
 import math
 import pathlib
 import time
-
-import itertools
 from itertools import product
+from typing import Any
 
 import numpy as np
 from scipy.optimize import Bounds, LinearConstraint, milp
@@ -117,7 +116,9 @@ def rk_cyclic(n: int, k: int) -> int:
     rows, cols, data = [], [], []
     for r, ap in enumerate(aps):
         for v in ap:
-            rows.append(r); cols.append(v); data.append(1.0)
+            rows.append(r)
+            cols.append(v)
+            data.append(1.0)
     mat = coo_matrix((data, (rows, cols)), shape=(max(len(aps), 1), n)).tocsr()
     if not aps:
         _RK[key] = n
@@ -164,7 +165,7 @@ def coset_constraints(els, mul, k: int):
         if key in seen_subgroups:
             continue
         seen_subgroups.add(key)
-        cosets = {}
+        cosets: dict[frozenset[Any], list[int]] = {}
         for g in els:
             coset = frozenset(mul(g, s) for s in sub)
             cosets.setdefault(coset, []).append(idx[g])
@@ -180,10 +181,14 @@ def max_free_coset(n: int, constraints, time_limit: float = 300.0):
     rows, cols, data = [], [], []
     for r, (members, bound) in enumerate(constraints):
         for v in members:
-            rows.append(r); cols.append(v); data.append(1.0)
+            rows.append(r)
+            cols.append(v)
+            data.append(1.0)
     mat = coo_matrix((data, (rows, cols)), shape=(len(constraints), n)).tocsr()
-    lb = np.zeros(n); ub = np.ones(n)
-    lb[0] = 1.0; ub[0] = 1.0
+    lb = np.zeros(n)
+    ub = np.ones(n)
+    lb[0] = 1.0
+    ub[0] = 1.0
     t0 = time.time()
     res = milp(c=-np.ones(n),
                constraints=LinearConstraint(mat, -np.inf, np.array([b for _, b in constraints], dtype=float)),
@@ -205,7 +210,7 @@ def main() -> int:
     out: dict[str, object] = {"generated": time.strftime("%Y-%m-%dT%H:%M:%S")}
     rows = []
     for m, dim3, dim4 in ((3, 3, 4), (4, 3, 4), (5, 3, 4)):
-        rec = {"m": m}
+        rec: dict[str, Any] = {"m": m}
         groups = {
             "A_m3_abelian": (abelian(m, 3), 3),
             "H_m3_heisenberg": (heisenberg(m), 3),
