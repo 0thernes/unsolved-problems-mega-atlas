@@ -59,7 +59,7 @@ def test_html_dashboard_has_strict_csp_and_disaggregated_fields():
 def test_crosswalk_carries_kind_solved_and_advisory_policy():
     cw = json.loads(lts.CROSSWALK.read_text(encoding="utf-8"))
     assert cw["status"] == "ok"
-    assert cw["atlas_problems"] == 2000
+    assert cw["atlas_problems"] == 2006
     assert cw["matched_atlas_problems"] == len(cw["matches"])
     assert cw["matched_atlas_problems"] >= 150
     assert cw.get("curated_override_problems", 0) >= 150

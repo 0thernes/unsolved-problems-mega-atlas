@@ -1,46 +1,46 @@
 ====================================================================================================================
-  V2.11.0 MEGA-ATLAS OF HUMANITY'S 2,000 UNSOLVED, OPEN & HARD PROBLEMS (NOV 2026)
+  V2.12.0 MEGA-ATLAS OF HUMANITY'S 2,006 UNSOLVED, OPEN & HARD PROBLEMS (NOV 2026)
   Author: Alexander Stephen Donahue (Independent Researcher, Spokane, WA, USA | ORCID: 0009-0006-8168-9648) | Dual License: CC BY 4.0 (Data) / Apache-2.0 (Code)
-  8 Pillars | 28 Superdomains | 8 Substrates | 7 Layers | 6,108 Edges (0 Art. Pts, Python) | 103 Audited Lean 4.35.0 Model Theorems
+  8 Pillars | 28 Superdomains | 8 Substrates | 7 Layers | 6,136 Edges (0 Art. Pts, Python) | 103 Audited Lean 4.35.0 Model Theorems
 ====================================================================================================================
 
 [1] EXECUTIVE SUMMARY METRICS
 --------------------------------------------------------------------------------------------------------------------
-  atlas_version                       : 2.11.0
+  atlas_version                       : 2.12.0
   reference_year                      : 2026
   author                              : Alexander Stephen Donahue
   orcid                               : 0009-0006-8168-9648
   affiliation                         : Independent Researcher, Spokane, WA, USA
-  total_problems                      : 2000
-  raw_authored_before_dedup           : 2012
-  duplicates_merged                   : 12
+  total_problems                      : 2006
+  raw_authored_before_dedup           : 2020
+  duplicates_merged                   : 14
   total_macro_pillars                 : 8
   total_superdomains                  : 28
-  total_subdomains                    : 1851
-  total_graph_edges                   : 6108
-  cross_superdomain_edges             : 2215
+  total_subdomains                    : 1857
+  total_graph_edges                   : 6136
+  cross_superdomain_edges             : 2230
   cross_superdomain_edge_pct          : 36.3
-  cross_pillar_edges                  : 1152
-  cross_pillar_edge_pct               : 18.9
+  cross_pillar_edges                  : 1163
+  cross_pillar_edge_pct               : 19.0
   connected_components                : 1
-  largest_component_size              : 2000
+  largest_component_size              : 2006
   articulation_points                 : 0
   graph_bridges                       : 0
   unresolved_raw_links_count          : 0
-  avg_degree                          : 6.11
+  avg_degree                          : 6.12
   num_communities                     : 14
   ai_claims_nov2026_count             : 12
-  verification_flag_counts            : {'primary-registry-indexed': 1035, 'ai-assisted-editorial-synthesis': 942, 'ai-claim-under-audit-nov2026': 12, 'disputed-human-claim': 11}
-  margin_role_counts                  : {'Intra-Pillar Bridge (Cross-Superdomain)': 1133, 'Core Intra-Pillar Specialist': 509, 'Trans-Pillar Boundary Interface': 289, 'Apex Multi-Pillar Keystone (3+ Adjacent Pillars)': 69}
+  verification_flag_counts            : {'primary-registry-indexed': 1038, 'ai-assisted-editorial-synthesis': 945, 'ai-claim-under-audit-nov2026': 12, 'disputed-human-claim': 11}
+  margin_role_counts                  : {'Intra-Pillar Bridge (Cross-Superdomain)': 1134, 'Core Intra-Pillar Specialist': 509, 'Trans-Pillar Boundary Interface': 293, 'Apex Multi-Pillar Keystone (3+ Adjacent Pillars)': 70}
   mean_difficulty                     : 8.13
-  mean_tractability                   : 6.78
+  mean_tractability                   : 6.77
   mean_impact                         : 7.13
-  mean_interdisciplinarity            : 7.27
-  mean_titan_index                    : 7.25
+  mean_interdisciplinarity            : 7.28
+  mean_titan_index                    : 7.26
   mean_css_score                      : 57.05
-  mean_hardness_tractability_gradient : 1.35
+  mean_hardness_tractability_gradient : 1.36
   mean_css_titan_margin               : -15.5
-  mean_bridge_margin_ratio            : 0.135
+  mean_bridge_margin_ratio            : 0.136
   mean_adjacent_pillars               : 0.61
   median_year                         : 1980
   oldest_year                         : -500
@@ -48,7 +48,7 @@
   median_age_years                    : 46
   total_benchmarks                    : 20
   total_contrasts                     : 15
-  total_external_registries           : 16
+  total_external_registries           : 17
   total_lefttosolve_programs          : 26
   total_author_frontier_preprints     : 20
 
@@ -110,7 +110,8 @@
 | Wikipedia Lists of Unsolved Problems ( | ~1,200+ distinct entries across 20+ li | ~1,100+ open                           | Broadest public cross-disciplinary map |
 | NAE 14 Grand Challenges & DARPA/DOE Ea | ~100+ flagship technology targets      | ~90+ active engineering frontiers      | Dominates Quadrant 1 (Near-Term Civili |
 | PhilPapers Survey & Metaphysics/Ethics | ~100+ enduring philosophical problems  | ~100% actively contested (up to 2,526  | AI alignment & digital sentience turne |
-| This V2.11.0 Unified Mega-Atlas (A. S. | 2,000 strictly deduplicated biconnecte | 100% active open/hard/unverified front | Unified biconnected cross-disciplinary |
+| Discovered Materials Grand Challenges  | 5 grand challenges ($1M total prize po | 5 open as of the 2026-12-03 page fetch | Opened November 2026. Index and five c |
+| This V2.12.0 Unified Mega-Atlas (A. S. | 2,006 strictly deduplicated biconnecte | 100% active open/hard/unverified front | Unified biconnected cross-disciplinary |
 +----------------------------------------+----------------------------------------+----------------------------------------+----------------------------------------+
 
 [4] 8 MACRO-PILLARS COMPARATIVE SCORECARD
@@ -118,10 +119,10 @@
 +----------------------------------+---------------+-----------+-----------------+------------------------+-------------+------------------+-------------+----------------------------------+
 | Macro_Pillar                     | Problem_Count | Share_Pct | Mean_Difficulty | Mean_Tractability_2050 | Mean_Impact | Mean_Titan_Index | Median_Year | Dominant_Bottleneck              |
 +==================================+===============+===========+=================+========================+=============+==================+=============+==================================+
-| Pure Mathematics                 | 596           | 29.8      | 8.77            | 5.12                   | 5.39        | 6.47             | 1971        | Mathematical Tools Missing       |
-| Logic, Statistics & Computing    | 199           | 9.9       | 8.46            | 6.29                   | 6.46        | 7.07             | 1986        | Mathematical Tools Missing       |
-| Fundamental Physics & Cosmos     | 201           | 10.1      | 8.11            | 7.18                   | 7.33        | 7.4              | 1983        | Measurement / Instrumentation Li |
-| Matter, Materials & Chemistry    | 196           | 9.8       | 7.79            | 8.06                   | 7.82        | 7.51             | 1980        | Multiscale Coupling Complexity   |
+| Pure Mathematics                 | 597           | 29.8      | 8.77            | 5.11                   | 5.39        | 6.47             | 1972        | Mathematical Tools Missing       |
+| Logic, Statistics & Computing    | 201           | 10.0      | 8.46            | 6.26                   | 6.45        | 7.07             | 1986        | Mathematical Tools Missing       |
+| Fundamental Physics & Cosmos     | 201           | 10.0      | 8.11            | 7.18                   | 7.33        | 7.4              | 1983        | Measurement / Instrumentation Li |
+| Matter, Materials & Chemistry    | 199           | 9.9       | 7.79            | 8.04                   | 7.83        | 7.52             | 1979        | Multiscale Coupling Complexity   |
 | Life, Mind & Medicine            | 224           | 11.2      | 7.58            | 8.33                   | 8.55        | 7.81             | 1981        | Multiscale Coupling Complexity   |
 | AI, Quantum Tech, Hardware & Sys | 205           | 10.2      | 7.99            | 7.95                   | 8.58        | 7.93             | 2008        | Materials / Physical Limit       |
 | Engineering, Design, Earth & Ene | 202           | 10.1      | 7.39            | 8.47                   | 8.38        | 7.68             | 1977        | Materials / Physical Limit       |
@@ -131,24 +132,24 @@
 [5] 28 SUPERDOMAINS ASCII DISTRIBUTION HISTOGRAM
 --------------------------------------------------------------------------------------------------------------------
   Number Theory & Arithmetic                       | ############################ 164 ( 8.2%) | D:8.7 T:4.3 I:5.5
-  Algebra, Group & Category Theory                 | ###################......... 109 ( 5.5%) | D:8.8 T:5.1 I:6.2
-  Geometry & Topology                              | ##################.......... 106 ( 5.3%) | D:8.8 T:5.2 I:4.8
+  Algebra, Group & Category Theory                 | ###################......... 109 ( 5.4%) | D:8.8 T:5.1 I:6.2
+  Geometry & Topology                              | ##################.......... 107 ( 5.3%) | D:8.8 T:5.2 I:4.9
   Analysis, Calculus, PDEs & Dynamics              | #################...........  98 ( 4.9%) | D:9.0 T:5.5 I:5.5
-  Combinatorics & Graph Theory                     | ####################........ 119 ( 6.0%) | D:8.6 T:5.9 I:4.9
-  Mathematical Logic, Set Theory & Computability   | ##########..................  59 ( 3.0%) | D:8.6 T:5.6 I:5.1
+  Combinatorics & Graph Theory                     | ####################........ 119 ( 5.9%) | D:8.6 T:5.9 I:4.9
+  Mathematical Logic, Set Theory & Computability   | ##########..................  59 ( 2.9%) | D:8.6 T:5.6 I:5.1
   Probability, Stochastic Processes & Statistics   | ###########.................  64 ( 3.2%) | D:8.3 T:6.7 I:6.5
-  Computer Science, Complexity, Crypto & Info Theo | #############...............  76 ( 3.8%) | D:8.5 T:6.4 I:7.5
-  Quantum Mechanics, QFT & Particle Physics        | ###########.................  67 ( 3.4%) | D:8.2 T:6.7 I:7.1
-  Spacetime, Gravity, Time, Dimensions & Holograph | ###########.................  67 ( 3.4%) | D:8.7 T:6.3 I:7.6
-  Astrophysics, Cosmology & Astrobiology           | ###########.................  67 ( 3.4%) | D:7.4 T:8.5 I:7.3
-  Condensed Matter, Solid-State & Quantum Material | ###########.................  67 ( 3.4%) | D:7.8 T:7.8 I:7.5
+  Computer Science, Complexity, Crypto & Info Theo | #############...............  78 ( 3.9%) | D:8.5 T:6.3 I:7.4
+  Quantum Mechanics, QFT & Particle Physics        | ###########.................  67 ( 3.3%) | D:8.2 T:6.7 I:7.1
+  Spacetime, Gravity, Time, Dimensions & Holograph | ###########.................  67 ( 3.3%) | D:8.7 T:6.3 I:7.6
+  Astrophysics, Cosmology & Astrobiology           | ###########.................  67 ( 3.3%) | D:7.4 T:8.5 I:7.3
+  Condensed Matter, Solid-State & Quantum Material | ############................  69 ( 3.4%) | D:7.9 T:7.7 I:7.5
   Fluids, Gases, Plasmas & Non-Equilibrium Matter  | ###########.................  62 ( 3.1%) | D:7.8 T:7.9 I:7.6
-  Chemistry, Catalysis & Molecular Sciences        | ###########.................  67 ( 3.4%) | D:7.8 T:8.4 I:8.4
+  Chemistry, Catalysis & Molecular Sciences        | ############................  68 ( 3.4%) | D:7.8 T:8.4 I:8.4
   Biology, Evolution, Origin of Life & Ecology     | ##############..............  81 ( 4.0%) | D:7.5 T:8.1 I:7.9
   Neuroscience, Consciousness & Sentience          | ############................  68 ( 3.4%) | D:7.5 T:8.2 I:8.4
-  Medicine, Pharmacology, Longevity & Bioengineeri | #############...............  75 ( 3.8%) | D:7.8 T:8.7 I:9.4
+  Medicine, Pharmacology, Longevity & Bioengineeri | #############...............  75 ( 3.7%) | D:7.8 T:8.7 I:9.4
   Artificial Intelligence, ML & Digital Simulation | ##########..................  58 ( 2.9%) | D:8.1 T:7.6 I:9.1
-  Quantum Computing & Quantum Information          | ########....................  47 ( 2.4%) | D:8.4 T:7.5 I:7.9
+  Quantum Computing & Quantum Information          | ########....................  47 ( 2.3%) | D:8.4 T:7.5 I:7.9
   Electronics, Photonics & Computing Hardware      | ########....................  48 ( 2.4%) | D:7.6 T:8.4 I:8.5
   Systems, Control, Robotics & Cybernetics         | #########...................  52 ( 2.6%) | D:7.9 T:8.3 I:8.8
   Mechanical, Aerospace, Structural & Civil Engine | #########...................  54 ( 2.7%) | D:7.6 T:8.5 I:8.2
@@ -157,7 +158,7 @@
   Energy, Environment, Food & Sustainability       | ########....................  48 ( 2.4%) | D:7.4 T:8.5 I:9.1
   Philosophy, Metaphysics, Epistemology & Ethics   | ###########.................  62 ( 3.1%) | D:8.2 T:3.6 I:7.6
   Economics, Game Theory, Finance & Social Systems | ##########..................  60 ( 3.0%) | D:7.6 T:7.0 I:8.7
-  Linguistics, Archaeology, History, Law & Aesthet | #########...................  55 ( 2.8%) | D:7.4 T:7.0 I:7.0
+  Linguistics, Archaeology, History, Law & Aesthet | #########...................  55 ( 2.7%) | D:7.4 T:7.0 I:7.0
 
 [6] PROBLEM TYPE x EPISTEMIC CLASS
 --------------------------------------------------------------------------------------------------------------------
@@ -167,14 +168,14 @@
 | Classification / Structural Proble | 0                          | 20                    | 107              | 11                      | 1                       | 139   |
 | Computational Complexity Separatio | 1                          | 0                     | 54               | 11                      | 0                       | 66    |
 | Conjecture                         | 0                          | 0                     | 520              | 10                      | 0                       | 530   |
-| Design / Optimization Frontier     | 61                         | 1                     | 34               | 38                      | 1                       | 135   |
+| Design / Optimization Frontier     | 61                         | 1                     | 35               | 41                      | 1                       | 139   |
 | Existence/Uniqueness Proof         | 0                          | 1                     | 72               | 21                      | 0                       | 94    |
 | Fundamental Mystery                | 2                          | 172                   | 7                | 139                     | 4                       | 324   |
-| Hard Engineering Challenge         | 271                        | 11                    | 1                | 48                      | 1                       | 332   |
+| Hard Engineering Challenge         | 272                        | 11                    | 1                | 48                      | 1                       | 333   |
 | Measurement / Experimental Frontie | 6                          | 108                   | 0                | 54                      | 1                       | 169   |
 | Paradox / Foundational Apory       | 0                          | 9                     | 14               | 32                      | 51                      | 106   |
-| Theoretical Unification            | 1                          | 6                     | 39               | 53                      | 6                       | 105   |
-| Total                              | 342                        | 328                   | 848              | 417                     | 65                      | 2000  |
+| Theoretical Unification            | 1                          | 6                     | 40               | 53                      | 6                       | 106   |
+| Total                              | 343                        | 328                   | 850              | 420                     | 65                      | 2006  |
 +------------------------------------+----------------------------+-----------------------+------------------+-------------------------+-------------------------+-------+
 
 [7] TOP 40 KEYSTONE DOMINO HUBS
@@ -197,15 +198,15 @@
 | 13   | QC-001    | Scalable Fault-Tolerant Quantum Comp | AI, Quantum Tech, Hardware & Systems | 9                | 9                 | 10                    | 9.4         | 44           | 24                 |
 | 14   | NT-007    | abc Conjecture (Oesterlé-Masser)     | Pure Mathematics                     | 10               | 4                 | 8                     | 8.6         | 36           | 2                  |
 | 15   | ECON-003  | Global Collective Action & Tragedy o | Philosophy, Social & Humanities      | 9                | 6                 | 10                    | 9.61        | 45           | 32                 |
-| 16   | MED-002   | Zero-Failure In Silico Drug Design & | Life, Mind & Medicine                | 9                | 8                 | 10                    | 9.39        | 42           | 19                 |
-| 17   | HW-001    | Post-Moore Computing Paradigm Beyond | AI, Quantum Tech, Hardware & Systems | 8                | 9                 | 10                    | 9.02        | 39           | 19                 |
-| 18   | AI-002    | True Out-of-Distribution Causal Reas | AI, Quantum Tech, Hardware & Systems | 9                | 8                 | 10                    | 9.39        | 42           | 30                 |
-| 19   | AI-001    | AI Alignment, Scalable Oversight & V | AI, Quantum Tech, Hardware & Systems | 10               | 6                 | 10                    | 9.94        | 42           | 26                 |
-| 20   | CHEM-001  | Many-Body Electronic Structure & Exp | Matter, Materials & Chemistry        | 9                | 7                 | 10                    | 9.38        | 41           | 31                 |
+| 16   | HW-001    | Post-Moore Computing Paradigm Beyond | AI, Quantum Tech, Hardware & Systems | 8                | 9                 | 10                    | 9.03        | 41           | 21                 |
+| 17   | CHEM-001  | Many-Body Electronic Structure & Exp | Matter, Materials & Chemistry        | 9                | 7                 | 10                    | 9.4         | 43           | 31                 |
+| 18   | MED-002   | Zero-Failure In Silico Drug Design & | Life, Mind & Medicine                | 9                | 8                 | 10                    | 9.39        | 42           | 19                 |
+| 19   | AI-002    | True Out-of-Distribution Causal Reas | AI, Quantum Tech, Hardware & Systems | 9                | 8                 | 10                    | 9.39        | 42           | 30                 |
+| 20   | AI-001    | AI Alignment, Scalable Oversight & V | AI, Quantum Tech, Hardware & Systems | 10               | 6                 | 10                    | 9.94        | 42           | 26                 |
 | 21   | NEURO-002 | The Neural Code & Compositional Repr | Life, Mind & Medicine                | 9                | 8                 | 9                     | 9.03        | 40           | 20                 |
-| 22   | BIO-001   | Abiogenesis: Origin of Life & RNA-to | Life, Mind & Medicine                | 10               | 6                 | 9                     | 9.55        | 35           | 23                 |
-| 23   | SYS-002   | Formal Runtime Safety & Zero-Fatalit | AI, Quantum Tech, Hardware & Systems | 9                | 8                 | 10                    | 9.35        | 35           | 18                 |
-| 24   | GEOM-001  | Hodge Conjecture                     | Pure Mathematics                     | 10               | 2                 | 6                     | 7.85        | 29           | 3                  |
+| 22   | GEOM-001  | Hodge Conjecture                     | Pure Mathematics                     | 10               | 2                 | 6                     | 7.87        | 32           | 5                  |
+| 23   | BIO-001   | Abiogenesis: Origin of Life & RNA-to | Life, Mind & Medicine                | 10               | 6                 | 9                     | 9.55        | 35           | 23                 |
+| 24   | SYS-002   | Formal Runtime Safety & Zero-Fatalit | AI, Quantum Tech, Hardware & Systems | 9                | 8                 | 10                    | 9.35        | 35           | 18                 |
 | 25   | GEO-003   | Exact Thresholds & Early Warnings of | Engineering, Design, Earth & Energy  | 9                | 8                 | 10                    | 9.54        | 34           | 19                 |
 | 26   | ANL-001   | 3D Navier–Stokes Existence and Smoot | Pure Mathematics                     | 10               | 7                 | 9                     | 9.33        | 33           | 17                 |
 | 27   | GEOM-003  | Sphere Packing Optimal Density in Ge | Pure Mathematics                     | 9                | 5                 | 6                     | 7.5         | 29           | 9                  |
@@ -286,7 +287,7 @@
      Contrast: Economics breaks representative-agent aggregation (Sonnenschein-Mantel-Debreu); High-Dim Stats/Causal Inference hits confounder & polynomial-time barriers.
      Asymmetr: Better macro models stabilize global crises; better causal inference revolutionizes policy, medicine & AI.
 
-[9] COMPLETE EXHAUSTIVE CATALOG OF ALL 2,000 PROBLEMS
+[9] COMPLETE EXHAUSTIVE CATALOG OF ALL 2,006 PROBLEMS
 ====================================================================================================================
 
 ==================== PILLAR 1: PURE MATHEMATICS ====================
@@ -3298,17 +3299,17 @@
   Links/Ind : NT-007,COMB-002,CS-001 | Industries: Algebraic Geometry Codes (Weierstrass Semigroups), Commutative Algebra, Combinatorics | Axis: Asymptotic & Low-Genus Exhaustion vs. Arbitrary-Conductor Additive Monoids
 ------------------------------------------------------------------------------------------------
 
---- SUPERDOMAIN: Geometry & Topology (106 Problems) ---
+--- SUPERDOMAIN: Geometry & Topology (107 Problems) ---
 [GEOM-001] Hodge Conjecture
   Subdomain : Algebraic Geometry | Conjecture | Formal-Deductive | 1950 (76y) | W. V. D. Hodge | Registry: Clay Mathematics Institute Millennium Prize Problems (2000)
   Status    : Partially Solved / Special Cases | Flag: primary-registry-indexed | AI Nov2026: No credible AI proof claim; partial Hodge-theoretic foundations formalized in Lean 4 Mathlib, while algebraic-cycle existence remains far beyond current ATP/LLM reach.
-  Scores    : CSS=74.82/100 | Titan=7.85 | Diff=10 Tract=2 Impact=6 Interdisc=7 Deg=29 (XP=3)
+  Scores    : CSS=75.18/100 | Titan=7.87 | Diff=10 Tract=2 Impact=6 Interdisc=7 Deg=32 (XP=5)
   Question  : On any smooth projective complex algebraic variety, is every rational Hodge cohomology class of type (k, k) a rational linear combination of fundamental classes of algebraic subvarieties?
   Formula   : Hdg^k(X) = H^{2k}(X, ℚ) ∩ H^{k,k}(X) = span_ℚ([Z] : Z ⊂ X algebraic)?
   Bottleneck: Conceptual / Paradigmatic Gap | Scale: Scale-Invariant / Abstract Formal | Verify: Formal Mathematical Proof
   Approaches: Grothendieck pure motives & Standard Conjectures; Cattani-Deligne-Kaplan algebraicity of Hodge loci; derived categories of coherent sheaves; mirror symmetry & period domains
-  2026 State: Proved for k=1 (Lefschetz (1,1) theorem), uniruled threefolds, cubic fourfolds, and low-dimensional abelian varieties; integral Hodge conjecture fails (Atiyah-Hirzebruch, Totaro); general case wide open.
-  Links/Ind : ALG-061,NT-045,GEOM-011,NT-006,NT-008 | Industries: Pure Mathematics, Theoretical High-Energy Physics, Algebraic Computation | Axis: Topological Cohomology vs. Polynomial Algebraic Subvarieties
+  2026 State: Proved for k=1 (Lefschetz (1,1) theorem), uniruled threefolds, cubic fourfolds, and low-dimensional abelian varieties; integral Hodge conjecture fails (Atiyah-Hirzebruch, Totaro); general case wide open. Simpson (Theoretical Computer Science 392 (2008) 128–140, doi:10.1016/j.tcs.2007.10.008) noted that the conjecture would make algebraicity of a given topological cycle decidable. HCC-001 and HCC-002 are owner-proposed candidates asking for catalytic-space versions of that search; they are not published problems and do not change the status of the Hodge conjecture.
+  Links/Ind : ALG-061,NT-045,GEOM-011,NT-006,NT-008,HCC-001,HCC-002 | Industries: Pure Mathematics, Theoretical High-Energy Physics, Algebraic Computation | Axis: Topological Cohomology vs. Polynomial Algebraic Subvarieties
 ------------------------------------------------------------------------------------------------
 [GEOM-002] Smooth 4-Dimensional Poincaré Conjecture (SPC4)
   Subdomain : Differential & 4-Manifold Topology | Classification / Structural Problem | Formal-Deductive | 1961 (65y) | Stephen Smale / John Milnor / Michael Freedman | Registry: Kirby Problem List (Problem 4.1) / Last Unresolved Poincaré Dimension
@@ -4464,6 +4465,17 @@
   Approaches: Eastwood-Norbury proof for n=4, Mazur-Petrenko symbolic polynomial positivity, hyperbolic monopole / Berry-Robbins spin-statistics geometry, real algebraic geometry
   2026 State: Proved for n <= 4 and special symmetric configurations, yet general n >= 5 remains open after 25 years despite overwhelming numerical positivity.
   Links/Ind : QM-001,GEOM-001,QM-002 | Industries: Mathematical Physics, Spin-Statistics Geometry, Real Algebraic Geometry | Axis: Geometric Spin-Statistics Construction vs. High-Degree Determinant Positivity
+------------------------------------------------------------------------------------------------
+[HCC-002] Owner-Proposed: Hodge Decidability with Catalytic Space Bounds
+  Subdomain : Decidability of Hodge Classes | Theoretical Unification | Formal-Deductive | 2026 (0y) | Alexander Stephen Donahue (owner-proposed candidate, 2026). Not a published conjecture. | Registry: Owner-proposed candidate (Alexander Stephen Donahue, December 2026); not taken from a published problem list
+  Status    : Completely Open | Flag: ai-assisted-editorial-synthesis | AI Nov2026: Owner-proposed candidate, not an established literature problem and not an AI proof claim. Checked citations only: Buhrman, Cleve, Koucký, Loff, and Speelman, STOC 2014, doi:10.1145/2591796.2591874; Cook and Mertz, STOC 2024, doi:10.1145/3618260.3649664; Simpson, Theoretical Computer Science 392 (2008) 128–140, doi:10.1016/j.tcs.2007.10.008.
+  Scores    : CSS=58.72/100 | Titan=7.5 | Diff=9 Tract=3 Impact=6 Interdisc=9 Deg=5 (XP=4)
+  Question  : Can Simpson's observation — that the Hodge conjecture would make it decidable whether a given topological cycle on a smooth projective variety over the algebraic complex numbers is algebraic — be stated with an explicit catalytic space bound on the resulting procedure?
+  Formula   : Hodge conjecture ⇒ a decision procedure for algebraicity of a given cycle, and that procedure lies in a stated catalytic-space class?
+  Bottleneck: Conceptual / Paradigmatic Gap | Scale: Scale-Invariant / Abstract Formal | Verify: Formal Mathematical Proof
+  Approaches: Simpson, Algebraic cycles from a computational point of view, Theoretical Computer Science 392(1–3) (2008) 128–140, doi:10.1016/j.tcs.2007.10.008, states the decidability implication and suggests searching for algebraic representatives of known Hodge classes. Catalytic space is the Buhrman–Cleve–Koucký–Loff–Speelman model (STOC 2014, doi:10.1145/2591796.2591874). The space-bounded form is the owner's candidate, not Simpson's statement.
+  2026 State: Owner-proposed candidate, December 2026. Simpson's 2008 implication is published; a catalytic space bound on it is not a published problem. This record does not assert that the Hodge conjecture is decided, and GEOM-001 stays open.
+  Links/Ind : GEOM-001,CS-005,HCC-001,AI-005,SUB-037 | Industries: Pure Mathematics, Formal Verification, Computational Complexity | Axis: A published decidability implication of the Hodge conjecture vs. an unstated catalytic space bound
 ------------------------------------------------------------------------------------------------
 
 --- SUPERDOMAIN: Analysis, Calculus, PDEs & Dynamics (98 Problems) ---
@@ -7457,7 +7469,7 @@
 [SUB-037] Automated Formalization-Statement Fidelity Auditing for Million-Line AI Proof Archives
   Subdomain : Formal Verification & Statement Fidelity | Hard Engineering Challenge | Hybrid Formal-Empirical | 2026 (0y) | Kevin Buzzard / Terence Tao / Andrew Sutherland / 2026 AI-Math Community | Registry: ProofAtlas / Lean Prover Community / 2026 AI-Math Verification Crisis
   Status    : Active Breakthroughs / Frontier | Flag: primary-registry-indexed | AI Nov2026: DIRECTLY TRIGGERED BY NOV 20, 2026 RH LEAN CLAIM & SEPT 8 NAVIER–STOKES DISPUTE — defining crisis of AI-assisted math.
-  Scores    : CSS=60.80/100 | Titan=8.97 | Diff=9 Tract=8 Impact=10 Interdisc=9 Deg=7 (XP=5)
+  Scores    : CSS=61.24/100 | Titan=9.0 | Diff=9 Tract=8 Impact=10 Interdisc=9 Deg=8 (XP=6)
   Question  : Even when a 10⁶-line AI-generated Lean 4 archive compiles with zero sorry and standard axioms, how can we reliably and automatically audit that its definitions, quantifiers, and hypotheses faithfully match the literal human mathematical conjecture with zero subtle semantic drift?
   Formula   : KernelCheck(π : ⊢_Lean φ_formal) = OK   =/=>   SemanticFidelity(φ_formal, Φ_human) = True
   Bottleneck: Conceptual / Paradigmatic Gap | Scale: Scale-Invariant / Abstract Formal | Verify: Working Engineering Prototype / Benchmark
@@ -8216,7 +8228,7 @@
   Links/Ind : STAT-001,ECON-002,CS-001 | Industries: Market Design, Random Algorithms, Probability | Axis: First-Moment Expectation vs. Heavy-Tailed Combinatorial Fluctuations
 ------------------------------------------------------------------------------------------------
 
---- SUPERDOMAIN: Computer Science, Complexity, Crypto & Info Theory (76 Problems) ---
+--- SUPERDOMAIN: Computer Science, Complexity, Crypto & Info Theory (78 Problems) ---
 [CS-001] P versus NP Problem
   Subdomain : Computational Complexity Theory | Computational Complexity Separation | Formal-Deductive | 1971 (55y) | Stephen Cook, Leonid Levin & Richard Karp (Kurt Gödel 1956 letter) | Registry: Clay Millennium Prize Problems (2000)
   Status    : Completely Open | Flag: primary-registry-indexed | AI Nov2026: None — no credible AI proof claim; formalization of Cook–Levin & meta-barriers underway in Lean
@@ -8264,13 +8276,13 @@
 [CS-005] P vs. PSPACE, L vs. P & NC vs. P (Time, Space & Parallelism Hierarchy)
   Subdomain : Structural Complexity Theory | Computational Complexity Separation | Formal-Deductive | 1973 (53y) | Walter Savitch / Stephen Cook / Nicholas Pippenger / Ryan Williams | Registry: Structural Complexity Canon (Arora–Barak / Goldreich)
   Status    : Active Breakthroughs / Frontier | Flag: ai-assisted-editorial-synthesis | AI Nov2026: None — monumental 2024–2025 human breakthroughs by Cook–Mertz (catalytic Tree Evaluation) & Ryan Williams (TIME[t] ⊆ SPACE[√(t log t)])
-  Scores    : CSS=68.83/100 | Titan=8.19 | Diff=10 Tract=4 Impact=8 Interdisc=7 Deg=6 (XP=0)
+  Scores    : CSS=70.17/100 | Titan=8.28 | Diff=10 Tract=4 Impact=8 Interdisc=7 Deg=9 (XP=1)
   Question  : Does polynomial memory strictly beat polynomial time (P ⊊ PSPACE), does logarithmic space strictly lose to P (L ⊊ P), and are some sequential polynomial problems inherently non-parallelizable (NC ⊊ P)?
   Formula   : L ⊆ NL ⊆ NC ⊆ P ⊆ NP ⊆ PSPACE   (Ryan Williams 2025: TIME[t] ⊆ SPACE[√(t log t)], yet NO adjacent pair is separated!)
   Bottleneck: Mathematical Tools Missing | Scale: Scale-Invariant / Abstract Formal | Verify: Formal Mathematical Proof
   Approaches: Ryan Williams (2025) quadratic-ish space simulation TIME[t] ⊆ SPACE[√(t log t)] via Cook–Mertz catalytic computing; Cook–Mertz (2024) O(log n log log n) Tree Evaluation (refuting the leading candidate for L ≠ P!); communication & branching-program lower bounds
   2026 State: In 2024 Cook & Mertz solved Tree Evaluation in O(log n log log n) space using catalytic memory, and in February 2025 Ryan Williams leveraged it to prove TIME[t] ⊆ SPACE[√(t log t)]—the biggest space-simulation advance in 50 years—raising hopes of pushing toward P ≠ PSPACE, while every adjacent inclusion from L to PSPACE remains open
-  Links/Ind : CS-001,CS-003,CS-006,CS-014 | Industries: GPU Parallel Computing, Supercomputing, Memory Architecture, Verification | Axis: Sequential Computation Time vs. Reusable Memory Space & Parallel Depth
+  Links/Ind : CS-001,CS-003,CS-006,CS-014,HCC-001,HCC-003 | Industries: GPU Parallel Computing, Supercomputing, Memory Architecture, Verification | Axis: Sequential Computation Time vs. Reusable Memory Space & Parallel Depth
 ------------------------------------------------------------------------------------------------
 [CS-006] Complete Derandomization: Does P = BPP and L = RL?
   Subdomain : Pseudorandomness & Complexity Theory | Computational Complexity Separation | Formal-Deductive | 1977 (49y) | John Gill / Noam Nisan & Avi Wigderson / Russell Impagliazzo | Registry: Pseudorandomness & Derandomization Canon (Wigderson / Vadhan)
@@ -9052,6 +9064,28 @@
   Approaches: Turyn-Storer proof for all odd n > 13, circulant Hadamard matrix reduction (n = 4m^2), cyclotomic field prime-ideal factorization (Leung-Schmidt bounds n > 4 * 10^{33})
   2026 State: Proved impossible for all odd lengths > 13 and all even lengths up to 4 * 10^{33}, yet ruling out astronomically large even lengths (equivalent to a special circulant Hadamard case) remains open.
   Links/Ind : CS-001,COMB-002,NT-001 | Industries: Radar Pulse Compression, Spread-Spectrum Communications, Coding Theory | Axis: Prime-Ideal Exclusion Up to 10^33 vs. Unconditional Circulant Hadamard Non-Existence
+------------------------------------------------------------------------------------------------
+[HCC-001] Owner-Proposed: Catalytic Search for Algebraic Cycles and Coniveau
+  Subdomain : Catalytic Algorithms for Algebraic Cycles | Design / Optimization Frontier | Hybrid Formal-Empirical | 2026 (0y) | Alexander Stephen Donahue (owner-proposed candidate, 2026). Not a published conjecture. | Registry: Owner-proposed candidate (Alexander Stephen Donahue, December 2026); not taken from a published problem list
+  Status    : Completely Open | Flag: ai-assisted-editorial-synthesis | AI Nov2026: Owner-proposed candidate, not an established literature problem and not an AI proof claim. Checked citations only: Buhrman, Cleve, Koucký, Loff, and Speelman, STOC 2014, doi:10.1145/2591796.2591874; Cook and Mertz, STOC 2024, doi:10.1145/3618260.3649664; Simpson, Theoretical Computer Science 392 (2008) 128–140, doi:10.1016/j.tcs.2007.10.008.
+  Scores    : CSS=58.72/100 | Titan=7.5 | Diff=9 Tract=3 Impact=6 Interdisc=9 Deg=5 (XP=3)
+  Question  : On an explicit smooth projective variety, can catalytic register programs for matrix powering and polynomial evaluation over a period ring search for algebraic cycles, or test coniveau, in small clean space while restoring the catalytic memory?
+  Formula   : Catalytic space (clean workspace s, restored tape c) decides cycle search or coniveau on an explicit variety via register programs for powering and polynomial evaluation over a period ring?
+  Bottleneck: Mathematical Tools Missing | Scale: Scale-Invariant / Abstract Formal | Verify: Computational / Algorithmic Demonstration
+  Approaches: Catalytic space as defined by Buhrman, Cleve, Koucký, Loff, and Speelman (STOC 2014, doi:10.1145/2591796.2591874); Cook and Mertz, tree evaluation in space O(log n log log n) (STOC 2024, doi:10.1145/3618260.3649664); Simpson's observation that the Hodge conjecture would make algebraicity decidable (Theoretical Computer Science 392 (2008) 128–140, doi:10.1016/j.tcs.2007.10.008). No published catalytic algorithm for cycle search was found.
+  2026 State: Owner-proposed candidate, December 2026. No direct Hodge-to-catalytic theorem is claimed. The nearest existing practice in this atlas is formal-methods auditing (AI-005, SUB-037): kernel checks and multi-kernel non-vacuity, not a geometric algorithm. GEOM-001 remains the Hodge conjecture and stays open.
+  Links/Ind : GEOM-001,CS-005,HCC-002,HCC-003,AI-005 | Industries: Pure Mathematics, Formal Verification, Computational Complexity | Axis: Hodge-theoretic cycle search vs. catalytic register programs that must restore their memory
+------------------------------------------------------------------------------------------------
+[HCC-003] Owner-Proposed: Optimality of 3-Register Powering on Geometric Invariants
+  Subdomain : Catalytic Register Powering | Design / Optimization Frontier | Formal-Deductive | 2026 (0y) | Alexander Stephen Donahue (owner-proposed candidate, 2026). Not a published conjecture. | Registry: Owner-proposed candidate (Alexander Stephen Donahue, December 2026); not taken from a published problem list
+  Status    : Completely Open | Flag: ai-assisted-editorial-synthesis | AI Nov2026: Owner-proposed candidate, not an established literature problem and not an AI proof claim. Checked citations only: Buhrman, Cleve, Koucký, Loff, and Speelman, STOC 2014, doi:10.1145/2591796.2591874; Cook and Mertz, STOC 2024, doi:10.1145/3618260.3649664; Simpson, Theoretical Computer Science 392 (2008) 128–140, doi:10.1016/j.tcs.2007.10.008.
+  Scores    : CSS=51.54/100 | Titan=6.55 | Diff=8 Tract=4 Impact=5 Interdisc=8 Deg=4 (XP=2)
+  Question  : When catalytic register programs compute powers that represent geometric invariants, such as period-matrix entries or coordinates of cycle classes, is a three-register bound on the exponent optimal?
+  Formula   : For register programs in the catalytic model, is the best exponent computable with 3 registers optimal for geometric invariants, or do those invariants require more registers or more input accesses?
+  Bottleneck: Mathematical Tools Missing | Scale: Scale-Invariant / Abstract Formal | Verify: Formal Mathematical Proof
+  Approaches: Register programs are part of the catalytic-space model of Buhrman, Cleve, Koucký, Loff, and Speelman (STOC 2014, doi:10.1145/2591796.2591874). Cook and Mertz (STOC 2024, doi:10.1145/3618260.3649664) use catalytic ideas for tree evaluation. No published theorem checked for this entry states that three registers are optimal for geometric invariants.
+  2026 State: Owner-proposed candidate, December 2026. It asks an optimality question at the meeting point of catalytic powering and geometric invariants. It is not a claim that a three-register bound has been proved, and it does not retire CS-005 or GEOM-001.
+  Links/Ind : CS-005,GEOM-001,HCC-001,AI-005 | Industries: Computational Complexity, Pure Mathematics, Formal Verification | Axis: Field-element register powering vs. the same programs applied to geometric invariants
 ------------------------------------------------------------------------------------------------
 
 ==================== PILLAR 3: FUNDAMENTAL PHYSICS & COSMOS ====================
@@ -11275,17 +11309,17 @@
 
 ==================== PILLAR 4: MATTER, MATERIALS & CHEMISTRY ====================
 
---- SUPERDOMAIN: Condensed Matter, Solid-State & Quantum Materials (67 Problems) ---
+--- SUPERDOMAIN: Condensed Matter, Solid-State & Quantum Materials (69 Problems) ---
 [CM-001] Microscopic Mechanism of High-Temperature Superconductivity (Cuprates & Nickelates)
-  Subdomain : Strongly Correlated Solids | Fundamental Mystery | Hybrid Formal-Empirical | 1986 (40y) | J. Georg Bednorz & K. Alex Müller | Registry: Simons Collaboration on the Many-Electron Problem / Nature-Science Unsolved Physics Lists
-  Status    : Active Breakthroughs / Frontier | Flag: primary-registry-indexed | AI Nov2026: No AI proof claim; ML-assisted neural quantum states and tensor networks actively probing 2D Hubbard ground states
-  Scores    : CSS=67.24/100 | Titan=8.7 | Diff=9 Tract=7 Impact=9 Interdisc=8 Deg=24 (XP=14)
+  Subdomain : Strongly Correlated Solids | Fundamental Mystery | Hybrid Formal-Empirical | 1986 (40y) | J. Georg Bednorz & K. Alex Müller | Registry: Simons Collaboration on the Many-Electron Problem / Nature-Science Unsolved Physics Lists; Discovered Materials Grand Challenges (https://discoveredmaterials.com/grand-challenges/cuprate-superconductivity/; opened Nov 2026; submissions: grandchallenges@discoveredmaterials.com)
+  Status    : Active Breakthroughs / Frontier | Flag: primary-registry-indexed | AI Nov2026: No AI proof claim; ML-assisted neural quantum states and tensor networks actively probing 2D Hubbard ground states. Discovered Materials Grand Challenge 01 (fetched 2026-12-03) is Open and unaccepted.
+  Scores    : CSS=67.53/100 | Titan=8.72 | Diff=9 Tract=7 Impact=9 Interdisc=8 Deg=26 (XP=14)
   Question  : What exact electron-pairing mechanism produces d-wave superconductivity up to 133 K at ambient pressure in layered cuprates and ~80 K in pressurized bilayer nickelates, far beyond conventional BCS phonon theory?
   Formula   : H = -t ∑_{⟨ij⟩σ} c†_{iσ} c_{jσ} - t' ∑_{⟨⟨ij⟩⟩σ} c†_{iσ} c_{jσ} + U ∑_i n_{i↑} n_{i↓}  ⇒  d_{x²-y²} pairing & pseudogap?
   Bottleneck: Computational Complexity Barrier | Scale: Atomic / Molecular | Verify: Reproducible Laboratory Experiment
   Approaches: Antiferromagnetic spin-fluctuation glue; Anderson Resonating Valence Bond (RVB); intertwined stripe and pair-density-wave orders; DMRG/AFQMC tensor networks & ultracold-atom Hubbard simulators
-  2026 State: Discovery of ~80 K bilayer nickelate La3Ni2O7 (pressurized and strained thin-film variants in 2024–2025) provided a non-cuprate twin family; precision tensor-network calculations showed next-nearest-neighbor hopping t' decisively tips stripe-vs-d-wave competition
-  Links/Ind : CM-003,CM-004,CM-005,CM-008,CHEM-001 | Industries: Power Grids, Fusion Magnets, MRI, Maglev Transit, Quantum Computing | Axis: Weak Phonon-Mediated BCS Pairing vs. Strongly Repulsive Mott-Insulator Superconductivity
+  2026 State: Discovery of ~80 K bilayer nickelate La3Ni2O7 (pressurized and strained thin-film variants in 2024–2025) provided a non-cuprate twin family; precision tensor-network calculations showed next-nearest-neighbor hopping t' decisively tips stripe-vs-d-wave competition. In November 2026 Discovered Materials opened Grand Challenge 01, part of a $1M pool, asking one microscopic theory to predict twelve cuprate observables at once (Tc(p), the d-wave gap, pseudogap spectra, T-linear resistivity, specific heat, superfluid density, antiferromagnetism, magnetic and charge correlations, and local pairing). The pseudogap and strange metal remain CM-005 and CM-004. The challenge page fetched 2026-12-03 lists it Open.
+  Links/Ind : CM-003,CM-004,CM-005,CM-008,CHEM-001,DM-002,DM-004 | Industries: Power Grids, Fusion Magnets, MRI, Maglev Transit, Quantum Computing | Axis: Weak Phonon-Mediated BCS Pairing vs. Strongly Repulsive Mott-Insulator Superconductivity
 ------------------------------------------------------------------------------------------------
 [CM-002] The Glass Transition & Nature of Amorphous Solids
   Subdomain : Soft Matter & Disordered Solids | Fundamental Mystery | Hybrid Formal-Empirical | 1948 (78y) | Walter Kauzmann / Philip W. Anderson ('Deepest Unsolved Problem in Solid State') | Registry: Simons Collaboration on Cracking the Glass Problem / Science 125 Questions
@@ -11730,7 +11764,7 @@
 [CM-042] Light-Induced Transient Superconductivity & Floquet Engineering of Quantum Matter
   Subdomain : Ultrafast & Driven Quantum Materials | Measurement / Experimental Frontier | Hybrid Formal-Empirical | 2011 (15y) | Andrea Cavalleri, Eugene Demler & Takashi Oka | Registry: Nature / Nature Physics Light-Induced Superconductivity Debate (2011–2026)
   Status    : Experimental Tension / Crisis | Flag: ai-assisted-editorial-synthesis | AI Nov2026: No AI resolution; non-equilibrium Keldysh/Floquet numerics and ultrafast THz magnetometry test claims
-  Scores    : CSS=53.72/100 | Titan=7.65 | Diff=8 Tract=8 Impact=8 Interdisc=8 Deg=5 (XP=0)
+  Scores    : CSS=54.30/100 | Titan=7.69 | Diff=8 Tract=8 Impact=8 Interdisc=8 Deg=6 (XP=0)
   Question  : Do mid-infrared laser pulses genuinely induce transient room-temperature superconductivity (with Meissner diamagnetism) in K3C60 and YBCO, and can Floquet band engineering stabilize long-lived exotic phases without runaway Joule heating?
   Formula   : H(t + T) = H(t)  ⇒  H_{eff}^{Floquet}   vs.   Picosecond THz σ_2(ω) ∝ 1/ω & Diamagnetic Expulsion
   Bottleneck: Measurement / Instrumentation Limit | Scale: Atomic / Molecular | Verify: Reproducible Laboratory Experiment
@@ -11774,7 +11808,7 @@
 [CM-046] Ultrafast Electron-Phonon Coupling & Non-Thermal Photoinduced Structural Phase Transitions
   Subdomain : Ultrafast Condensed Matter | Fundamental Mystery | Hybrid Formal-Empirical | 1999 (27y) | Keith Nelson, Nuh Gedik, Hrvoje Petek & R. J. Dwayne Miller | Registry: DOE Basic Energy Sciences Ultrafast Workshop / Nature Materials
   Status    : Active Breakthroughs / Frontier | Flag: primary-registry-indexed | AI Nov2026: No AI proof claim; real-time TDDFT + ML phonon potentials track femtosecond potential-energy surfaces
-  Scores    : CSS=50.10/100 | Titan=6.82 | Diff=7 Tract=8 Impact=7 Interdisc=7 Deg=7 (XP=0)
+  Scores    : CSS=50.54/100 | Titan=6.85 | Diff=7 Tract=8 Impact=7 Interdisc=7 Deg=8 (XP=0)
   Question  : How can tailored sub-picosecond optical pulses deterministically steer correlated solids (VO2, 1T-TaS2, WTe2) into hidden metastable crystalline phases that do not exist anywhere on the equilibrium temperature-pressure phase diagram?
   Formula   : ∂E_{PES}(Q, n_e(t)) / ∂Q = 0  ⇒  Hidden metastable phase Q* stabilized for τ ≫ τ_{e-ph}
   Bottleneck: Multiscale Coupling Complexity | Scale: Atomic / Molecular | Verify: Reproducible Laboratory Experiment
@@ -11970,20 +12004,20 @@
   Links/Ind : CM-003,CM-062,FLD-048,CHEM-063 | Industries: Planetary Interior Science (Jupiter/Saturn), Ultra-Dense Rocket Propellants, Superconductors | Axis: Simple One-Electron Atomic Element vs. Extreme 500-GPa Nuclear-Quantum Phase Boundary
 ------------------------------------------------------------------------------------------------
 [CM-064] Interfacial Thermal Resistance (Kapitza Conductance) & Atomic-Scale Heat Dissipation in 3D Chips
-  Subdomain : Thermal & Interfacial Solid-State Physics | Hard Engineering Challenge | Constructive-Technological | 1941 (85y) | Pyotr Kapitza / David Cahill / Arun Majumdar | Registry: IEEE Heterogeneous Integration Roadmap / DARPA Thermal Management
-  Status    : Active Breakthroughs / Frontier | Flag: primary-registry-indexed | AI Nov2026: No AI resolution; ab initio Green's-function & ML-MD predict anharmonic phonon interface transmission
-  Scores    : CSS=53.39/100 | Titan=7.1 | Diff=7 Tract=9 Impact=8 Interdisc=7 Deg=5 (XP=1)
+  Subdomain : Thermal & Interfacial Solid-State Physics | Hard Engineering Challenge | Constructive-Technological | 1941 (85y) | Pyotr Kapitza / David Cahill / Arun Majumdar | Registry: IEEE Heterogeneous Integration Roadmap / DARPA Thermal Management; Discovered Materials Grand Challenges (https://discoveredmaterials.com/grand-challenges/interfacial-heat-transport/; opened Nov 2026; submissions: grandchallenges@discoveredmaterials.com)
+  Status    : Active Breakthroughs / Frontier | Flag: primary-registry-indexed | AI Nov2026: No AI resolution; ab initio Green's-function & ML-MD predict anharmonic phonon interface transmission. Discovered Materials Grand Challenge 05 (fetched 2026-12-03) is Open and unaccepted.
+  Scores    : CSS=54.46/100 | Titan=7.17 | Diff=7 Tract=9 Impact=8 Interdisc=7 Deg=7 (XP=2)
   Question  : What exact microscopic interfacial-mode and anharmonic inelastic phonon scattering laws govern Kapitza thermal boundary conductance across dissimilar crystal interfaces (e.g., GaN/diamond, Si/SiO2), and can we engineer sub-nanometer interlayers that slash 3D-IC hot-spot resistance by 10×?
   Formula   : q = G_{Kapitza} ΔT   (exceeding Acoustic/Diffuse Mismatch Models via interfacial localized modes)
   Bottleneck: Multiscale Coupling Complexity | Scale: Atomic / Molecular | Verify: Working Engineering Prototype / Benchmark
   Approaches: Atomic-resolution EELS vibrational spectroscopy of single interfaces; anharmonic nonequilibrium Green's functions (NEGF); covalent bridge monolayers & diamond-on-GaN/Si direct bonding; microfluidic on-chip two-phase cooling
-  2026 State: Monochromated STEM-EELS directly imaged localized interfacial phonon modes bridging acoustic mismatch gaps, yet predictive engineering of ultra-high-conductance (>500 MW/m²K) buried interfaces in stacked AI GPUs and GaN RF devices remains open
-  Links/Ind : CM-036,CM-039,CM-059,FLD-014,HW-001 | Industries: AI Data Centers, 3D Stacked Semiconductors, GaN/SiC Power Electronics, Quantum Cryostats | Axis: Atomic Lattice Vibrational Mismatch vs. Gigawatt-Scale 3D Integrated Circuit Heat Flux
+  2026 State: Monochromated STEM-EELS directly imaged localized interfacial phonon modes bridging acoustic mismatch gaps, yet predictive engineering of ultra-high-conductance (>500 MW/m²K) buried interfaces in stacked AI GPUs and GaN RF devices remains open. In November 2026 Discovered Materials opened Grand Challenge 05, part of the same $1M pool, asking for G(T) without a per-specimen fit and a transferable gain over the acoustic mismatch model (Little 1959) and the diffuse mismatch model (Swartz & Pohl 1989), checked on Al/Si, Al/GaN, Cu/TiC/diamond, and Au/PMMA/Si. The challenge page fetched 2026-12-03 lists it Open.
+  Links/Ind : CM-036,CM-039,CM-059,FLD-014,HW-001,DM-002,HW-005 | Industries: AI Data Centers, 3D Stacked Semiconductors, GaN/SiC Power Electronics, Quantum Cryostats | Axis: Atomic Lattice Vibrational Mismatch vs. Gigawatt-Scale 3D Integrated Circuit Heat Flux
 ------------------------------------------------------------------------------------------------
 [CM-065] Inverse Design of Synthesizable Inorganic Crystals (Synthesizability & Thermodynamic Hull Gap)
   Subdomain : Computational Materials Discovery | Design / Optimization Frontier | Constructive-Technological | 2011 (15y) | Gerbrand Ceder, Kristin Persson & Materials Project / GNoME Consortium | Registry: Materials Genome Initiative / Nature (2023–2025 Autonomous Synthesis Debates)
   Status    : Active Breakthroughs / Frontier | Flag: ai-assisted-editorial-synthesis | AI Nov2026: No AI resolution; GNoME/MatterGen predict millions of low-hull crystals, yet synthesis-recipe & metastability bottlenecks persist
-  Scores    : CSS=56.82/100 | Titan=8.37 | Diff=8 Tract=9 Impact=9 Interdisc=9 Deg=11 (XP=0)
+  Scores    : CSS=57.40/100 | Titan=8.41 | Diff=8 Tract=9 Impact=9 Interdisc=9 Deg=13 (XP=0)
   Question  : Why do thousands of computationally predicted 'on-hull' inorganic crystals fail to synthesize while real chemistry routinely makes metastable phases far above the convex hull—and can we predict exact kinetic synthesis recipes (precursors, T, P, atmosphere) ab initio?
   Formula   : ΔE_{hull}(C) ≤ 0  ⇏  Synthesizable;  Need Kinetic Pathway P(Precursors, T, t) → Target Crystal C
   Bottleneck: Multiscale Coupling Complexity | Scale: Atomic / Molecular | Verify: Working Engineering Prototype / Benchmark
@@ -12012,6 +12046,28 @@
   Approaches: Anharmonic lattice interfaces, phase-change VO₂ thermal switches, spatiotemporal-modulated phononic crystals, Moiré twist-angle thermal engineering
   2026 State: Acoustic non-reciprocity exceeded 40 dB in macroscopic metamaterials, yet room-temperature solid-state thermal diodes rarely surpass 2–5× rectification due to broadband incoherent phonon scattering.
   Links/Ind : HW-001,HW-002,CM-001,CM-002 | Industries: Semiconductor Thermal Management, Data Centers, Aerospace, Energy Harvesting | Axis: Coherent Wave-Like Acoustic Isolation vs. Broadband Incoherent Thermal Phonon Control
+------------------------------------------------------------------------------------------------
+[DM-002] Interfacial Electrical Properties from Semiconductor Processing History
+  Subdomain : Semiconductor Process Interfaces | Hard Engineering Challenge | Constructive-Technological | 1965 (61y) | Bruce E. Deal & Andrew S. Grove; prize challenge framed by Discovered Materials (Nov 2026) with Tibor Grasser, Theresia Knobloch & Peter Schindler | Registry: Discovered Materials Grand Challenges (https://discoveredmaterials.com/grand-challenges/interfacial-electrical-properties/; opened Nov 2026; submissions: grandchallenges@discoveredmaterials.com)
+  Status    : Active Breakthroughs / Frontier | Flag: primary-registry-indexed | AI Nov2026: No accepted solution on the Discovered Materials challenge page fetched 2026-12-03; the challenge is listed Open. Scores are editorial estimates, not a Discovered Materials rating.
+  Scores    : CSS=59.86/100 | Titan=8.04 | Diff=8 Tract=7 Impact=9 Interdisc=8 Deg=6 (XP=1)
+  Question  : Given starting materials, geometry, orientation, composition, doping, surface preparation, and the temperature and ambient history, can one computationally tractable framework predict oxide and interlayer thicknesses, composition profiles C(z), interface-trap density Dit(E), and fixed oxide charge Qf after growth, cooling, and annealing?
+  Formula   : (materials, orientation, T(t), ambient) → (t_ox, C(z), D_it(E), Q_f) on Si/SiO2, Si nanosheets, SiC/SiO2, HfO2/SiO2/Si, and Ge/GeO2
+  Bottleneck: Multiscale Coupling Complexity | Scale: Atomic / Molecular | Verify: Working Engineering Prototype / Benchmark
+  Approaches: Deal–Grove and stress-modified oxidation kinetics; oxygen and hydrogen transport through amorphous SiO2; carbon removal at SiC; interfacial SiO2 regrowth under high-k anneals; GeO desorption and selective SiGe oxidation; orientation-dependent Dit(E) and hydrogen passivation
+  2026 State: The challenge page (fetched 2026-12-03) is Open. It asks one framework, with declared parameters, to reproduce Vitkavage, Irene & Massoud (J. Appl. Phys. 1990) on planar Si/SiO2 and then Si nanowires (Kao et al. 1988), SiC/SiO2 (Song et al. 2004), HfO2/SiO2/Si (Goncharova et al. 2011), and Ge/GeO2 plus SiGe (Wang et al. 2017; Rabie et al. 2005). This is not the thermal-boundary problem CM-064 and not bulk synthesizability CM-065.
+  Links/Ind : CM-064,CM-065,HW-001,DM-003,DM-004 | Industries: Semiconductors, Chip Manufacturing, CMOS, Power Electronics, Materials | Axis: A known fab recipe versus predicting the electrical quality of the interface it grows
+------------------------------------------------------------------------------------------------
+[DM-004] Tractable Electron-Lattice Dynamics of a Laser-Driven Real Material
+  Subdomain : Driven Electron-Phonon Many-Body Dynamics | Design / Optimization Frontier | Hybrid Formal-Empirical | 1962 (64y) | Leo P. Kadanoff & Gordon Baym; prize challenge framed by Discovered Materials (Nov 2026) with Felipe H. da Jornada | Registry: Discovered Materials Grand Challenges (https://discoveredmaterials.com/grand-challenges/tuning-materials-with-light/; opened Nov 2026; submissions: grandchallenges@discoveredmaterials.com)
+  Status    : Active Breakthroughs / Frontier | Flag: primary-registry-indexed | AI Nov2026: No accepted solution on the Discovered Materials challenge page fetched 2026-12-03; the challenge is listed Open. Scores are editorial estimates, not a Discovered Materials rating.
+  Scores    : CSS=64.56/100 | Titan=8.04 | Diff=9 Tract=5 Impact=8 Interdisc=8 Deg=6 (XP=0)
+  Question  : Can one method, orders of magnitude faster than a direct Kadanoff–Baym nonequilibrium Green's function integration, compute what a laser pulse does to a real material when electron-electron, electron-phonon, and phonon-phonon scattering act together over experimentally relevant times?
+  Formula   : Driven Kadanoff–Baym G^{R,<}(t,t') with e-e + e-ph + ph-ph  ⇒  E(t), quasiparticle populations, and pair correlations at NEGF-infeasible scales
+  Bottleneck: Computational Complexity Barrier | Scale: Atomic / Molecular | Verify: Computational / Algorithmic Demonstration
+  Approaches: Nonequilibrium Green's functions on small Hubbard clusters as an equation check; ab initio Boltzmann and semiconductor Bloch equations; time-dependent density-functional and GW plus electron-phonon methods; hierarchical equations and dynamical mean-field embeddings for dense carriers and excitons
+  2026 State: The challenge page (fetched 2026-12-03) is Open. It asks for a model-system check on the Hubbard chain and ladder benchmarks of Schroedter, Bonitz & Joost (arXiv:2606.10773) and transfer to WSe2 exciton buildup (Madéo et al., Science 2020), graphite phonon populations (René de Cotret et al., Phys. Rev. B 2019), and driven MgB2 (Katsumi et al., Phys. Rev. Lett. 2025). Distinct from CM-046, which asks why hidden metastable phases form, and from CM-042, which asks whether light-induced superconductivity is genuine.
+  Links/Ind : CM-046,CM-042,CM-001,CHEM-001,DM-003 | Industries: Ultrafast Spectroscopy, Photonics, Quantum Materials, Semiconductors, Optoelectronics | Axis: Exact nonequilibrium Green's functions on a few sites versus a tractable theory of a driven crystal
 ------------------------------------------------------------------------------------------------
 
 --- SUPERDOMAIN: Fluids, Gases, Plasmas & Non-Equilibrium Matter (62 Problems) ---
@@ -12698,11 +12754,11 @@
   Links/Ind : ANL-001,FLD-002,FLD-001,SUB-035 | Industries: Acoustics, Sonochemistry, Biomedical Ultrasound, Plasma Diagnostics | Axis: Macroscopic Acoustic Energy Focusing vs. Picosecond Atomic-Scale Plasma Radiation
 ------------------------------------------------------------------------------------------------
 
---- SUPERDOMAIN: Chemistry, Catalysis & Molecular Sciences (67 Problems) ---
+--- SUPERDOMAIN: Chemistry, Catalysis & Molecular Sciences (68 Problems) ---
 [CHEM-001] Many-Body Electronic Structure & Exponential Wall of Quantum Chemistry
   Subdomain : Quantum Chemistry | Computational Complexity Separation | Hybrid Formal-Empirical | 1929 (97y) | Paul A. M. Dirac / Walter Kohn / John Pople | Registry: Nobel Lineage (Kohn–Pople 1998) / Quantum Chemistry & Fault-Tolerant QC Benchmark
   Status    : Active Breakthroughs / Frontier | Flag: ai-assisted-editorial-synthesis | AI Nov2026: No AI proof claim; deep neural VMC wavefunctions (FermiNet, Psiformer, LapNet) push accuracy on small-medium molecules
-  Scores    : CSS=74.48/100 | Titan=9.38 | Diff=9 Tract=7 Impact=10 Interdisc=9 Deg=41 (XP=31)
+  Scores    : CSS=74.66/100 | Titan=9.4 | Diff=9 Tract=7 Impact=10 Interdisc=9 Deg=43 (XP=31)
   Question  : Can we compute ground- and excited-state electronic energies to chemical accuracy (≤ 1 kcal/mol) in polynomial time for large strongly correlated multireference molecules and catalytic transition-metal active sites?
   Formula   : Ĥ Ψ(r_1, ..., r_N) = E Ψ   (Fock space grows as O(k^N); Ground-State Local Hamiltonian is QMA-complete)
   Bottleneck: Computational Complexity Barrier | Scale: Atomic / Molecular | Verify: Computational / Algorithmic Demonstration
@@ -12757,7 +12813,7 @@
 [CHEM-006] Strong Electron Correlation & Open-Shell Multireference Metalloenzyme Active Sites (FeMoco & OEC)
   Subdomain : Bioinorganic & Multireference Quantum Chemistry | Fundamental Mystery | Hybrid Formal-Empirical | 1992 (34y) | Douglas Rees, Garnet Kin-Lic Chan, Frank Neese & Markus Reiher | Registry: PNAS / Nature Chemistry (FeMoco & Photosystem II Mn4CaO5 Electronic Structure Benchmark)
   Status    : Active Breakthroughs / Frontier | Flag: ai-assisted-editorial-synthesis | AI Nov2026: No AI resolution; DMRG, AFQMC, and XFEL serial crystallography jointly constrain electronic spin states
-  Scores    : CSS=61.06/100 | Titan=8.39 | Diff=9 Tract=8 Impact=9 Interdisc=8 Deg=6 (XP=1)
+  Scores    : CSS=61.56/100 | Titan=8.42 | Diff=9 Tract=8 Impact=9 Interdisc=8 Deg=7 (XP=1)
   Question  : What exact spin-coupled multireference electronic states and protonation/hydride intermediates govern the Fe7MoS9C (FeMoco) cluster of nitrogenase and the Mn4CaO5 Oxygen-Evolving Complex (OEC) during turnover?
   Formula   : Fe_7MoS_9C (FeMoco) & Mn_4CaO_5 (OEC):  Exponentially many nearly-degenerate broken-symmetry spin states
   Bottleneck: Computational Complexity Barrier | Scale: Atomic / Molecular | Verify: Reproducible Laboratory Experiment
@@ -13435,6 +13491,17 @@
   Approaches: Directed evolution in bacterial RuBisCO-dependent screens, generative protein language models, cyanobacterial carboxysome transplantation, synthetic photorespiration bypasses
   2026 State: Synthetic photorespiration bypasses boosted tobacco/soybean biomass 20–40% in field trials, yet a faster-AND-more-selective C3-compatible RuBisCO breaking the evolutionary Pareto bound remains elusive.
   Links/Ind : CHEM-003,BIO-003,CHEM-001,ENR-003 | Industries: Global Agriculture, Food Security, Synthetic Biology, Carbon Capture | Axis: 3.5-Billion-Year Evolutionary Enzyme Trade-Off vs. Synthetic Carbon-Fixation Redesign
+------------------------------------------------------------------------------------------------
+[DM-003] Speed-Accuracy Barrier for Density-Functional Reaction Energetics
+  Subdomain : Density-Functional Reaction Energetics | Design / Optimization Frontier | Hybrid Formal-Empirical | 1965 (61y) | Walter Kohn & Lu Jeu Sham; prize challenge framed by Discovered Materials (Nov 2026) with Stefan Grimme | Registry: Discovered Materials Grand Challenges (https://discoveredmaterials.com/grand-challenges/speed-accuracy-barrier/; opened Nov 2026; submissions: grandchallenges@discoveredmaterials.com)
+  Status    : Active Breakthroughs / Frontier | Flag: primary-registry-indexed | AI Nov2026: No accepted solution on the Discovered Materials challenge page fetched 2026-12-03; the challenge is listed Open. Scores are editorial estimates, not a Discovered Materials rating.
+  Scores    : CSS=58.86/100 | Titan=8.04 | Diff=8 Tract=8 Impact=9 Interdisc=8 Deg=6 (XP=1)
+  Question  : Can a more accurate exchange-correlation functional improve DFT predictions of reaction energies, activation barriers, binding energies, and bond-dissociation energies for atomic-layer and chemical-vapor deposition chemistry without giving up a cost comparable to PBE?
+  Formula   : Minimize reaction-energy error (WTMAD-2 on GMTKN55; hidden CCSD(T)/CBS ALD-CVD suite) at a GPU cost reported relative to PBE
+  Bottleneck: Computational Complexity Barrier | Scale: Atomic / Molecular | Verify: Computational / Algorithmic Demonstration
+  Approaches: Jacob's ladder and range-separated hybrids; r2SCAN and related meta-GGAs; machine-learned functionals such as Skala (listed as still being evaluated on the challenge leaderboard); composite DFT plus coupled-cluster corrections where the cost stays near PBE
+  2026 State: The challenge page (fetched 2026-12-03) is Open, with a provisional leaderboard (WTMAD-2, def2-QZVP, median of three runs) and a Docker harness (discoveredmaterials/grandchallenge-03:0.1) that scores a public GMTKN55 run and a hidden CCSD(T) complete-basis suite. Distinct from CHEM-001, which asks whether exact chemical accuracy is possible in polynomial time for strongly correlated molecules.
+  Links/Ind : CHEM-001,CHEM-006,CM-065,HW-001,DM-002 | Industries: Semiconductors, Chemical Manufacturing, Catalysis, Battery Materials, Computational Chemistry | Axis: Semi-local DFT cost versus coupled-cluster accuracy on reaction energies and barriers
 ------------------------------------------------------------------------------------------------
 
 ==================== PILLAR 5: LIFE, MIND & MEDICINE ====================
@@ -15959,7 +16026,7 @@
 [AI-005] Automated Formal Proof Fidelity Auditing (Lean 4 Kernel Verification vs. Human Statement Semantics)
   Subdomain : Autoformalization, Formal Verification & AI Mathematics | Hard Engineering Challenge | Hybrid Formal-Empirical | 2024 (2y) | Interactive Theorem Proving & AI-for-Math Verification Community (Lean 4 / Mathlib / 2026 Proof-Audit Crisis) | Registry: Lean 4 / Mathlib Community, Nov 2026 AI Proof Verification Audits
   Status    : Experimental Tension / Crisis | Flag: ai-assisted-editorial-synthesis | AI Nov2026: Core meta-problem exposed by the Oct 2026 722-manuscript AI proof release & Nov 20, 2026 RH Lean 4 archive: zero-sorry kernel checks do not automatically guarantee semantic fidelity to canonical textbook statements
-  Scores    : CSS=56.37/100 | Titan=8.65 | Diff=8 Tract=9 Impact=10 Interdisc=9 Deg=8 (XP=2)
+  Scores    : CSS=57.45/100 | Titan=8.72 | Diff=8 Tract=9 Impact=10 Interdisc=9 Deg=11 (XP=5)
   Question  : When autonomous AI systems output massive zero-sorry Lean 4 proof repositories (as in the Oct 2026 722-manuscript release and Nov 20, 2026 Riemann Hypothesis Lean archive), how can we mechanically and reliably audit that formal definitions and theorem statements are semantically identical to the canonical human mathematical problem—free of subtle definition drift, vacuous hypotheses, or hidden axiom leakage?
   Formula   : KernelCheck(π : T_{Lean}) = OK  ∧  SemanticEquiv(T_{Lean}, T_{textbook}) =? Verified  (Zero sorry / Zero Vacuity)
   Bottleneck: Conceptual / Paradigmatic Gap | Scale: Scale-Invariant / Abstract Formal | Verify: Computational / Algorithmic Demonstration
@@ -17074,7 +17141,7 @@
 [HW-001] Post-Moore Computing Paradigm Beyond Atomic-Scale Silicon CMOS Scaling Limits
   Subdomain : Semiconductors & Nanoelectronics | Hard Engineering Challenge | Constructive-Technological | 2005 (21y) | Gordon Moore / Robert Dennard / IEEE IRDS Roadmap | Registry: IEEE International Roadmap for Devices and Systems (IRDS)
   Status    : Experimental Tension / Crisis | Flag: primary-registry-indexed | AI Nov2026: Open semiconductor physics & manufacturing frontier; 2 nm / A16 GAA + backside power extend silicon slightly, yet atomic tunneling & $400M EUV economics loom
-  Scores    : CSS=63.23/100 | Titan=9.02 | Diff=8 Tract=9 Impact=10 Interdisc=9 Deg=39 (XP=19)
+  Scores    : CSS=63.42/100 | Titan=9.03 | Diff=8 Tract=9 Impact=10 Interdisc=9 Deg=41 (XP=21)
   Question  : As transistor gate lengths shrink toward ~1 nm (~5 silicon atoms) where quantum tunneling, discrete dopant variability, and interconnect RC delay dominate, what scalable device physics replaces planar/GAA silicon CMOS for the next 1,000× compute-per-joule gain?
   Formula   : Sub-2nm Gate Tunneling + Interconnect Wall + Lithography Economics  ==>  Post-Si Device & Architecture Paradigm
   Bottleneck: Materials / Physical Limit | Scale: Atomic / Molecular | Verify: Working Engineering Prototype / Benchmark
@@ -17118,7 +17185,7 @@
 [HW-005] Extreme Thermal Management & Heat Dissipation (>1–2 kW/cm^2) in 3D Stacked Heterogeneous ICs
   Subdomain : Microelectronics Thermal Engineering | Hard Engineering Challenge | Constructive-Technological | 2004 (22y) | End of Dennard Scaling / DARPA ICECool & 3D Packaging Community | Registry: IEEE Heterogeneous Integration Roadmap (HIR) Thermal Chapter
   Status    : Experimental Tension / Crisis | Flag: primary-registry-indexed | AI Nov2026: Acute 2026 AI data-center crisis; single multi-reticle GPU packages exceed 1.5–2 kW with hotspots exceeding nuclear reactor core fluxes
-  Scores    : CSS=52.60/100 | Titan=7.78 | Diff=7 Tract=9 Impact=9 Interdisc=8 Deg=9 (XP=0)
+  Scores    : CSS=52.96/100 | Titan=7.8 | Diff=7 Tract=9 Impact=9 Interdisc=8 Deg=10 (XP=1)
   Question  : How can we continuously extract >1,000–2,000 W/cm^2 localized heat fluxes directly from buried interior logic tiers inside 3D-stacked AI processors without thermal throttling, electromigration, or thermomechanical die warpage?
   Formula   : q'' > 1–2 kW/cm^2 in Multi-Tier 3D Dies  ==>  ΔT = q'' R_{th} < 85 °C  (Exceeding Nuclear Core Flux!)
   Bottleneck: Materials / Physical Limit | Scale: Mesoscale / Cellular | Verify: Working Engineering Prototype / Benchmark

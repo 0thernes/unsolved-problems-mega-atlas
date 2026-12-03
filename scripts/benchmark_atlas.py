@@ -54,7 +54,7 @@ def main() -> None:
     d0 = load_v2_master()
     n_rows = len(d0["df"])
     n_edges = int(d0["summary_stats"]["total_graph_edges"])
-    assert n_rows == 2000
+    assert n_rows == 2006
     for q, _ in GOLD_RAG_BENCHMARK[:3]:
         search_atlas(query=q, top=5, hops=0)
 

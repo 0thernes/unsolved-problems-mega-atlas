@@ -496,7 +496,7 @@ def test_b07_regression_rag_auto_rebuilds_stale_sqlite_version(tmp_path):
         cnt = conn2.execute("SELECT COUNT(*) FROM problems").fetchone()[0]
         auth = conn2.execute("SELECT COUNT(*) FROM author_frontier_contributions").fetchone()[0]
         assert ver == (ROOT / "VERSION").read_text(encoding="utf-8").strip()
-        assert cnt == 2000
+        assert cnt == 2006
         assert auth == 20
     finally:
         conn2.close()
@@ -753,8 +753,8 @@ def test_b07_regression_external_registry_delta_offline_and_gate_parser():
 
     rep = ser.build_delta_report(live=False)
     assert rep["mode"] == "offline"
-    assert rep["committed_registries_indexed"] == 16
-    assert len(rep["registries"]) == 16
+    assert rep["committed_registries_indexed"] == 17
+    assert len(rep["registries"]) == 17
     assert len(rep["lefttosolve_programs"]) == 26
 
     t_by_key = {t["key"]: t for t in ser.TARGETS}
@@ -897,7 +897,7 @@ def test_b07_regression_rubric_override_identity_and_sensitivity_diff():
         problem_overrides=sample["problem_overrides"],
         label=sample["label"],
     )
-    assert diff["problems_evaluated"] == 2000
+    assert diff["problems_evaluated"] == 2006
     assert diff["problem_overrides_applied"] == 3
     assert 0.5 < diff["rank_correlation"]["spearman_rho"] < 1.0
     assert diff["rank_correlation"]["max_abs_rank_shift"] > 100

@@ -2,14 +2,15 @@
 
 > **Auto-Updated Daily (`06:00 UTC`):** `.github/workflows/daily-registry-sync.yml` · **Last Checked (UTC):** `2026-11-27T16:30:38Z` · **Mode:** `live`
 
-- **Committed Registries Benchmarked:** `16`
-- **Live Public Trackers Polled Daily:** `16`
+- **Committed Registries Benchmarked:** `17`
+- **Live Public Trackers Polled Daily:** `17`
 - **Left to Solve Live Fronts (`lefttosolve.com/programs`):** `26` programs (`62,790` targets · `60,804` open · `1,949` Lean-4 formalized open · `1,706` solved-here)
 - **Unretired Fall/Nov 2026 AI Claim Targets:** `12` (all remain `ai-claim-under-audit-nov2026`)
 - **Epistemic Policy:** Advisory daily telemetry ONLY — ZERO automatic problem retirement. Community & primary-registry consensus required.
 
 ## 1. Latest Day-over-Day Changes & Alerts
 
+- NEW_REGISTRY: discovered_materials (five grand challenges, page fetch 2026-12-03; other rows remain the 2026-11-27 live snapshot)
 - lefttosolve_stats.total: 62,765 -> 62,790 (+25)
 - lefttosolve_stats.solved_here_total: 2,356 -> 2,662 (+306)
 - lefttosolve_stats.catalog.open: 2,208 -> 2,549 (+341)
@@ -48,6 +49,7 @@
 | **IQOQI Vienna Open Quantum Problems** | https://oqp.iqoqi.oeaw.ac.at/ | `200` | `live_checked` | Open Quantum Problems | NO_RETIREMENT_DETECTED: committed baseline remains consistent. |
 | **Lean FRO & Mathlib Initiative RH Verification Statement** | https://leanprover-community.github.io/blog/posts/riemann-hypothesis/ | `200` | `live_checked` | Riemann Hypothesis; Mathlib; Lean FRO | NO_RETIREMENT_DETECTED: committed baseline remains consistent. |
 | **0thernes Master Research Archive (GitHub)** | https://api.github.com/repos/0thernes/0thernes-research-archive/commits/main | `200` | `live_checked` | sha=e60a7458abdd; date=2026-11-27T15:54:47Z | LIVE_SYNCED: Upstream commit SHA recorded. |
+| **Discovered Materials Grand Challenges** | https://discoveredmaterials.com/grand-challenges/ | `200` | `live_checked` | challenges=5/5; prize_pool=$1,000,000; submission=grandchallenges@discoveredmaterials.com | LIVE_SYNCED on 2026-12-03. Advisory only; zero automatic retirement. |
 
 ## 3. All 26 Live Fronts on Left to Solve (`https://lefttosolve.com/programs`)
 

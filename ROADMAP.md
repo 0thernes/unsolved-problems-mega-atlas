@@ -1,6 +1,6 @@
 # Roadmap — Unsolved Problems Mega-Atlas
 
-> **Status:** `active` · **Current Release:** `v2.11.0` (November 27, 2026)
+> **Status:** `active` · **Current Release:** `v2.12.0` (December 3, 2026)
 
 ## Completed Milestones
 
@@ -20,13 +20,14 @@
 - **`v2.10.0`:** Round 7 3-Cycle Exhaustive Hardening (`H-901`–`H-913`):
   1. **100/100 Verbatim Left to Solve Mirror Parity & Crosswalk Expansion (`199 → 290` Matches):** Eliminated 3 genuine hidden duplicates (`LTS-013`, `LTS-096`, `LTS-100`) and 2 partial overlaps (`LTS-098`, `LTS-099`) in `m12_lefttosolve_programs.py`, patched all 35 non-verbatim `registry_source` IDs so `100/100` `LTS-001..LTS-100` match unique live `open`/`unformalized` records in the daily mirror, and wired all 100 into `crosswalk_overrides.json`.
   2. **13-Tool MCP Hardening, Sovereign Target Radar, Node 24 Workflows & `12/12` Mutation / `109`-Test Suite:** Added strict `action` validation & `is_relative_to` path containment in `_query_lefttosolve`, linked the main Interactive Dashboard to `external/lefttosolve/index.html`, cured `07:23 UTC` → `06:00 UTC` schedule drift and `&#x27;` HTML-entity URLs, merged `scripts/mine_sovereign_targets.py`, cured future daily-sync commit authorship, upgraded workflows to Node 24, expanded mutation auditing to `12/12`, and expanded `pytest` to `109` checks.
-- **`v2.11.0` (Current):** Round 8 3-Cycle Hostile-Referee Audit (`H-1001`–`H-1013`):
+- **`v2.12.0` (Current):** Discovered Materials Grand Challenges and three owner-proposed Hodge–catalytic candidates. Five challenges from `discoveredmaterials.com/grand-challenges/` (opened November 2026, `$1M` total pool): `DM-001` aliases to `CM-001` and `DM-005` aliases to `CM-064`; `DM-002`, `DM-003`, and `DM-004` are new. `HCC-001`–`HCC-003` are owner-proposed candidates linking the Hodge conjecture to catalytic register programs. They are not published problems. Catalog is `2,006` problems and `6,136` biconnected edges. The daily poll list includes Discovered Materials (`17` trackers).
+- **`v2.11.0`:** Round 8 3-Cycle Hostile-Referee Audit (`H-1001`–`H-1013`):
   1. **Live 26-Front Daily-Sync Resilience & Epistemic Transparency:** Cured all 4 live `pytest` regressions triggered by `9c543fc` (`25 → 26` fronts, `62,790` targets, `291` crosswalk matches, `1,492` newly upstream-flagged `solved=True` targets), surfaced unverified `open`-kind `external_solved_signals` explicitly with zero auto-retirement, excluded `arXiv abstracts (not formalized)` from noisy auto-title matching, upgraded `daily-registry-sync.yml` to run full `pytest tests/` + dynamic commit messages, and synced the 26-front baseline & `LeftToSolve_Programs` XLSX sheet.
   2. **MCP `-32602` / Atomic SQLite / Strict `mypy` / `100%` Non-Exempt SPDX / `14/14` Mutants / `115` Tests:** Fixed MCP non-object `params` crash (`-32602`) and non-object `arguments` coercion, made SQLite FTS5 auto-rebuilds atomic (`os.replace`), fixed all 5 `mypy --check-untyped-defs` errors in `src/v2_charts.py` and enabled strict typechecking in CI, added SPDX headers to all 7 `.github/ISSUE_TEMPLATE/*.yml` files & `paper/main.tex`, cured `@v2 → @v4` & `1,707 → 1,711` Lean line parity + clean-room arXiv TeX log checks, and expanded mutation auditing to `14/14` and `pytest` to `115` checks.
 
 ## Planned Next Releases
 
-- **`v2.12.0` (Q1 2027 — Post-Nov 2026 Consensus Updates & Persistent Zenodo Concept DOI):**
+- **`v2.13.0` (Q1 2027 — Post-Nov 2026 Consensus Updates & Persistent Zenodo Concept DOI):**
   - Track post-Nov 2026 community & CMI outcomes on the 12 flagged AI proof claims via scheduled runs of `scripts/sync_external_registries.py --live`.
   - Mint persistent Zenodo Concept DOI upon user GitHub–Zenodo webhook activation (`docs/PRESERVATION.md`) and record manual Software Heritage `swh:1:rev:` SWHID.
 - **`v3.0.0` (2027 — External Multi-Rater Expert Rubric Calibration):**

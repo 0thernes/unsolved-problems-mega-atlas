@@ -215,8 +215,8 @@ def main() -> None:
     G = data["G"]
     s = data["summary_stats"]
 
-    if len(df) != 2000:
-        errors.append(f"Expected 2000 problems, got {len(df)}")
+    if len(df) != 2006:
+        errors.append(f"Expected 2006 problems, got {len(df)}")
     if not df["id"].is_unique:
         errors.append("Duplicate problem IDs in loaded dataset")
     if df["macro_pillar"].nunique() != len(MACRO_PILLARS):

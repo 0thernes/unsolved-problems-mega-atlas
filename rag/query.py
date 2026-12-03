@@ -56,7 +56,7 @@ def _db_is_fresh(db_path: Path) -> bool:
             cnt = conn.execute("SELECT COUNT(*) FROM problems").fetchone()
             auth_cnt = conn.execute("SELECT COUNT(*) FROM author_frontier_contributions").fetchone()
             lts_cnt = conn.execute("SELECT COUNT(*) FROM lefttosolve_programs").fetchone()
-            if cnt is None or int(cnt[0]) != 2000 or auth_cnt is None or int(auth_cnt[0]) < 1 or lts_cnt is None or int(lts_cnt[0]) < 25:
+            if cnt is None or int(cnt[0]) != 2006 or auth_cnt is None or int(auth_cnt[0]) < 1 or lts_cnt is None or int(lts_cnt[0]) < 25:
                 return False
             _FRESH_CACHE[cache_key] = sig
             return True

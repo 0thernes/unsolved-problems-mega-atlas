@@ -2,6 +2,15 @@
 
 All notable changes to the **Unsolved Problems Mega-Atlas** are documented in this file following [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and [Semantic Versioning](https://semver.org/).
 
+## [2.12.0] — 2026-12-03
+
+### Added — Discovered Materials Grand Challenges and three owner-proposed Hodge–catalytic candidates
+- Indexed the five open problems at `https://discoveredmaterials.com/grand-challenges/` (opened November 2026, `$1M` total prize pool, submissions to `grandchallenges@discoveredmaterials.com`). Pages fetched 2026-12-03.
+  - `DM-001` (cuprate superconductivity) is an alias of `CM-001`. `DM-005` (interfacial heat transport) is an alias of `CM-064`.
+  - `DM-002` (process history to interface electrical properties), `DM-003` (DFT speed–accuracy on reaction energetics), and `DM-004` (tractable electron–lattice dynamics of a driven material) are new records in `src/v2_data/m13_discovered_materials.py`.
+- Added three owner-proposed candidates, `HCC-001`–`HCC-003`, linked to `GEOM-001` (Hodge conjecture) and `CS-005` (catalytic space / tree evaluation). They are not published open problems. Checked citations: Buhrman, Cleve, Koucký, Loff, and Speelman, STOC 2014 (`doi:10.1145/2591796.2591874`); Cook and Mertz, STOC 2024 (`doi:10.1145/3618260.3649664`); Simpson, *Theoretical Computer Science* 392 (2008) 128–140 (`doi:10.1016/j.tcs.2007.10.008`).
+- The daily registry poll now includes Discovered Materials (`17` trackers). Catalog totals recomputed by `src/v2_loader.py`: **`2,006` problems** (`2,020` authored, `14` merges), **`6,136` edges**, `0` articulation points, `0` bridges, `1,857` subdomains, mean CSS `57.05`. `0 / 2,006` problems are solved by this work.
+
 ## [2.11.0] — 2026-11-27
 
 ### Fixed, Hardened & Upgraded — Round 8 Exhaustive 3-Cycle Audit (`H-1001`–`H-1015`): Live 26-Front Daily-Sync Resilience (`62,790` Targets / `291` Crosswalk), MCP `-32602` & Atomic SQLite Hardening, Strict `mypy --check-untyped-defs`, `100%` Non-Exempt SPDX & `14/14` Mutation / `115`-Test Suite

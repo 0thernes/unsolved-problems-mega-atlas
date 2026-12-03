@@ -1,6 +1,6 @@
-# Master Ranking — Unsolved Problems Mega-Atlas (V2.11.0)
+# Master Ranking — Unsolved Problems Mega-Atlas (V2.12.0)
 
-> **Atlas `v2.11.0`** · **2,000 deduplicated problems** across **8 Macro-Pillars × 28 Superdomains** · Ranked hardest + most central + oldest + least tractable by the **0thernes Composite Severity Score (`CSS`, 0–100)**, alongside the **Composite Titan Index (0–10)**.
+> **Atlas `v2.12.0`** · **2,006 deduplicated problems** across **8 Macro-Pillars × 28 Superdomains** · Ranked hardest + most central + oldest + least tractable by the **0thernes Composite Severity Score (`CSS`, 0–100)**, alongside the **Composite Titan Index (0–10)**.
 > **Author / Curator:** Alexander Stephen Donahue (Independent Researcher, Spokane, WA, USA, ORCID [`0009-0006-8168-9648`](https://orcid.org/0009-0006-8168-9648)) · **Reference Year:** `2026` (frozen for deterministic reproducibility).
 
 ## Formula & Honesty Clause
@@ -12,7 +12,7 @@ CSS = 0.40 * (difficulty * 10)
     + 0.10 * (100 - tractability_2050 * 10)
 ```
 
-- **Formally Verified Software-Model Invariants:** Discrete bounds, monotonicity, weight normalization, and 300-year antiquity saturation of the scoring software model are kernel-checked in pure **Lean 4.35.0** (`lean/MegaAtlasProofs/Scoring.lean`, 103 audited theorems of 117 declarations in `lean/`, zero `sorry` in `lean/`, per-theorem `#print axioms` strictly within `[propext, Quot.sound]`; the 9 Palomar comparator targets are also accepted by six kernel checks across five distinct implementations via `scripts/verify_lean_six_kernels.sh`). No Lean statement refers to the 2,000-row data or its graph (checked in Python).
+- **Formally Verified Software-Model Invariants:** Discrete bounds, monotonicity, weight normalization, and 300-year antiquity saturation of the scoring software model are kernel-checked in pure **Lean 4.35.0** (`lean/MegaAtlasProofs/Scoring.lean`, 103 audited theorems of 117 declarations in `lean/`, zero `sorry` in `lean/`, per-theorem `#print axioms` strictly within `[propext, Quot.sound]`; the 9 Palomar comparator targets are also accepted by six kernel checks across five distinct implementations via `scripts/verify_lean_six_kernels.sh`). No Lean statement refers to the 2,006-row data or its graph (checked in Python).
 - **Epistemic Honesty Clause:** Input scores (`difficulty`, `impact`, `tractability_2050`, `interdisciplinarity`) are **curated AI-assisted editorial estimates**, not peer-reviewed consensus measurements. Treat this ranking as a **falsifiable argument**: disagree with a score? Edit the source entry in `src/v2_data/`, rebuild, and argue from the diff. See [`docs/METHODOLOGY.md`](docs/METHODOLOGY.md), [`CLAIMS.md`](CLAIMS.md), and [`VERIFICATION.md`](VERIFICATION.md).
 
 ## Top 250 Problems Overall (Ranked by 0thernes CSS)
@@ -59,15 +59,15 @@ CSS = 0.40 * (difficulty * 10)
 | 38 | `GEO-001` | **Deterministic Short-Term Earthquake Prediction** | Engineering | 1906 | **76.23** | 9.00 | 9 | 4 | 10 | 19 | Completely Open | `primary-registry-indexed` |
 | 39 | `CM-003` | **Ambient-Pressure Room-Temperature Superconductivity (T_c ≥ 295 K, 1 atm)** | Matter | 1911 | **75.96** | 9.09 | 10 | 4 | 10 | 6 | Completely Open | `primary-registry-indexed` |
 | 40 | `COMB-002` | **Exact Ramsey Numbers (R(5, 5) and Diagonal Asymptotic Growth Rate)** | Pure Mathematics | 1930 | **75.40** | 8.00 | 10 | 5 | 6 | 58 | Active Breakthroughs / Frontier | `primary-registry-indexed` |
-| 41 | `XNT-026` | **Gauss Circle Problem Exact Error Exponent (θ = 1/4)** | Pure Mathematics | 1837 | **74.90** | 7.49 | 10 | 4 | 6 | 6 | Partially Solved / Special Cases | `ai-assisted-editorial-synthesis` |
-| 42 | `PHIL-012` | **Nature of Causation, Counterfactual Dependence & Preemption Paradoxes** | Philosophy | 1748 | **74.83** | 8.09 | 8 | 5 | 8 | 6 | Partially Solved / Special Cases | `primary-registry-indexed` |
-| 43 | `GEOM-001` | **Hodge Conjecture** | Pure Mathematics | 1950 | **74.82** | 7.85 | 10 | 2 | 6 | 29 | Partially Solved / Special Cases | `primary-registry-indexed` |
+| 41 | `GEOM-001` | **Hodge Conjecture** | Pure Mathematics | 1950 | **75.18** | 7.87 | 10 | 2 | 6 | 32 | Partially Solved / Special Cases | `primary-registry-indexed` |
+| 42 | `XNT-026` | **Gauss Circle Problem Exact Error Exponent (θ = 1/4)** | Pure Mathematics | 1837 | **74.90** | 7.49 | 10 | 4 | 6 | 6 | Partially Solved / Special Cases | `ai-assisted-editorial-synthesis` |
+| 43 | `PHIL-012` | **Nature of Causation, Counterfactual Dependence & Preemption Paradoxes** | Philosophy | 1748 | **74.83** | 8.09 | 8 | 5 | 8 | 6 | Partially Solved / Special Cases | `primary-registry-indexed` |
 | 44 | `CM-051` | **Atomic-Scale Tribology: Origin of Macroscopic Friction, Superlubricity & Wear Laws** | Matter | 1699 | **74.80** | 8.04 | 8 | 8 | 9 | 6 | Active Breakthroughs / Frontier | `primary-registry-indexed` |
 | 45 | `ENG-008` | **First-Principles Tribology: Predicting Macroscopic Friction, Wear & Structural Superlubricity** | Engineering | 1493 | **74.80** | 8.04 | 8 | 8 | 9 | 6 | Partially Solved / Special Cases | `primary-registry-indexed` |
 | 46 | `AI-001` | **AI Alignment, Scalable Oversight & Value Specification for Superhuman Agents** | AI | 2001 | **74.77** | 9.94 | 10 | 6 | 10 | 42 | Active Breakthroughs / Frontier | `ai-assisted-editorial-synthesis` |
 | 47 | `NT-006` | **Birch and Swinnerton-Dyer Conjecture (BSD)** | Pure Mathematics | 1965 | **74.69** | 8.74 | 10 | 4 | 8 | 28 | Partially Solved / Special Cases | `primary-registry-indexed` |
-| 48 | `QM-050` | **Origin of the Fine-Structure Constant (α ≈ 1/137.036) & Fundamental Dimensionless Ratios** | Fundamental Physics | 1916 | **74.63** | 8.39 | 10 | 2 | 8 | 6 | Completely Open | `ai-assisted-editorial-synthesis` |
-| 49 | `CHEM-001` | **Many-Body Electronic Structure & Exponential Wall of Quantum Chemistry** | Matter | 1929 | **74.48** | 9.38 | 9 | 7 | 10 | 41 | Active Breakthroughs / Frontier | `ai-assisted-editorial-synthesis` |
+| 48 | `CHEM-001` | **Many-Body Electronic Structure & Exponential Wall of Quantum Chemistry** | Matter | 1929 | **74.66** | 9.40 | 9 | 7 | 10 | 43 | Active Breakthroughs / Frontier | `ai-assisted-editorial-synthesis` |
+| 49 | `QM-050` | **Origin of the Fine-Structure Constant (α ≈ 1/137.036) & Fundamental Dimensionless Ratios** | Fundamental Physics | 1916 | **74.63** | 8.39 | 10 | 2 | 8 | 6 | Completely Open | `ai-assisted-editorial-synthesis` |
 | 50 | `BIO-031` | **Mechanisms of Complete Whole-Body & Limb Regeneration (Planaria & Salamanders vs. Mammalian Scarring)** | Life | 1768 | **74.44** | 8.65 | 8 | 8 | 10 | 8 | Active Breakthroughs / Frontier | `ai-assisted-editorial-synthesis` |
 | 51 | `NT-081` | **Infinitude of Kummer-Regular, Sophie Germain, Fermat & Non-Wieferich Primes** | Pure Mathematics | 1640 | **74.30** | 5.87 | 8 | 3 | 5 | 7 | Completely Open | `primary-registry-indexed` |
 | 52 | `NT-007` | **abc Conjecture (Oesterlé-Masser)** | Pure Mathematics | 1985 | **74.27** | 8.60 | 10 | 4 | 8 | 36 | Disputed Human Claim / Under Peer Review | `disputed-human-claim` |
@@ -116,33 +116,33 @@ CSS = 0.40 * (difficulty * 10)
 | 95 | `QM-021` | **Constructive Non-Perturbative 4D Interacting Quantum Field Theory (Hilbert's 6th Quantum Extension)** | Fundamental Physics | 1956 | **70.49** | 8.17 | 10 | 4 | 7 | 11 | Completely Open | `primary-registry-indexed` |
 | 96 | `ANL-050` | **Hilbert's 16th Problem (Part II: Limit Cycles of Planar Polynomial Vector Fields)** | Pure Mathematics | 1900 | **70.44** | 7.20 | 10 | 3 | 6 | 4 | Partially Solved / Special Cases | `primary-registry-indexed` |
 | 97 | `ASTRO-002` | **Dark Energy & Cosmological Constant Problem (10^120 Discrepancy & DESI Evolving w(z))** | Fundamental Physics | 1998 | **70.21** | 9.17 | 10 | 6 | 9 | 17 | Experimental Tension / Crisis | `ai-assisted-editorial-synthesis` |
-| 98 | `GEO-002` | **Equilibrium Climate Sensitivity (ECS) Tight Constraint & Cloud–Aerosol Feedback Physics** | Engineering | 1979 | **70.09** | 9.45 | 9 | 9 | 10 | 53 | Active Breakthroughs / Frontier | `primary-registry-indexed` |
-| 99 | `GR-065` | **Multiverse Realities: Empirical Testability of Bubble Collisions, Brane Worlds & Parallel Branches** | Fundamental Physics | 1983 | **70.09** | 9.10 | 10 | 3 | 9 | 5 | Completely Open | `primary-registry-indexed` |
-| 100 | `FLD-002` | **Burning Fusion Plasma Confinement, Disruption Prediction & ELM Control** | Matter | 1951 | **70.07** | 9.25 | 9 | 8 | 10 | 24 | Active Breakthroughs / Frontier | `primary-registry-indexed` |
-| 101 | `NT-061` | **Hilbert's 10th Problem over the Rational Numbers Q** | Pure Mathematics | 1900 | **70.03** | 8.33 | 9 | 5 | 8 | 9 | Active Breakthroughs / Frontier | `primary-registry-indexed` |
-| 102 | `NT-067` | **Effective Roth's Theorem & Effective Mordell's Theorem** | Pure Mathematics | 1955 | **70.03** | 7.99 | 10 | 4 | 8 | 6 | Partially Solved / Special Cases | `primary-registry-indexed` |
-| 103 | `NT-079` | **Waring's Problem Exact Thresholds G(k), Ideal g(k) & Mahler's 3/2 Problem** | Pure Mathematics | 1770 | **69.86** | 5.84 | 8 | 4 | 5 | 6 | Partially Solved / Special Cases | `primary-registry-indexed` |
-| 104 | `XNT-029` | **Mertens Function Optimal Growth Rate & Unboundedness of M(x) / √x** | Pure Mathematics | 1897 | **69.80** | 6.95 | 10 | 3 | 6 | 3 | Completely Open | `primary-registry-indexed` |
-| 105 | `GR-035` | **Nature of the Present Moment ('Now'): Block Universe vs. Dynamical Becoming** | Fundamental Physics | 1905 | **69.79** | 8.40 | 9 | 3 | 8 | 5 | Completely Open | `ai-assisted-editorial-synthesis` |
-| 106 | `XNT-039` | **Infinitude of Wilson Primes** | Pure Mathematics | 1770 | **69.77** | 5.15 | 9 | 3 | 3 | 3 | Completely Open | `primary-registry-indexed` |
-| 107 | `GEOM-055` | **Kissing Number Problem in General Dimensions (d ≥ 5, d ≠ 8, 24)** | Pure Mathematics | 1694 | **69.72** | 5.85 | 8 | 5 | 4 | 5 | Partially Solved / Special Cases | `primary-registry-indexed` |
-| 108 | `PHIL-058` | **Meaning of Life, Axiology of Suffering & Anti-Natalism vs. Pro-Natalism Debates** | Philosophy | 1851 | **69.70** | 7.60 | 8 | 2 | 8 | 4 | Completely Open | `primary-registry-indexed` |
-| 109 | `BIO-002` | **Fundamental Evolutionary & Mechanistic Cause of Biological Aging (Senescence)** | Life | 1952 | **69.69** | 9.23 | 9 | 8 | 10 | 22 | Active Breakthroughs / Frontier | `ai-assisted-editorial-synthesis` |
-| 110 | `ASTRO-010` | **Ultimate Fate of the Universe (Heat Death, Big Rip, Big Crunch or Vacuum Decay)** | Fundamental Physics | 1922 | **69.65** | 8.90 | 9 | 5 | 10 | 5 | Active Breakthroughs / Frontier | `ai-assisted-editorial-synthesis` |
-| 111 | `SUB-030` | **Computational Complexity & Curse of Dimensionality in Wasserstein & Gromov–Wasserstein Transport** | Logic | 1781 | **69.63** | 7.89 | 8 | 8 | 8 | 6 | Active Breakthroughs / Frontier | `primary-registry-indexed` |
-| 112 | `CS-007` | **NP vs. coNP & Infinite Strictness of the Polynomial Hierarchy (PH)** | Logic | 1973 | **69.57** | 8.10 | 10 | 2 | 8 | 4 | Completely Open | `ai-assisted-editorial-synthesis` |
-| 113 | `ALG-001` | **Inverse Galois Problem** | Pure Mathematics | 1892 | **69.57** | 7.93 | 9 | 6 | 8 | 9 | Active Breakthroughs / Frontier | `primary-registry-indexed` |
-| 114 | `MED-002` | **Zero-Failure In Silico Drug Design & Accurate Human In Vivo Toxicity/Efficacy Prediction** | Life | 1990 | **69.50** | 9.39 | 9 | 8 | 10 | 42 | Active Breakthroughs / Frontier | `primary-registry-indexed` |
-| 115 | `ALG-062` | **Bloch-Beilinson Conjecture on Mixed Motives & Chow Filtration** | Pure Mathematics | 1982 | **69.47** | 8.65 | 10 | 3 | 9 | 4 | Partially Solved / Special Cases | `primary-registry-indexed` |
-| 116 | `NT-036` | **Finiteness of Tate-Shafarevich Groups (Sha Conjecture)** | Pure Mathematics | 1957 | **69.32** | 7.95 | 10 | 4 | 8 | 5 | Partially Solved / Special Cases | `primary-registry-indexed` |
-| 117 | `NEURO-002` | **The Neural Code & Compositional Representation of Meaning in Cortex** | Life | 1968 | **69.29** | 9.03 | 9 | 8 | 9 | 40 | Active Breakthroughs / Frontier | `primary-registry-indexed` |
-| 118 | `COMB-041` | **Prime Power Conjecture for Finite Projective Planes** | Pure Mathematics | 1906 | **69.22** | 6.90 | 10 | 3 | 5 | 5 | Partially Solved / Special Cases | `ai-assisted-editorial-synthesis` |
-| 119 | `NT-043` | **Bombieri-Lang Conjecture** | Pure Mathematics | 1974 | **69.19** | 8.15 | 10 | 3 | 8 | 5 | Partially Solved / Special Cases | `primary-registry-indexed` |
-| 120 | `QM-022` | **Exact Dynamical Mechanism of Quark Color Confinement & Chiral Symmetry Breaking** | Fundamental Physics | 1973 | **69.19** | 8.03 | 10 | 5 | 7 | 14 | Partially Solved / Special Cases | `primary-registry-indexed` |
-| 121 | `NT-027` | **Ramanujan-Petersson Conjecture for Maass Forms & General GL_n** | Pure Mathematics | 1916 | **69.13** | 7.87 | 9 | 4 | 8 | 7 | Partially Solved / Special Cases | `primary-registry-indexed` |
-| 122 | `ASTRO-001` | **Nature of Dark Matter** | Fundamental Physics | 1933 | **69.12** | 8.86 | 9 | 8 | 9 | 20 | Active Breakthroughs / Frontier | `primary-registry-indexed` |
-| 123 | `ENR-001` | **Economically Viable Net-Electricity Commercial Nuclear Fusion (Q_eng > 10)** | Engineering | 1951 | **68.84** | 9.37 | 9 | 8 | 10 | 17 | Active Breakthroughs / Frontier | `primary-registry-indexed` |
-| 124 | `CS-005` | **P vs. PSPACE, L vs. P & NC vs. P (Time, Space & Parallelism Hierarchy)** | Logic | 1973 | **68.83** | 8.19 | 10 | 4 | 8 | 6 | Active Breakthroughs / Frontier | `ai-assisted-editorial-synthesis` |
+| 98 | `CS-005` | **P vs. PSPACE, L vs. P & NC vs. P (Time, Space & Parallelism Hierarchy)** | Logic | 1973 | **70.17** | 8.28 | 10 | 4 | 8 | 9 | Active Breakthroughs / Frontier | `ai-assisted-editorial-synthesis` |
+| 99 | `GEO-002` | **Equilibrium Climate Sensitivity (ECS) Tight Constraint & Cloud–Aerosol Feedback Physics** | Engineering | 1979 | **70.09** | 9.45 | 9 | 9 | 10 | 53 | Active Breakthroughs / Frontier | `primary-registry-indexed` |
+| 100 | `GR-065` | **Multiverse Realities: Empirical Testability of Bubble Collisions, Brane Worlds & Parallel Branches** | Fundamental Physics | 1983 | **70.09** | 9.10 | 10 | 3 | 9 | 5 | Completely Open | `primary-registry-indexed` |
+| 101 | `FLD-002` | **Burning Fusion Plasma Confinement, Disruption Prediction & ELM Control** | Matter | 1951 | **70.07** | 9.25 | 9 | 8 | 10 | 24 | Active Breakthroughs / Frontier | `primary-registry-indexed` |
+| 102 | `NT-061` | **Hilbert's 10th Problem over the Rational Numbers Q** | Pure Mathematics | 1900 | **70.03** | 8.33 | 9 | 5 | 8 | 9 | Active Breakthroughs / Frontier | `primary-registry-indexed` |
+| 103 | `NT-067` | **Effective Roth's Theorem & Effective Mordell's Theorem** | Pure Mathematics | 1955 | **70.03** | 7.99 | 10 | 4 | 8 | 6 | Partially Solved / Special Cases | `primary-registry-indexed` |
+| 104 | `NT-079` | **Waring's Problem Exact Thresholds G(k), Ideal g(k) & Mahler's 3/2 Problem** | Pure Mathematics | 1770 | **69.86** | 5.84 | 8 | 4 | 5 | 6 | Partially Solved / Special Cases | `primary-registry-indexed` |
+| 105 | `XNT-029` | **Mertens Function Optimal Growth Rate & Unboundedness of M(x) / √x** | Pure Mathematics | 1897 | **69.80** | 6.95 | 10 | 3 | 6 | 3 | Completely Open | `primary-registry-indexed` |
+| 106 | `GR-035` | **Nature of the Present Moment ('Now'): Block Universe vs. Dynamical Becoming** | Fundamental Physics | 1905 | **69.79** | 8.40 | 9 | 3 | 8 | 5 | Completely Open | `ai-assisted-editorial-synthesis` |
+| 107 | `XNT-039` | **Infinitude of Wilson Primes** | Pure Mathematics | 1770 | **69.77** | 5.15 | 9 | 3 | 3 | 3 | Completely Open | `primary-registry-indexed` |
+| 108 | `GEOM-055` | **Kissing Number Problem in General Dimensions (d ≥ 5, d ≠ 8, 24)** | Pure Mathematics | 1694 | **69.72** | 5.85 | 8 | 5 | 4 | 5 | Partially Solved / Special Cases | `primary-registry-indexed` |
+| 109 | `PHIL-058` | **Meaning of Life, Axiology of Suffering & Anti-Natalism vs. Pro-Natalism Debates** | Philosophy | 1851 | **69.70** | 7.60 | 8 | 2 | 8 | 4 | Completely Open | `primary-registry-indexed` |
+| 110 | `BIO-002` | **Fundamental Evolutionary & Mechanistic Cause of Biological Aging (Senescence)** | Life | 1952 | **69.69** | 9.23 | 9 | 8 | 10 | 22 | Active Breakthroughs / Frontier | `ai-assisted-editorial-synthesis` |
+| 111 | `ASTRO-010` | **Ultimate Fate of the Universe (Heat Death, Big Rip, Big Crunch or Vacuum Decay)** | Fundamental Physics | 1922 | **69.65** | 8.90 | 9 | 5 | 10 | 5 | Active Breakthroughs / Frontier | `ai-assisted-editorial-synthesis` |
+| 112 | `SUB-030` | **Computational Complexity & Curse of Dimensionality in Wasserstein & Gromov–Wasserstein Transport** | Logic | 1781 | **69.63** | 7.89 | 8 | 8 | 8 | 6 | Active Breakthroughs / Frontier | `primary-registry-indexed` |
+| 113 | `CS-007` | **NP vs. coNP & Infinite Strictness of the Polynomial Hierarchy (PH)** | Logic | 1973 | **69.57** | 8.10 | 10 | 2 | 8 | 4 | Completely Open | `ai-assisted-editorial-synthesis` |
+| 114 | `ALG-001` | **Inverse Galois Problem** | Pure Mathematics | 1892 | **69.57** | 7.93 | 9 | 6 | 8 | 9 | Active Breakthroughs / Frontier | `primary-registry-indexed` |
+| 115 | `MED-002` | **Zero-Failure In Silico Drug Design & Accurate Human In Vivo Toxicity/Efficacy Prediction** | Life | 1990 | **69.50** | 9.39 | 9 | 8 | 10 | 42 | Active Breakthroughs / Frontier | `primary-registry-indexed` |
+| 116 | `ALG-062` | **Bloch-Beilinson Conjecture on Mixed Motives & Chow Filtration** | Pure Mathematics | 1982 | **69.47** | 8.65 | 10 | 3 | 9 | 4 | Partially Solved / Special Cases | `primary-registry-indexed` |
+| 117 | `NT-036` | **Finiteness of Tate-Shafarevich Groups (Sha Conjecture)** | Pure Mathematics | 1957 | **69.32** | 7.95 | 10 | 4 | 8 | 5 | Partially Solved / Special Cases | `primary-registry-indexed` |
+| 118 | `NEURO-002` | **The Neural Code & Compositional Representation of Meaning in Cortex** | Life | 1968 | **69.29** | 9.03 | 9 | 8 | 9 | 40 | Active Breakthroughs / Frontier | `primary-registry-indexed` |
+| 119 | `COMB-041` | **Prime Power Conjecture for Finite Projective Planes** | Pure Mathematics | 1906 | **69.22** | 6.90 | 10 | 3 | 5 | 5 | Partially Solved / Special Cases | `ai-assisted-editorial-synthesis` |
+| 120 | `NT-043` | **Bombieri-Lang Conjecture** | Pure Mathematics | 1974 | **69.19** | 8.15 | 10 | 3 | 8 | 5 | Partially Solved / Special Cases | `primary-registry-indexed` |
+| 121 | `QM-022` | **Exact Dynamical Mechanism of Quark Color Confinement & Chiral Symmetry Breaking** | Fundamental Physics | 1973 | **69.19** | 8.03 | 10 | 5 | 7 | 14 | Partially Solved / Special Cases | `primary-registry-indexed` |
+| 122 | `NT-027` | **Ramanujan-Petersson Conjecture for Maass Forms & General GL_n** | Pure Mathematics | 1916 | **69.13** | 7.87 | 9 | 4 | 8 | 7 | Partially Solved / Special Cases | `primary-registry-indexed` |
+| 123 | `ASTRO-001` | **Nature of Dark Matter** | Fundamental Physics | 1933 | **69.12** | 8.86 | 9 | 8 | 9 | 20 | Active Breakthroughs / Frontier | `primary-registry-indexed` |
+| 124 | `ENR-001` | **Economically Viable Net-Electricity Commercial Nuclear Fusion (Q_eng > 10)** | Engineering | 1951 | **68.84** | 9.37 | 9 | 8 | 10 | 17 | Active Breakthroughs / Frontier | `primary-registry-indexed` |
 | 125 | `HUM-046` | **Computational Aesthetics, Universals of Beauty & Why Music Evokes Deep Emotion** | Philosophy | 500 BCE | **68.80** | 7.19 | 7 | 7 | 7 | 6 | Completely Open | `ai-assisted-editorial-synthesis` |
 | 126 | `NT-031` | **Bloch-Kato Tamagawa Number Conjecture** | Pure Mathematics | 1990 | **68.70** | 8.39 | 10 | 3 | 8 | 6 | Partially Solved / Special Cases | `primary-registry-indexed` |
 | 127 | `ENG-003` | **Carbon-Negative, Self-Healing, 500-Year Durable Civil Infrastructure Materials (Beyond Portland Cement)** | Engineering | 1824 | **68.70** | 8.30 | 7 | 9 | 10 | 19 | Active Breakthroughs / Frontier | `ai-assisted-editorial-synthesis` |
@@ -182,15 +182,15 @@ CSS = 0.40 * (difficulty * 10)
 | 161 | `CHEM-003` | **Ambient-Condition Catalytic Nitrogen Fixation (Artificial Nitrogenase)** | Matter | 1913 | **67.57** | 8.64 | 8 | 8 | 10 | 18 | Active Breakthroughs / Frontier | `primary-registry-indexed` |
 | 162 | `GEOM-019` | **Hopf–Chern Sign Conjecture for Euler Characteristic of Positively Curved Manifolds** | Pure Mathematics | 1931 | **67.55** | 6.70 | 10 | 3 | 5 | 5 | Partially Solved / Special Cases | `primary-registry-indexed` |
 | 163 | `GEO-003` | **Exact Thresholds & Early Warnings of Planetary Climate Tipping Points (AMOC, Ice Sheets, Permafrost)** | Engineering | 2008 | **67.53** | 9.54 | 9 | 8 | 10 | 34 | Experimental Tension / Crisis | `ai-assisted-editorial-synthesis` |
-| 164 | `ANL-065` | **Berry–Tabor and Bohigas–Giannoni–Schmit (BGS) Quantum Chaos Spectral Conjectures** | Pure Mathematics | 1977 | **67.49** | 8.20 | 10 | 3 | 7 | 5 | Partially Solved / Special Cases | `ai-assisted-editorial-synthesis` |
-| 165 | `XALG-030` | **Drinfeld–Ihara Conjecture on the Grothendieck–Teichmüller Group (GT̂ ≅ Gal(ℚ̄/ℚ))** | Pure Mathematics | 1990 | **67.44** | 8.30 | 10 | 3 | 8 | 4 | Partially Solved / Special Cases | `ai-assisted-editorial-synthesis` |
-| 166 | `NT-054` | **Hilbert's 12th Problem (Explicit Class Field Theory & General Stark Conjectures)** | Pure Mathematics | 1900 | **67.44** | 7.55 | 9 | 5 | 8 | 4 | Active Breakthroughs / Frontier | `primary-registry-indexed` |
-| 167 | `BIO-004` | **Quantitative Genotype-to-Phenotype Mapping & Non-Coding Regulatory Grammar** | Life | 2008 | **67.42** | 9.33 | 9 | 8 | 10 | 33 | Active Breakthroughs / Frontier | `primary-registry-indexed` |
-| 168 | `AI-055` | **Moral Status, Welfare Indicators & Operational Sentience Detection Tests for Frontier Digital Minds** | AI | 2023 | **67.42** | 9.10 | 10 | 3 | 9 | 5 | Completely Open | `ai-assisted-editorial-synthesis` |
-| 169 | `COMB-053` | **Combinatorial Interpretation of Kronecker Coefficients (Murnaghan–Stanley Problem)** | Pure Mathematics | 1938 | **67.40** | 7.95 | 10 | 5 | 7 | 4 | Partially Solved / Special Cases | `ai-assisted-editorial-synthesis` |
-| 170 | `COMB-056` | **Exact Connective Constant and Scaling Limit of Self-Avoiding Walks on ℤ² and ℤ³** | Pure Mathematics | 1949 | **67.35** | 8.20 | 10 | 5 | 7 | 5 | Partially Solved / Special Cases | `primary-registry-indexed` |
-| 171 | `CM-002` | **The Glass Transition & Nature of Amorphous Solids** | Matter | 1948 | **67.33** | 8.04 | 9 | 7 | 7 | 28 | Active Breakthroughs / Frontier | `primary-registry-indexed` |
-| 172 | `CM-001` | **Microscopic Mechanism of High-Temperature Superconductivity (Cuprates & Nickelates)** | Matter | 1986 | **67.24** | 8.70 | 9 | 7 | 9 | 24 | Active Breakthroughs / Frontier | `primary-registry-indexed` |
+| 164 | `CM-001` | **Microscopic Mechanism of High-Temperature Superconductivity (Cuprates & Nickelates)** | Matter | 1986 | **67.53** | 8.72 | 9 | 7 | 9 | 26 | Active Breakthroughs / Frontier | `primary-registry-indexed` |
+| 165 | `ANL-065` | **Berry–Tabor and Bohigas–Giannoni–Schmit (BGS) Quantum Chaos Spectral Conjectures** | Pure Mathematics | 1977 | **67.49** | 8.20 | 10 | 3 | 7 | 5 | Partially Solved / Special Cases | `ai-assisted-editorial-synthesis` |
+| 166 | `XALG-030` | **Drinfeld–Ihara Conjecture on the Grothendieck–Teichmüller Group (GT̂ ≅ Gal(ℚ̄/ℚ))** | Pure Mathematics | 1990 | **67.44** | 8.30 | 10 | 3 | 8 | 4 | Partially Solved / Special Cases | `ai-assisted-editorial-synthesis` |
+| 167 | `NT-054` | **Hilbert's 12th Problem (Explicit Class Field Theory & General Stark Conjectures)** | Pure Mathematics | 1900 | **67.44** | 7.55 | 9 | 5 | 8 | 4 | Active Breakthroughs / Frontier | `primary-registry-indexed` |
+| 168 | `BIO-004` | **Quantitative Genotype-to-Phenotype Mapping & Non-Coding Regulatory Grammar** | Life | 2008 | **67.42** | 9.33 | 9 | 8 | 10 | 33 | Active Breakthroughs / Frontier | `primary-registry-indexed` |
+| 169 | `AI-055` | **Moral Status, Welfare Indicators & Operational Sentience Detection Tests for Frontier Digital Minds** | AI | 2023 | **67.42** | 9.10 | 10 | 3 | 9 | 5 | Completely Open | `ai-assisted-editorial-synthesis` |
+| 170 | `COMB-053` | **Combinatorial Interpretation of Kronecker Coefficients (Murnaghan–Stanley Problem)** | Pure Mathematics | 1938 | **67.40** | 7.95 | 10 | 5 | 7 | 4 | Partially Solved / Special Cases | `ai-assisted-editorial-synthesis` |
+| 171 | `COMB-056` | **Exact Connective Constant and Scaling Limit of Self-Avoiding Walks on ℤ² and ℤ³** | Pure Mathematics | 1949 | **67.35** | 8.20 | 10 | 5 | 7 | 5 | Partially Solved / Special Cases | `primary-registry-indexed` |
+| 172 | `CM-002` | **The Glass Transition & Nature of Amorphous Solids** | Matter | 1948 | **67.33** | 8.04 | 9 | 7 | 7 | 28 | Active Breakthroughs / Frontier | `primary-registry-indexed` |
 | 173 | `HUM-004` | **Deep Language Family Prehistory & Monogenesis vs. Polygenesis Beyond the 10,000-Year Horizon** | Philosophy | 1786 | **67.22** | 6.60 | 8 | 5 | 5 | 5 | Completely Open | `ai-assisted-editorial-synthesis` |
 | 174 | `SYS-002` | **Formal Runtime Safety & Zero-Fatality Verification for Learning-Enabled Autonomous Systems** | AI | 2015 | **67.17** | 9.35 | 9 | 8 | 10 | 35 | Active Breakthroughs / Frontier | `primary-registry-indexed` |
 | 175 | `ANL-017` | **Uniqueness of Unforced 3D Leray–Hopf Weak Solutions to Navier–Stokes** | Pure Mathematics | 1934 | **67.17** | 8.10 | 10 | 7 | 8 | 4 | Active Breakthroughs / Frontier | `ai-assisted-editorial-synthesis` |
@@ -272,7 +272,7 @@ CSS = 0.40 * (difficulty * 10)
 
 ## Top 5 Flagship Problems per Macro-Pillar
 
-### Pure Mathematics (`n = 596` · Mean CSS `58.70`)
+### Pure Mathematics (`n = 597` · Mean CSS `58.70`)
 
 | Pillar Rank | ID | Problem | Superdomain | Posed | CSS | Titan | Verification Flag |
 |---:|---|---|---|---:|---:|---:|---|
@@ -282,7 +282,7 @@ CSS = 0.40 * (difficulty * 10)
 | 4 | `GEOM-003` | **Sphere Packing Optimal Density in General Dimensions (d ≠ 1, 2, 3, 8, 24)** | Geometry & Topology | 1611 | **82.75** | 7.50 | `primary-registry-indexed` |
 | 5 | `NT-003` | **Goldbach's Strong Conjecture** | Number Theory & Arithmetic | 1742 | **81.06** | 6.54 | `primary-registry-indexed` |
 
-### Logic, Statistics & Computing (`n = 199` · Mean CSS `57.05`)
+### Logic, Statistics & Computing (`n = 201` · Mean CSS `57.04`)
 
 | Pillar Rank | ID | Problem | Superdomain | Posed | CSS | Titan | Verification Flag |
 |---:|---|---|---|---:|---:|---:|---|
@@ -302,14 +302,14 @@ CSS = 0.40 * (difficulty * 10)
 | 4 | `GR-004` | **Dimensionality & Signature of Spacetime (Why 3+1 Dimensions?)** | Spacetime, Gravity, Time, Dimensions & Holography | 1917 | **77.11** | 8.62 | `ai-assisted-editorial-synthesis` |
 | 5 | `QM-002` | **Yang–Mills Existence and Mass Gap** | Quantum Mechanics, QFT & Particle Physics | 1954 | **76.30** | 8.73 | `ai-claim-under-audit-nov2026` |
 
-### Matter, Materials & Chemistry (`n = 196` · Mean CSS `55.46`)
+### Matter, Materials & Chemistry (`n = 199` · Mean CSS `55.56`)
 
 | Pillar Rank | ID | Problem | Superdomain | Posed | CSS | Titan | Verification Flag |
 |---:|---|---|---|---:|---:|---:|---|
 | 1 | `FLD-001` | **Universal Statistical Theory of Fluid Turbulence & Intermittency Closure** | Fluids, Gases, Plasmas & Non-Equilibrium Matter | 1941 | **79.17** | 9.45 | `ai-assisted-editorial-synthesis` |
 | 2 | `CM-003` | **Ambient-Pressure Room-Temperature Superconductivity (T_c ≥ 295 K, 1 atm)** | Condensed Matter, Solid-State & Quantum Materials | 1911 | **75.96** | 9.09 | `primary-registry-indexed` |
 | 3 | `CM-051` | **Atomic-Scale Tribology: Origin of Macroscopic Friction, Superlubricity & Wear Laws** | Condensed Matter, Solid-State & Quantum Materials | 1699 | **74.80** | 8.04 | `primary-registry-indexed` |
-| 4 | `CHEM-001` | **Many-Body Electronic Structure & Exponential Wall of Quantum Chemistry** | Chemistry, Catalysis & Molecular Sciences | 1929 | **74.48** | 9.38 | `ai-assisted-editorial-synthesis` |
+| 4 | `CHEM-001` | **Many-Body Electronic Structure & Exponential Wall of Quantum Chemistry** | Chemistry, Catalysis & Molecular Sciences | 1929 | **74.66** | 9.40 | `ai-assisted-editorial-synthesis` |
 | 5 | `FLD-054` | **Universal Variational Principle for Far-From-Equilibrium Steady States (Beyond Minimum Entropy Production)** | Fluids, Gases, Plasmas & Non-Equilibrium Matter | 1945 | **72.53** | 9.23 | `ai-assisted-editorial-synthesis` |
 
 ### Life, Mind & Medicine (`n = 224` · Mean CSS `55.97`)
@@ -322,7 +322,7 @@ CSS = 0.40 * (difficulty * 10)
 | 4 | `MED-001` | **Root Cause, Prevention & Curative Reversal of Neurodegenerative Diseases (Alzheimer's, Parkinson's, ALS)** | Medicine, Pharmacology, Longevity & Bioengineering | 1906 | **72.42** | 9.21 | `primary-registry-indexed` |
 | 5 | `NEURO-055` | **Biological Root Etiology & Mechanistic Circuit Biotypes of Severe Psychiatric Disorders** | Neuroscience, Consciousness & Sentience | 1899 | **72.09** | 9.09 | `primary-registry-indexed` |
 
-### AI, Quantum Tech, Hardware & Systems (`n = 205` · Mean CSS `55.54`)
+### AI, Quantum Tech, Hardware & Systems (`n = 205` · Mean CSS `55.55`)
 
 | Pillar Rank | ID | Problem | Superdomain | Posed | CSS | Titan | Verification Flag |
 |---:|---|---|---|---:|---:|---:|---|
@@ -369,9 +369,9 @@ CSS = 0.40 * (difficulty * 10)
 | `NT-060` | **Artin's Primitive Root Conjecture** | Number Theory & Arithmetic | 58.32 | 6.35 | Oct 6, 2026: OpenAI (openai/math) preprint claims unconditional quantitative infinitude for admissible bases; under peer verification; exact Artin density formula remains open unconditionally (linked to GRH Nov 2026 claims) |
 | `ALG-048` | **Lech's Multiplicity Conjecture** | Algebra, Group & Category Theory | 55.70 | 6.19 | Oct 2026: OpenAI math release (Result Family 194) posted a preprint & Lean formalization claiming full proof across all dimensions and characteristics; human verification ongoing |
 
-## Author-Curated Companion Archive Entries (0 / 2,000 Atlas Problems Solved by This Work)
+## Author-Curated Companion Archive Entries (0 / 2,006 Atlas Problems Solved by This Work)
 
-> **Conflict-of-Interest & Scope Disclosure:** The 20 companion rows below cross-map all 27 other audited entries in [`0thernes-research-archive/RESULTS.md`](https://github.com/0thernes/0thernes-research-archive/blob/main/RESULTS.md) (94 audited results across 28 entries including R85 for this repository; Alexander Stephen Donahue, ORCID `0009-0006-8168-9648`, self-published, not externally peer-reviewed). Only section A of `RESULTS.md` records answers to open questions stated by other authors (R1 for `0TH-2026-006`; R44 and R45 for `0TH-2026-009`). Every overarching Mega-Atlas parent problem remains **OPEN** (`0 / 2,000` solved by this work).
+> **Conflict-of-Interest & Scope Disclosure:** The 20 companion rows below cross-map all 27 other audited entries in [`0thernes-research-archive/RESULTS.md`](https://github.com/0thernes/0thernes-research-archive/blob/main/RESULTS.md) (94 audited results across 28 entries including R85 for this repository; Alexander Stephen Donahue, ORCID `0009-0006-8168-9648`, self-published, not externally peer-reviewed). Only section A of `RESULTS.md` records answers to open questions stated by other authors (R1 for `0TH-2026-006`; R44 and R45 for `0TH-2026-009`). Every overarching Mega-Atlas parent problem remains **OPEN** (`0 / 2,006` solved by this work).
 
 | Archive ID | Repository | Parent Atlas IDs | Scoped Machine-Checked Result | Parent Status |
 |---|---|---|---|---|

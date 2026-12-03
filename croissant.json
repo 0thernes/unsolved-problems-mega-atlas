@@ -42,14 +42,14 @@
   "@type": "sc:Dataset",
   "conformsTo": "http://mlcommons.org/croissant/1.0",
   "name": "Unsolved Problems Mega-Atlas",
-  "alternateName": "Unsolved Problems Mega-Atlas V2.11.0",
-  "description": "Deduplicated cross-disciplinary dataset of 2,000 unsolved, open, and hard problems across 8 Macro-Pillars, 28 Superdomains, 8 Physical/Formal Substrates, and 7 Abstraction Layers, wired into a 6,108-edge knowledge graph that Python/NetworkX audits as biconnected (0 articulation points, 0 dangling links), with 0thernes CSS & Titan Index rankings, gradients & margins, per-record epistemic verification flags, Nov 27, 2026 AI proof-claim audit & automated daily sync across 16 global registries + all 26 live Left to Solve fronts (lefttosolve.com/programs, 62,790-target local mirror, 291 crosswalk matches), sovereign formal-conjectures target radar, Hybrid RAG (100% MRR@5 on 25 benchmark queries), 13-tool MCP server, 14/14 mutation audit, 4 finite Track B probes (LOG-002, NT-005, COMB-002, COMB-039), AutoResearch harness, and 103 audited zero-Mathlib Lean 4.35.0 software-model invariant theorems (kernel-checked by Lean; 9 Palomar comparator targets accepted by six kernel checks across five distinct implementations). None of the 2,000 problems is solved by this work.",
-  "version": "2.11.0",
+  "alternateName": "Unsolved Problems Mega-Atlas V2.12.0",
+  "description": "Deduplicated cross-disciplinary dataset of 2,006 unsolved, open, and hard problems across 8 Macro-Pillars, 28 Superdomains, 8 Physical/Formal Substrates, and 7 Abstraction Layers, wired into a 6,136-edge knowledge graph that Python/NetworkX audits as biconnected (0 articulation points, 0 dangling links), with 0thernes CSS & Titan Index rankings, gradients & margins, per-record epistemic verification flags, Nov 27, 2026 AI proof-claim audit & automated daily sync across 17 global registries (including Discovered Materials' five grand challenges) + all 26 live Left to Solve fronts (lefttosolve.com/programs, 62,790-target local mirror, 291 crosswalk matches), sovereign formal-conjectures target radar, Hybrid RAG (100% MRR@5 on 25 benchmark queries), 13-tool MCP server, 14/14 mutation audit, 4 finite Track B probes (LOG-002, NT-005, COMB-002, COMB-039), AutoResearch harness, and 103 audited zero-Mathlib Lean 4.35.0 software-model invariant theorems (kernel-checked by Lean; 9 Palomar comparator targets accepted by six kernel checks across five distinct implementations). None of the 2,006 problems is solved by this work.",
+  "version": "2.12.0",
   "datePublished": "2026-11-27",
   "url": "https://0thernes.github.io/unsolved-problems-mega-atlas/",
   "sameAs": "https://github.com/0thernes/unsolved-problems-mega-atlas",
   "license": "https://creativecommons.org/licenses/by/4.0/",
-  "citeAs": "Donahue, Alexander Stephen (2026). Unsolved Problems Mega-Atlas (V2.11.0). Independent Researcher, Spokane, WA, USA. ORCID: 0009-0006-8168-9648. https://github.com/0thernes/unsolved-problems-mega-atlas",
+  "citeAs": "Donahue, Alexander Stephen (2026). Unsolved Problems Mega-Atlas (V2.12.0). Independent Researcher, Spokane, WA, USA. ORCID: 0009-0006-8168-9648. https://github.com/0thernes/unsolved-problems-mega-atlas",
   "creator": {
     "@type": "sc:Person",
     "name": "Alexander Stephen Donahue",
@@ -78,41 +78,41 @@
       "@type": "cr:FileObject",
       "@id": "mega-atlas-csv",
       "name": "MegaAtlas_Unsolved_Problems_V2.csv",
-      "description": "Master tabular CSV (2,000 rows x 48 columns, UTF-8).",
+      "description": "Master tabular CSV (2,006 rows x 48 columns, UTF-8).",
       "contentUrl": "https://raw.githubusercontent.com/0thernes/unsolved-problems-mega-atlas/main/outputs/MegaAtlas_Unsolved_Problems_V2.csv",
       "encodingFormat": "text/csv",
-      "sha256": "fb8fe2609e2186b4c8a65b49c0a489e29a5de5de79543dfc0fe7f672dbae482e",
-      "contentSize": "3910622 B"
+      "sha256": "08e6a2a39061a6b30b55394dd0f3a9e555cc4cf1c356e1b754393815808de542",
+      "contentSize": "3928143 B"
     },
     {
       "@type": "cr:FileObject",
       "@id": "mega-atlas-tsv",
       "name": "MegaAtlas_Unsolved_Problems_V2.tsv",
-      "description": "Tab-separated master table (2,000 rows x 48 columns, UTF-8).",
+      "description": "Tab-separated master table (2,006 rows x 48 columns, UTF-8).",
       "contentUrl": "https://raw.githubusercontent.com/0thernes/unsolved-problems-mega-atlas/main/outputs/MegaAtlas_Unsolved_Problems_V2.tsv",
       "encodingFormat": "text/tab-separated-values",
-      "sha256": "ee2410366501ede5a6642f48db5731720d09fe6983c2d1b358dbd9f171fbe871",
-      "contentSize": "3877667 B"
+      "sha256": "33a99b8fc084e08779600cc01587b947beedee2aa1e209f34306597855416072",
+      "contentSize": "3895050 B"
     },
     {
       "@type": "cr:FileObject",
       "@id": "mega-atlas-jsonl-gz",
       "name": "MegaAtlas_Unsolved_Problems_V2.jsonl.gz",
-      "description": "Deterministic gzipped streaming NDJSON (2,000 records) for LLM/RAG/HuggingFace ingestion.",
+      "description": "Deterministic gzipped streaming NDJSON (2,006 records) for LLM/RAG/HuggingFace ingestion.",
       "contentUrl": "https://raw.githubusercontent.com/0thernes/unsolved-problems-mega-atlas/main/outputs/MegaAtlas_Unsolved_Problems_V2.jsonl.gz",
       "encodingFormat": "application/gzip",
-      "sha256": "3202cb5a36a221c4d0fb3845b93104e471895f4b5c870ffa1965f94e86ede1c4",
-      "contentSize": "1315664 B"
+      "sha256": "37133fa5195e238822b427f1021f0ed478db4e40f9b781b04acee954fbd1515e",
+      "contentSize": "1321354 B"
     },
     {
       "@type": "cr:FileObject",
       "@id": "mega-atlas-json-gz",
       "name": "MegaAtlas_Unsolved_Problems_V2.json.gz",
-      "description": "Deterministic gzipped complete JSON payload including problems, 6,108 graph edges, Nov 25, 2026 AI audit, registries, benchmarks & matrices.",
+      "description": "Deterministic gzipped complete JSON payload including problems, 6,136 graph edges, Nov 25, 2026 AI audit, registries, benchmarks & matrices.",
       "contentUrl": "https://raw.githubusercontent.com/0thernes/unsolved-problems-mega-atlas/main/outputs/MegaAtlas_Unsolved_Problems_V2.json.gz",
       "encodingFormat": "application/gzip",
-      "sha256": "6fa91a3192539d8f7c65eadbc3fc30c9435bccc1dc0b06136ec7600c7218903e",
-      "contentSize": "1397826 B"
+      "sha256": "ffaf5c478cde9589461934f29a049357408f97e2879d236dffe6b4e218c05584",
+      "contentSize": "1404181 B"
     }
   ],
   "recordSet": [
@@ -120,7 +120,7 @@
       "@type": "cr:RecordSet",
       "@id": "problems",
       "name": "problems",
-      "description": "All 2,000 strictly deduplicated unsolved, open, and hard problems.",
+      "description": "All 2,006 strictly deduplicated unsolved, open, and hard problems.",
       "key": {
         "@id": "problems/id"
       },

@@ -17,8 +17,8 @@ stating exact fidelity status and any intentional modeling abstraction.
 | 6 | `Quadrants.computeEra_*` (3 thms) | `compute_era(year)` (`src/v2_schema.py::compute_era`) | Exact 1-to-1 isomorphism | Zero divergence across all 6 cutoffs (`500, 1800, 1900, 1970, 2000`). |
 | 7 | `Taxonomy.pillar_count_eq_8`, `superdomain_count_eq_28`, `pillar_partition_*`, `all*_complete`, `pillarOf_surjective`, `cross_pillar_implies_cross_superdomain` (8 thms) | `MACRO_PILLARS` (8), `SUPERDOMAIN_TO_PILLAR` (28) (`src/v2_schema.py::SUPERDOMAIN_TO_PILLAR`) | Exact 1-to-1 isomorphism | Exact `[5, 3, 3, 3, 3, 4, 4, 3]` partition verified identically. |
 | 8 | `GraphInvariants.handshaking_lemma` | `sum(deg(v)) == 2 * |E|` on `nx.Graph()` (`src/v2_loader.py::load_v2_master`) | Exact finite-graph theorem | Holds universally for all finite nodup vertex lists & closed edge lists; biconnectivity (`0` APs, `0` bridges) checked programmatically by NetworkX. |
-| 9 | `GraphInvariants.cross_pillar_le_cross_superdomain`, `cross_superdomain_le_total`, `edge_hierarchy` | `cross_pillar_edges <= cross_superdomain_edges <= total_graph_edges` (`src/v2_loader.py::load_v2_master`) | Exact 1-to-1 isomorphism | Zero divergence (`1,152 <= 2,215 <= 6,108`). |
-| 10 | `GraphInvariants.dedupBy_length_le` | First-occurrence deduplication (`src/v2_loader.py::load_v2_master`) | Exact cardinality bound | Proves `|dedup| <= |raw|` (`2,000 <= 2,012`). |
+| 9 | `GraphInvariants.cross_pillar_le_cross_superdomain`, `cross_superdomain_le_total`, `edge_hierarchy` | `cross_pillar_edges <= cross_superdomain_edges <= total_graph_edges` (`src/v2_loader.py::load_v2_master`) | Exact 1-to-1 isomorphism | Zero divergence (`1,163 <= 2,230 <= 6,136`). |
+| 10 | `GraphInvariants.dedupBy_length_le` | First-occurrence deduplication (`src/v2_loader.py::load_v2_master`) | Exact cardinality bound | Proves `|dedup| <= |raw|` (`2,006 <= 2,020`). |
 | 11 | `AutoResearchInvariants.aqs_*` (6 thms) | `aqs_score` in immutable `autoresearch/evaluate.py::evaluate_all` | Exact integer bps | Weights `25+25+20+15+15=100`, bounds `[0, 10000]`, strict monotonicity. |
 | 12 | `AutoResearchInvariants.failed_gates_always_discard`, `shouldKeep_iff`, `updateBest_*` (4 thms) | Karpathy keep/discard protocol (`autoresearch/program.md`) | Exact formal policy | Guarantees failed hard gates ALWAYS discard regardless of candidate score. |
 | 13 | `AutoResearchInvariants.metricDelta_self`, `metricDelta_antisymm` (2 thms) | `compare_two_problems` deltas (`rag/query.py::compare_two_problems`) | Exact integer antisymmetry | Float differences verified to `1e-6` in `test_pairwise_comparator_antisymmetry`. |
@@ -31,9 +31,9 @@ stating exact fidelity status and any intentional modeling abstraction.
 
 ## 2. What Is Explicitly NOT Formalized in Lean
 
-1. **None of the 2,000 cataloged open scientific or mathematical problems are proved in Lean (`0/2,000` solved).**
+1. **None of the 2,006 cataloged open scientific or mathematical problems are proved in Lean (`0/2,006` solved).**
 2. **Transcendental `ln(1 + degree)` floating-point calls** are verified differentially against 50-digit `Decimal` in `reference/scoring_oracle.py`, not inside Lean.
-3. **The 2,000-row dataset, its 6,108-edge NetworkX PageRank, betweenness, modularity, and biconnectivity** are audited programmatically via `tests/test_mega_atlas.py` and `scripts/forensic_audit.py`.
+3. **The 2,006-row dataset, its 6,136-edge NetworkX PageRank, betweenness, modularity, and biconnectivity** are audited programmatically via `tests/test_mega_atlas.py` and `scripts/forensic_audit.py`.
 4. **SQLite FTS5 Porter-stemming BM25 ranking** is audited via the immutable 25-query Gold Benchmark (`100.0% MRR@5`) and negative/metamorphic tests.
 
 ## 3. Author Sign-Off (Playbook v1.3 Item 10)

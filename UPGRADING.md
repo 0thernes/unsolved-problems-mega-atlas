@@ -2,6 +2,10 @@
 
 This document describes breaking and non-breaking changes when upgrading between major and minor releases of the **Unsolved Problems Mega-Atlas**.
 
+## Upgrading from `v2.11.0` to `v2.12.0`
+
+The catalog grows from `2,000` to `2,006` deduplicated problems (`6,108` to `6,136` edges). `DM-001` and `DM-005` are aliases of `CM-001` and `CM-064`. `DM-002`, `DM-003`, `DM-004`, and owner-proposed `HCC-001`–`HCC-003` are new ids. Rebuild local exports with `just build` or `python src/v2_export_all.py --skip-pdf`. The SQLite file rebuilds itself when `VERSION` changes.
+
 ## Upgrading from `v2.10.0` to `v2.11.0`
 
 ### 1. Live 26-Front Left to Solve Sync, XLSX Sheet Rename & Advisory `external_solved_signals`

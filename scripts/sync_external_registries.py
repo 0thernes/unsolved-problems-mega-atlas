@@ -212,6 +212,20 @@ TARGETS: tuple[dict[str, Any], ...] = (
         "kind": "github_commit",
         "count_patterns": [],
     },
+    {
+        "key": "discovered_materials",
+        "name": "Discovered Materials Grand Challenges",
+        "url": "https://discoveredmaterials.com/grand-challenges/",
+        "kind": "discovered_materials",
+        "count_patterns": [],
+        "challenge_slugs": (
+            "cuprate-superconductivity",
+            "interfacial-electrical-properties",
+            "speed-accuracy-barrier",
+            "tuning-materials-with-light",
+            "interfacial-heat-transport",
+        ),
+    },
 )
 
 GATE_TITLE_MARKERS = (
@@ -417,6 +431,38 @@ def fetch_target(target: dict[str, Any], timeout: int = 20, retries: int = 1) ->
                         f"solved_here={total_s:,}",
                     ],
                     "editorial_action": f"LIVE_SYNCED: Parsed {len(progs)} Left to Solve programs.",
+                }
+
+            if kind == "discovered_materials":
+                slugs = tuple(target.get("challenge_slugs", ()))
+                found = [slug for slug in slugs if slug in raw]
+                prize_seen = ("1 million" in raw.lower()) or ("$1 million" in raw.lower())
+                mail_seen = "grandchallenges@discoveredmaterials.com" in raw
+                complete = len(found) == len(slugs) and len(slugs) > 0 and prize_seen and mail_seen
+                return {
+                    "key": target["key"],
+                    "name": target["name"],
+                    "url": target["url"],
+                    "http_status": status,
+                    "fetch_status": "live_checked" if complete else "partial",
+                    "metrics": {
+                        "challenge_count": len(found),
+                        "expected_challenges": len(slugs),
+                        "slugs_found": found,
+                        "prize_pool_stated": prize_seen,
+                        "submission_email_stated": mail_seen,
+                    },
+                    "extracted_signals": [
+                        f"challenges={len(found)}/{len(slugs)}",
+                        "prize_pool=$1,000,000" if prize_seen else "prize_pool=not_seen",
+                        "submission=grandchallenges@discoveredmaterials.com" if mail_seen else "submission=not_seen",
+                    ],
+                    "editorial_action": (
+                        "LIVE_SYNCED: Discovered Materials grand-challenge index recorded. "
+                        "Advisory only; zero automatic retirement."
+                        if complete
+                        else "PARTIAL: grand-challenge index did not show all five slugs, the prize line, and the submission address."
+                    ),
                 }
 
             if kind == "github_commit":

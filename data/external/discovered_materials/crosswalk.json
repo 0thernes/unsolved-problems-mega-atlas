@@ -1,0 +1,59 @@
+{
+  "source": "Discovered Materials Grand Challenges",
+  "source_url": "https://discoveredmaterials.com/grand-challenges/",
+  "official_rules_url": "https://discoveredmaterials.com/grand-challenges/official-rules.html",
+  "submission_email": "grandchallenges@discoveredmaterials.com",
+  "feedback_email": "gcfeedback@discoveredmaterials.com",
+  "opened": "2026-11",
+  "prize_pool_usd_total": 1000000,
+  "prize_pool_note": "The index page commits $1 million in prize money across these challenges. It does not publish a per-challenge split.",
+  "fetched_utc": "2026-12-03",
+  "policy": "Advisory crosswalk only. Alias rows are the same open problem as an existing atlas record and are not second entries. No challenge is marked solved.",
+  "challenges": [
+    {
+      "dm_id": "DM-001",
+      "title": "A Predictive Theory of Cuprate Superconductivity",
+      "url": "https://discoveredmaterials.com/grand-challenges/cuprate-superconductivity/",
+      "tags": ["Superconductivity", "Condensed matter physics", "Many-body theory"],
+      "atlas_id": "CM-001",
+      "relation": "alias-of-existing",
+      "note": "Same open problem as the microscopic mechanism of cuprate high-Tc superconductivity. Pseudogap and strange-metal targets remain CM-005 and CM-004."
+    },
+    {
+      "dm_id": "DM-002",
+      "title": "Interfacial Electrical Properties from Processing History",
+      "url": "https://discoveredmaterials.com/grand-challenges/interfacial-electrical-properties/",
+      "tags": ["Semiconductors", "Interfaces", "Process modeling"],
+      "atlas_id": "DM-002",
+      "relation": "added",
+      "note": "Distinct from thermal boundary conductance (CM-064) and bulk crystal synthesizability (CM-065)."
+    },
+    {
+      "dm_id": "DM-003",
+      "title": "Breaking the Speed-Accuracy Barrier in Quantum Chemistry",
+      "url": "https://discoveredmaterials.com/grand-challenges/speed-accuracy-barrier/",
+      "tags": ["Quantum chemistry", "Density functional theory", "Computational chemistry"],
+      "atlas_id": "DM-003",
+      "relation": "added",
+      "note": "Distinct from the exponential wall of exact quantum chemistry (CHEM-001): this challenge keeps the cost near PBE and asks for a better exchange-correlation functional on reaction energetics."
+    },
+    {
+      "dm_id": "DM-004",
+      "title": "Tuning Materials with Light",
+      "url": "https://discoveredmaterials.com/grand-challenges/tuning-materials-with-light/",
+      "tags": ["Many-body theory", "Condensed matter physics", "Ultrafast dynamics"],
+      "atlas_id": "DM-004",
+      "relation": "added",
+      "note": "A tractable electron-lattice method for a driven real material. Distinct from hidden-phase formation (CM-046) and from whether light-induced superconductivity is genuine (CM-042)."
+    },
+    {
+      "dm_id": "DM-005",
+      "title": "Predicting Heat Transport across Solid Interfaces",
+      "url": "https://discoveredmaterials.com/grand-challenges/interfacial-heat-transport/",
+      "tags": ["Thermal transport", "Interfaces", "Semiconductors"],
+      "atlas_id": "CM-064",
+      "relation": "alias-of-existing",
+      "note": "Same open problem as Kapitza thermal boundary conductance beyond the acoustic and diffuse mismatch models."
+    }
+  ]
+}

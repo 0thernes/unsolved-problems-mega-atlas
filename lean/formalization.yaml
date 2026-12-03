@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
 # SPDX-License-Identifier: Apache-2.0
 version: "v0.4"
-release_version: "2.11.0"
+release_version: "2.12.0"
 
 project:
   name: "Unsolved Problems Mega-Atlas Software-Model Invariant Suite (MegaAtlasProofs)"

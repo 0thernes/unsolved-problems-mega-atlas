@@ -2,7 +2,7 @@
 # Project manifest for the Build Standard for LLMs v1.2.0. Read by scripts/Audit-Repo.ps1.
 standard: "1.2.0"
 name: "unsolved-problems-mega-atlas"
-version: "2.11.0"
+version: "2.12.0"
 description: "2,000 deduplicated unsolved, open & hard problems across 8 Pillars, 28 Superdomains, 8 Substrates & 7 Layers (6,108 biconnected edges in Python/NetworkX), 26 live Left to Solve fronts (62,790-target local mirror, 291 crosswalk matches) + daily 16-registry sync & sovereign target radar, 103 audited Lean 4.35.0 software-model theorems, offline Hybrid RAG (100% MRR@5), 13-tool MCP server, 14/14 mutation audit, 3 finite Track B probes (LOG-002, NT-005, COMB-002), AutoResearch harness & AMS-LaTeX white paper."
 owner: "0thernes"
 author: "Alexander Stephen Donahue"

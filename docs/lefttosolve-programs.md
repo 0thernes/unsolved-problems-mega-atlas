@@ -71,7 +71,7 @@ Left to Solve's external automated Lean-checker flagged the following crosswalke
 - **Source & crawl etiquette:** Public endpoints `/api/problems` and `/api/stats` at <https://lefttosolve.com>, allowed by its `robots.txt`. Disallowed paths `/api/desk/` and `/api/verdict` are never requested. Requests are sequential with fixed delay and back-off.
 - **Upstream sources & licensing:** Left to Solve draws Lean statements from `google-deepmind/formal-conjectures` (`Apache-2.0`), Erdős metadata from `teorth/erdosproblems`, descriptions from Wikipedia (`CC BY-SA 4.0`) and links from Open Problem Garden; MathOverflow, Mathematics Stack Exchange and OEIS titles are `CC BY-SA 4.0`. Left to Solve publishes no licence for its aggregate catalogue.
 - **Scope & carve-out:** `data/external/lefttosolve/` stores identifiers, titles, program membership, status flags and links only — no statement excerpts are copied. Third-party titles remain under their upstream sources' licences; `data/external/lefttosolve/` is **not** covered by this repository's `CC-BY-4.0` data licence (see [`THIRD_PARTY_NOTICES.md`](../THIRD_PARTY_NOTICES.md)). Entries are removed on request.
-- **Non-affiliation:** Not affiliated with Left to Solve or any of its upstream sources. This sidecar never modifies the frozen 2,000-problem Mega-Atlas dataset or retires any problem.
+- **Non-affiliation:** Not affiliated with Left to Solve or any of its upstream sources. This sidecar never modifies the frozen 2,006-problem Mega-Atlas dataset or retires any problem.
 
 ## Reproduction
 

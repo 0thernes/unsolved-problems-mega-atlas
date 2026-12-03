@@ -6,8 +6,8 @@
   src/v2_data/m01..m12.py (2,012 raw authored problem entries across 12 domain modules, incl. Left to Solve 25 baseline fronts)
          │
          ▼
-  src/v2_loader.py  ──► Deduplication + 12 Alias Merges (2,000 unique, 0 dangling links)
-         │          ──► NetworkX Graph (6,108 edges, 1 biconnected component, 0 APs, 0 bridges)
+  src/v2_loader.py  ──► Deduplication + 12 Alias Merges (2,006 unique, 0 dangling links)
+         │          ──► NetworkX Graph (6,136 edges, 1 biconnected component, 0 APs, 0 bridges)
          │          ──► Scoring (CSS, Titan, Leverage, Gradients, Margins, Substrates, Layers)
          ├─────────────────────────┬──────────────────────────┬────────────────────────┐
          ▼                         ▼                          ▼                        ▼

@@ -14,10 +14,10 @@
     {
       "@id": "./",
       "@type": "Dataset",
-      "name": "Unsolved Problems Mega-Atlas (V2.11.0)",
-      "version": "2.11.0",
+      "name": "Unsolved Problems Mega-Atlas (V2.12.0)",
+      "version": "2.12.0",
       "datePublished": "2026-11-27",
-      "description": "Unified cross-disciplinary open-problem atlas (2,000 problems, 8 Macro-Pillars, 28 Superdomains, 8 Substrates, 7 Abstraction Layers, 6,108 edges audited biconnected in Python/NetworkX, 103 audited Lean 4.35.0 software-model theorems (9 Palomar targets accepted by 6 kernel checks across 5 distinct implementations), 12-page AMS-LaTeX white paper, SQLite FTS5 Hybrid RAG, 13-tool MCP server, 14/14 mutation audit, daily 16-registry & 26-front Left to Solve sync (62,790-target mirror, 291 crosswalk matches), sovereign target radar, 3 finite Track B probes, and AutoResearch harness). 0/2,000 solved by this work.",
+      "description": "Unified cross-disciplinary open-problem atlas (2,006 problems, 8 Macro-Pillars, 28 Superdomains, 8 Substrates, 7 Abstraction Layers, 6,136 edges audited biconnected in Python/NetworkX, 103 audited Lean 4.35.0 software-model theorems (9 Palomar targets accepted by 6 kernel checks across 5 distinct implementations), 12-page AMS-LaTeX white paper, SQLite FTS5 Hybrid RAG, 13-tool MCP server, 14/14 mutation audit, daily 17-registry & 26-front Left to Solve sync (62,790-target mirror, 291 crosswalk matches; Discovered Materials' five grand challenges included), sovereign target radar, 3 finite Track B probes, and AutoResearch harness). 0/2,006 solved by this work.",
       "url": "https://0thernes.github.io/unsolved-problems-mega-atlas/",
       "identifier": "https://github.com/0thernes/unsolved-problems-mega-atlas",
       "license": {
@@ -145,8 +145,8 @@
       "name": "MegaAtlas_Unsolved_Problems_V2.csv",
       "description": "Master tabular CSV dataset",
       "encodingFormat": "text/csv",
-      "sha256": "fb8fe2609e2186b4c8a65b49c0a489e29a5de5de79543dfc0fe7f672dbae482e",
-      "contentSize": 3910622
+      "sha256": "08e6a2a39061a6b30b55394dd0f3a9e555cc4cf1c356e1b754393815808de542",
+      "contentSize": 3928143
     },
     {
       "@id": "outputs/MegaAtlas_Unsolved_Problems_V2.tsv",
@@ -154,8 +154,8 @@
       "name": "MegaAtlas_Unsolved_Problems_V2.tsv",
       "description": "Master tabular TSV dataset",
       "encodingFormat": "text/tab-separated-values",
-      "sha256": "ee2410366501ede5a6642f48db5731720d09fe6983c2d1b358dbd9f171fbe871",
-      "contentSize": 3877667
+      "sha256": "33a99b8fc084e08779600cc01587b947beedee2aa1e209f34306597855416072",
+      "contentSize": 3895050
     },
     {
       "@id": "outputs/MegaAtlas_Unsolved_Problems_V2.jsonl.gz",
@@ -163,8 +163,8 @@
       "name": "MegaAtlas_Unsolved_Problems_V2.jsonl.gz",
       "description": "Deterministic gzipped streaming JSONL dataset",
       "encodingFormat": "application/gzip",
-      "sha256": "3202cb5a36a221c4d0fb3845b93104e471895f4b5c870ffa1965f94e86ede1c4",
-      "contentSize": 1315664
+      "sha256": "37133fa5195e238822b427f1021f0ed478db4e40f9b781b04acee954fbd1515e",
+      "contentSize": 1321354
     },
     {
       "@id": "outputs/MegaAtlas_Unsolved_Problems_V2.json.gz",
@@ -172,8 +172,8 @@
       "name": "MegaAtlas_Unsolved_Problems_V2.json.gz",
       "description": "Deterministic gzipped complete JSON dataset & knowledge graph",
       "encodingFormat": "application/gzip",
-      "sha256": "6fa91a3192539d8f7c65eadbc3fc30c9435bccc1dc0b06136ec7600c7218903e",
-      "contentSize": 1397826
+      "sha256": "ffaf5c478cde9589461934f29a049357408f97e2879d236dffe6b4e218c05584",
+      "contentSize": 1404181
     },
     {
       "@id": "outputs/MegaAtlas_Unsolved_Problems_V2.xlsx",
@@ -181,8 +181,8 @@
       "name": "MegaAtlas_Unsolved_Problems_V2.xlsx",
       "description": "16-sheet live-formula Excel workbook (incl. LeftToSolve_Programs)",
       "encodingFormat": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
-      "sha256": "7b6434d4671f1d7b506be9354cb4a24a86e576150c116da296ac03637d363ff1",
-      "contentSize": 2098766
+      "sha256": "8cf5e77314995216876dc82e8141dd48cec88b443cfd28f0b51080516690d531",
+      "contentSize": 2107088
     },
     {
       "@id": "outputs/MegaAtlas_Interactive_Dashboard_V2.html",
@@ -190,8 +190,8 @@
       "name": "MegaAtlas_Interactive_Dashboard_V2.html",
       "description": "WCAG 2.2 AA interactive web atlas (<4 MB, auto-hydrates daily registry JSON)",
       "encodingFormat": "text/html",
-      "sha256": "3aee081de945b9e63f682120a7c54857d35106a5697526353168986217d6a365",
-      "contentSize": 3265684
+      "sha256": "2913ab10af08ba85b05d97cadae8569e0a8c0ea9e6bed6df1dd493704ae4f58c",
+      "contentSize": 3280552
     },
     {
       "@id": "dist/Donahue_2026_unsolved_problems_mega_atlas.pdf",
@@ -199,8 +199,8 @@
       "name": "Donahue_2026_unsolved_problems_mega_atlas.pdf",
       "description": "12-page AMS-LaTeX white paper (Tectonic, 0 overfull hboxes)",
       "encodingFormat": "application/pdf",
-      "sha256": "01e846223fd920cee285dafeb5b48825b5697278378ab86ba28add9daa6db494",
-      "contentSize": 750963
+      "sha256": "20ed76698e5a87f6db8713e65efcb3de771ac2e6f45770b13239e2dcd5cc35a9",
+      "contentSize": 752856
     },
     {
       "@id": "dist/arxiv_submission.tar.gz",
@@ -208,8 +208,8 @@
       "name": "arxiv_submission.tar.gz",
       "description": "Deterministic clean-room arXiv source tarball",
       "encodingFormat": "application/gzip",
-      "sha256": "1637f0a8e1fe8bf581c05dc4c4e6746dc371fbc2a5bb64092815ce7b7a1adc80",
-      "contentSize": 547535
+      "sha256": "33f836da1288ebaa13303df8098a78686e83203245d59be1a785954ef0bdf2a4",
+      "contentSize": 547367
     },
     {
       "@id": "blueprint/index.html",
@@ -226,8 +226,8 @@
       "name": "WHITE_PAPER.md",
       "description": "Build White Paper & Archival Dossier (0TH-BUILD-007)",
       "encodingFormat": "text/markdown",
-      "sha256": "727ffe54c8dc821cb9c637a037d8d1959769e9aed836f3573764bdba4089864e",
-      "contentSize": 18744
+      "sha256": "be2de776544b32c40e213056ab955345cf1567a196205874e26fb08792f116a5",
+      "contentSize": 18743
     },
     {
       "@id": "docs/DATASHEET.md",
@@ -235,8 +235,8 @@
       "name": "DATASHEET.md",
       "description": "Gebru et al. Datasheet for Datasets",
       "encodingFormat": "text/markdown",
-      "sha256": "3bff6ae5344452872c6c1989dca549706bf7a4002287e879d03f14987440954d",
-      "contentSize": 8552
+      "sha256": "37e71e028435e04719fb93a1152542728fde4f21923f20e8240128e50b434e44",
+      "contentSize": 8554
     },
     {
       "@id": "docs/statement-fidelity.md",
@@ -244,7 +244,7 @@
       "name": "statement-fidelity.md",
       "description": "19-row Lean-vs-Python statement fidelity audit",
       "encodingFormat": "text/markdown",
-      "sha256": "2f4e5e086ffa7b6bcb79886c450505ba6352ec4cf23e0dfd0511891786d999e1",
+      "sha256": "cf2a8bde608d9838f9ee62c189f83a78e863aa1acedab005aa13bfde68fad845",
       "contentSize": 6889
     },
     {
@@ -253,7 +253,7 @@
       "name": "CLAIMS.md",
       "description": "Falsifiable Claims Ledger (C1-C10)",
       "encodingFormat": "text/markdown",
-      "sha256": "761aac197f4f7999158c8f2fb856dd2d6b2e1ea2a0e3a9b4b0d22407f2accad2",
+      "sha256": "dacafe8e734f5ffd55d6b747f61c47b567222a5523a814d9eae8296f0231d161",
       "contentSize": 10602
     },
     {
@@ -262,7 +262,7 @@
       "name": "RANKING.md",
       "description": "Master Ranking by 0thernes CSS",
       "encodingFormat": "text/markdown",
-      "sha256": "33e8bce3416a012a0cb0b23a849a31c664549000b2e827dd56d019bad11cec15",
+      "sha256": "b94a1363e0689c4075d0b6a04ffa1f3a44d59bc1ef9521ca7e29e6e4d7400bc3",
       "contentSize": 83476
     },
     {
@@ -271,7 +271,7 @@
       "name": "VERIFICATION.md",
       "description": "Five-tier epistemic verification boundaries",
       "encodingFormat": "text/markdown",
-      "sha256": "00c481c7d43bb5c4cb3fe547f20770f87f3be9555b2cce6ebc29aa325e475b41",
+      "sha256": "c1bb174b6a8cfd755e6464cf5bd0fb2b599db4bd6ed1dab6f5ca705c5b01171b",
       "contentSize": 4965
     },
     {
@@ -362,8 +362,8 @@
       "name": "RESULTS.json",
       "description": "Track B finite exact probe: COMB-039 Erdos #142 bounded-difference local density function",
       "encodingFormat": "application/json",
-      "sha256": "9eb92c74eb045b64f463a2f176364a4972cf3eabd0f66122c514ed253d6690fb",
-      "contentSize": 9113
+      "sha256": "33d4bf349cfdacdb9611350dcda420c70608a1f52290f914387d0d474e68b87e",
+      "contentSize": 15832
     },
     {
       "@id": "docs/ERDOS_142_LOCAL_DENSITY.md",
@@ -371,8 +371,8 @@
       "name": "ERDOS_142_LOCAL_DENSITY.md",
       "description": "Academic white paper: Erdos #142 local density function, certified witnesses, findings register",
       "encodingFormat": "text/markdown",
-      "sha256": "796defaf30592ad3c3ce1fad2e5ca430562c46221a6e4b0f7b6407b5e655816c",
-      "contentSize": 42016
+      "sha256": "a423f6c8521aaf183c8789c7363d70d0c509aff99a8b478255395e2302f0e4ce",
+      "contentSize": 73575
     },
     {
       "@id": "autoresearch/program.md",
@@ -407,7 +407,7 @@
       "name": "server.py",
       "description": "Zero-dependency dual-framed MCP stdio JSON-RPC 2.0 server (13 tools)",
       "encodingFormat": "text/x-python",
-      "sha256": "2bea703ad6a84460f6704c9cda9ba4e8aa3d824951d7d9f2f7cf5aba8431e796",
+      "sha256": "0cd1f055d4d09d2a91d3d100018ac73935d49fce4d7d0e9605a6d835ee8a0c64",
       "contentSize": 41184
     },
     {
@@ -416,7 +416,7 @@
       "name": "query.py",
       "description": "Offline Hybrid BM25 + graph-authority RAG CLI (auto-builds SQLite FTS5)",
       "encodingFormat": "text/x-python",
-      "sha256": "9b56c7fb8c96613fcfa6228e4b2496b8676609c818f8a2a805b80b310525fbcf",
+      "sha256": "5dd49586ab62540db675658a9668d74b6f79d4ec6cb121da1e096e577dc87205",
       "contentSize": 23231
     }
   ]

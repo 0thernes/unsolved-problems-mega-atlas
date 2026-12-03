@@ -22,7 +22,7 @@ Cursor, Gemini CLI, and autonomous research agents:
   9. list_author_frontier_contributions — 20 companion archive rows covering all 27 other audited archive entries in RESULTS.md (parent problems remain OPEN)
  10. get_atlas_provenance             — ORCID, Lean 4.35.0 audit status and scope, epistemic boundaries & Apache-2.0/CC-BY-4.0 license
  11. simulate_rubric_override         — Community rubric sensitivity diff (Spearman rho, Kendall tau, Top-25 Jaccard, movers & Quadrant shifts)
- 12. get_live_registry_tracker        — Daily-synced 16 public open-problem trackers & all live Left to Solve mathematical fronts (`lefttosolve.com/programs`)
+ 12. get_live_registry_tracker        — Daily-synced 17 public open-problem trackers & all live Left to Solve mathematical fronts (`lefttosolve.com/programs`)
  13. query_lefttosolve_programs       — Offline explorer over the full daily-mirrored Left to Solve JSONL catalog (`data/external/lefttosolve/`, 26 live programs / 62,790+ targets) & candidate Atlas crosswalk
 """
 
@@ -82,7 +82,7 @@ def _count_lean_axioms_audited() -> int:
 TOOLS: List[Dict[str, Any]] = [
     {
         "name": "search_problems",
-        "description": "Search all 2,000 unsolved, open, and hard problems using Hybrid BM25 + Title-Bigram + Knowledge-Graph PageRank Authority ranking, with optional pillar/superdomain/verification_flag filters and 1-hop graph expansion.",
+        "description": "Search all 2,006 unsolved, open, and hard problems using Hybrid BM25 + Title-Bigram + Knowledge-Graph PageRank Authority ranking, with optional pillar/superdomain/verification_flag filters and 1-hop graph expansion.",
         "inputSchema": {
             "type": "object",
             "properties": {
@@ -167,7 +167,7 @@ TOOLS: List[Dict[str, Any]] = [
     },
     {
         "name": "list_author_frontier_contributions",
-        "description": "List 20 author-curated companion rows from 0thernes-research-archive covering all 27 other audited archive entries in RESULTS.md (R1-R94, with R85 = this repo) mapped to parent Mega-Atlas IDs. Only section A records answers to open questions from the literature; all entries carry conflict-of-interest, non-peer-reviewed status and parent-still-OPEN flags (0/2,000 atlas problems solved by this work).",
+        "description": "List 20 author-curated companion rows from 0thernes-research-archive covering all 27 other audited archive entries in RESULTS.md (R1-R94, with R85 = this repo) mapped to parent Mega-Atlas IDs. Only section A records answers to open questions from the literature; all entries carry conflict-of-interest, non-peer-reviewed status and parent-still-OPEN flags (0/2,006 atlas problems solved by this work).",
         "inputSchema": {"type": "object", "properties": {}},
     },
     {
@@ -177,7 +177,7 @@ TOOLS: List[Dict[str, Any]] = [
     },
     {
         "name": "simulate_rubric_override",
-        "description": "Simulate alternative CSS weights [w_diff, w_cent, w_age, w_tract] (sum=1.0) and/or per-problem editorial rating overrides (1..10) across all 2,000 problems, returning Spearman rho, Kendall tau, Top-25 Jaccard overlap, Quadrant migrations, and top rank movers (makes Claim C9 quantitatively falsifiable).",
+        "description": "Simulate alternative CSS weights [w_diff, w_cent, w_age, w_tract] (sum=1.0) and/or per-problem editorial rating overrides (1..10) across all 2,006 problems, returning Spearman rho, Kendall tau, Top-25 Jaccard overlap, Quadrant migrations, and top rank movers (makes Claim C9 quantitatively falsifiable).",
         "inputSchema": {
             "type": "object",
             "properties": {
@@ -199,7 +199,7 @@ TOOLS: List[Dict[str, Any]] = [
     },
     {
         "name": "get_live_registry_tracker",
-        "description": "Return the daily-synced tracker covering all 16 global open-problem registries and all live mathematical programs on Left to Solve (https://lefttosolve.com/programs, 26 live fronts / 62,790+ targets / 2,549+ Lean-4 open), with optional program substring and Lean-formalized-only filters.",
+        "description": "Return the daily-synced tracker covering all 17 global open-problem registries and all live mathematical programs on Left to Solve (https://lefttosolve.com/programs, 26 live fronts / 62,790+ targets / 2,549+ Lean-4 open), with optional program substring and Lean-formalized-only filters.",
         "inputSchema": {
             "type": "object",
             "properties": {
@@ -210,7 +210,7 @@ TOOLS: List[Dict[str, Any]] = [
     },
     {
         "name": "query_lefttosolve_programs",
-        "description": "Query the full daily-synced offline JSONL metadata mirror of all live Left to Solve program lists (26 programs / 62,790+ problems in data/external/lefttosolve/): returns program summary with solved_by_kind disaggregation + daily delta + advisory external_solved_signals count, searches mirrored problem metadata by program/query/kind/solved/field/difficulty, or inspects exact-normalised-title & curated candidate matches against the 2,000 Mega-Atlas problems.",
+        "description": "Query the full daily-synced offline JSONL metadata mirror of all live Left to Solve program lists (26 programs / 62,790+ problems in data/external/lefttosolve/): returns program summary with solved_by_kind disaggregation + daily delta + advisory external_solved_signals count, searches mirrored problem metadata by program/query/kind/solved/field/difficulty, or inspects exact-normalised-title & curated candidate matches against the 2,006 Mega-Atlas problems.",
         "inputSchema": {
             "type": "object",
             "properties": {
@@ -278,7 +278,7 @@ def _query_lefttosolve(args: Dict[str, Any]) -> Dict[str, Any]:
             "crosswalk_matches": snap.get("crosswalk_matches", 0),
             "external_solved_signals_count": len(cw_signals),
             "policy": snap.get("policy", ""),
-            "note": "Sidecar daily metadata mirror only; 'solved' (disaggregated in solved_by_kind) and 'Lean-stated' flags are Left to Solve's own and are not re-verified here; never mutates the frozen 2,000-problem Mega-Atlas.",
+            "note": "Sidecar daily metadata mirror only; 'solved' (disaggregated in solved_by_kind) and 'Lean-stated' flags are Left to Solve's own and are not re-verified here; never mutates the frozen 2,006-problem Mega-Atlas.",
             "latest_delta": delta,
             "recent_daily_runs": recent_changes,
             "programs": snap["programs"],
@@ -558,8 +558,8 @@ def dispatch_tool(name: str, args: Dict[str, Any]) -> Dict[str, Any]:
                     "Integer and list invariants of the atlas software model only: scoring bounds, monotonicity of CSS, Titan and leverage, "
                     "quadrant and era maps, taxonomy list sizes, a generic list-multigraph handshaking lemma, a dedup bound, the AutoResearch keep/discard rule, "
                     "gradient/margin bounds, NonVacuity witnesses and AdversarialTests refutations. "
-                    f"No Lean statement refers to the {int(meta.get('total_problems', 2000)):,}-row data, its {int(meta.get('total_graph_edges', 6108)):,}-edge graph or biconnectivity (checked in Python). "
-                    f"Several counted theorems are literal arithmetic identities or restate a hypothesis. Does NOT prove any of the {int(meta.get('total_problems', 2000)):,} open problems."
+                    f"No Lean statement refers to the {int(meta.get('total_problems', 2006)):,}-row data, its {int(meta.get('total_graph_edges', 6136)):,}-edge graph or biconnectivity (checked in Python). "
+                    f"Several counted theorems are literal arithmetic identities or restate a hypothesis. Does NOT prove any of the {int(meta.get('total_problems', 2006)):,} open problems."
                 ),
             },
             "ai_disclosure": "Curated by independent researcher Alexander Stephen Donahue with disclosed AI assistance; quantitative rubric scores are falsifiable editorial estimates, not peer-reviewed measurements.",

@@ -50,7 +50,7 @@ def master_data():
 def test_problem_count_uniqueness_and_zero_dangling_links(master_data):
     df = master_data["df"]
     s = master_data["summary_stats"]
-    assert len(df) == 2000
+    assert len(df) == 2006
     assert df.shape[1] == 48
     assert df["id"].is_unique
     assert s["raw_authored_before_dedup"] >= len(df)
@@ -272,12 +272,12 @@ def test_mcp_stdio_server_ndjson_all_13_tools():
     assert prov["dual_license"]["code"] == "Apache-2.0"
     assert prov["lean_verification"]["audited_theorems"] == 103
     sim = json.loads(resps[12]["result"]["content"][0]["text"])
-    assert sim["problems_evaluated"] == 2000
+    assert sim["problems_evaluated"] == 2006
     assert 0.5 < sim["rank_correlation"]["spearman_rho"] < 1.0
     assert len(sim["biggest_risers"]) == 3
     tracker_all = json.loads(resps[13]["result"]["content"][0]["text"])
     assert tracker_all["lefttosolve_programs_matched"] >= 25
-    assert tracker_all["registries_polled_count"] == 16
+    assert tracker_all["registries_polled_count"] == 17
     tracker_green = json.loads(resps[14]["result"]["content"][0]["text"])
     assert tracker_green["lefttosolve_programs_matched"] == 1
     assert "Green" in tracker_green["lefttosolve_programs"][0]["program"]
@@ -352,11 +352,11 @@ def test_alias_redirection_eliminates_all_duplicate_secondaries(master_data):
 
 
 def test_substrate_layer_and_margin_matrices_partition_all_2000(master_data):
-    assert int(master_data["df_substrates"]["Problem_Count"].sum()) == 2000
+    assert int(master_data["df_substrates"]["Problem_Count"].sum()) == 2006
     ct_sl = master_data["ct_substrate_layer"].drop(index="Total", columns="Total", errors="ignore")
-    assert int(ct_sl.values.sum()) == 2000
+    assert int(ct_sl.values.sum()) == 2006
     ct_mp = master_data["ct_margin_pillar"].drop(index="Total", columns="Total", errors="ignore")
-    assert int(ct_mp.values.sum()) == 2000
+    assert int(ct_mp.values.sum()) == 2006
 
 
 def test_all_15_charts_png_and_svg_present_and_nonempty():

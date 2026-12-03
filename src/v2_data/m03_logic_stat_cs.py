@@ -3386,7 +3386,7 @@ PROBLEMS.extend([
         bottleneck="Mathematical Tools Missing",
         approaches="Ryan Williams (2025) quadratic-ish space simulation TIME[t] ⊆ SPACE[√(t log t)] via Cook–Mertz catalytic computing; Cook–Mertz (2024) O(log n log log n) Tree Evaluation (refuting the leading candidate for L ≠ P!); communication & branching-program lower bounds",
         progress_2026="In 2024 Cook & Mertz solved Tree Evaluation in O(log n log log n) space using catalytic memory, and in February 2025 Ryan Williams leveraged it to prove TIME[t] ⊆ SPACE[√(t log t)]—the biggest space-simulation advance in 50 years—raising hopes of pushing toward P ≠ PSPACE, while every adjacent inclusion from L to PSPACE remains open",
-        links=["CS-001", "CS-003", "CS-006", "CS-014"],
+        links=["CS-001", "CS-003", "CS-006", "CS-014", "HCC-001", "HCC-003"],
         industries="GPU Parallel Computing, Supercomputing, Memory Architecture, Verification",
         scale="Scale-Invariant / Abstract Formal",
         prize="Theoretical CS Core Foundations",
