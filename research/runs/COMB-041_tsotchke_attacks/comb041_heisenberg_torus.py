@@ -57,8 +57,9 @@ def load_irrep():
     global _lib
     if _lib is not None:
         return _lib
-    if os.path.isdir(MINGW_BIN):
-        os.add_dll_directory(MINGW_BIN)
+    add_dll_directory = getattr(os, "add_dll_directory", None)
+    if os.path.isdir(MINGW_BIN) and add_dll_directory is not None:
+        add_dll_directory(MINGW_BIN)
     L = ctypes.CDLL(LIBIRREP)
     L.irrep_wigner_d_small_2j.restype = ctypes.c_double
     L.irrep_wigner_d_small_2j.argtypes = [ctypes.c_int, ctypes.c_int, ctypes.c_int, ctypes.c_double]
