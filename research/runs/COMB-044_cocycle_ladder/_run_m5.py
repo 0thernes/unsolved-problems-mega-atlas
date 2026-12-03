@@ -1,7 +1,9 @@
+# SPDX-License-Identifier: Apache-2.0
+# Copyright (c) 2026 Alexander Stephen Donahue
 import json, pathlib, sys, time
-sys.path.insert(0, r'Z:\unsolved-problems-mega-atlas\research\runs\COMB-044_cocycle_ladder')
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import comb044_cocycle_ladder as M
-RUN = pathlib.Path(r'Z:\unsolved-problems-mega-atlas\research\runs\COMB-044_cocycle_ladder')
+RUN = pathlib.Path(__file__).resolve().parent
 m = 5
 out = {'generated': time.strftime('%Y-%m-%dT%H:%M:%S'), 'runs': []}
 for name, builder in (('A_m3_abelian', lambda: M.abelian(m, 3)), ('H_m3_heisenberg', lambda: M.heisenberg(m))):

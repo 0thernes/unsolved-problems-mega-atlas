@@ -1,5 +1,8 @@
+# SPDX-License-Identifier: Apache-2.0
+# Copyright (c) 2026 Alexander Stephen Donahue
 import json
-path = r"Z:\unsolved-problems-mega-atlas\research\runs\COMB-040_erdos142_variants\results\variants.json"
+import pathlib
+path = str(pathlib.Path(__file__).resolve().parent / "results" / "variants.json")
 data = json.load(open(path, encoding="utf-8"))
 out = []
 for key, rec in data["series"].items():

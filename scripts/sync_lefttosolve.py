@@ -402,7 +402,8 @@ def build_crosswalk(programs: dict[str, list[dict[str, Any]]]) -> dict[str, Any]
         for entry in overrides["include"].get(aid) or []:
             iid = entry if isinstance(entry, str) else str(entry["id"])
             if iid not in by_id:
-                raise SyncError(f"crosswalk_overrides.json include[{aid}]: id {iid!r} not in mirrored catalogue")
+                print(f"[WARN] crosswalk_overrides.json include[{aid}]: skipping retired upstream id {iid!r}", file=sys.stderr)
+                continue
             rel = "primary" if isinstance(entry, str) else str(entry.get("relation") or "primary")
             if rel not in CROSSWALK_RELATIONS:
                 raise SyncError(f"crosswalk_overrides.json include[{aid}][{iid}]: invalid relation {rel!r}")

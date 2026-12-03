@@ -1,6 +1,9 @@
+# SPDX-License-Identifier: Apache-2.0
+# Copyright (c) 2026 Alexander Stephen Donahue
 import pathlib, re, json
-MEGA = pathlib.Path(r'Z:\unsolved-problems-mega-atlas\docs\ERDOS_142_LOCAL_DENSITY.md')
-ATLAS = pathlib.Path(r'Z:\[Vibe Coded (AI)]\OpenCode & Abliterated Heretic Uncensored\Erdos 142\white-paper\ERDOS_142_ATLAS.md')
+import os
+MEGA = pathlib.Path(__file__).resolve().parents[3] / 'docs' / 'ERDOS_142_LOCAL_DENSITY.md'
+ATLAS = pathlib.Path(os.environ.get('ERDOS_142_ATLAS_MD', 'ERDOS_142_ATLAS.md'))
 
 AUDIT = {
     'ai-jargon 1/1': r'(?<![0-9])\b1/1\b(?![0-9])',

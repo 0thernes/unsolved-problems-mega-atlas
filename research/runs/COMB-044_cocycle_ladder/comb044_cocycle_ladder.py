@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: Apache-2.0
+# Copyright (c) 2026 Alexander Stephen Donahue
 """COMB-044 - the cocycle ladder: class 1 vs class 2 vs class 3 nilpotent
 groups, each compared against an ABELIAN control of the SAME SIZE.
 

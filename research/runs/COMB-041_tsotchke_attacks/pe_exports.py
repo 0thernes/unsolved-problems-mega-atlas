@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: Apache-2.0
+# Copyright (c) 2026 Alexander Stephen Donahue
 """Minimal PE export-table reader (no third-party deps).
 
 Used to discover the exported ABI of tsotchke's prebuilt MinGW DLLs

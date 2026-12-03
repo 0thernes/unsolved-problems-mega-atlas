@@ -1,5 +1,7 @@
+# SPDX-License-Identifier: Apache-2.0
+# Copyright (c) 2026 Alexander Stephen Donahue
 import pathlib, json
-RUN = pathlib.Path(r"Z:\unsolved-problems-mega-atlas\research\runs\COMB-044_cocycle_ladder")
+RUN = pathlib.Path(__file__).resolve().parent
 d = json.loads((RUN / "results" / "comb044.json").read_text(encoding="utf-8"))
 runs = {r["m"]: r for r in d["runs"]}
 L = []

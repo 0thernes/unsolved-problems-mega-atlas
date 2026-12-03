@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: Apache-2.0
+# Copyright (c) 2026 Alexander Stephen Donahue
 """COMB-043 - the size-controlled torus-versus-nilmanifold comparison,
 and the k = 5 rung of the obstruction tower.
 

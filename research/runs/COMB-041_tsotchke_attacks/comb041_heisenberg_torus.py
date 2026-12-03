@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: Apache-2.0
+# Copyright (c) 2026 Alexander Stephen Donahue
 """COMB-041 - the Heisenberg-vs-Torus density test for k = 4.
 
 TWO THINGS HAPPEN HERE.
@@ -43,8 +45,8 @@ HERE = pathlib.Path(__file__).resolve().parent
 RESULTS = HERE / "results"
 RESULTS.mkdir(parents=True, exist_ok=True)
 
-MINGW_BIN = r"C:\Program Files\CodeBlocks\MinGW\bin"
-TSOTCHKE = r"Z:\[Vibe Coded (AI)]\(Tsotchke)\mirrors"
+MINGW_BIN = os.environ.get("MINGW_BIN", "")
+TSOTCHKE = os.environ.get("TSOTCHKE_MIRRORS_DIR", "")
 LIBIRREP = os.path.join(TSOTCHKE, "libirrep", "build_mingw", "liblibirrep.dll")
 
 _lib = None

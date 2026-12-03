@@ -24,10 +24,6 @@
         "relation": "primary"
       },
       {
-        "id": "wp-polignac-s-conjecture",
-        "relation": "primary"
-      },
-      {
         "id": "Dickson.generalized_twin_primes",
         "relation": "variant"
       }

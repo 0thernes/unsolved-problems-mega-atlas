@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: Apache-2.0
+# Copyright (c) 2026 Alexander Stephen Donahue
 """COMB-042 - dossier variant #23: do Behrend defects make the quantum walk
 transparent or localising?
 

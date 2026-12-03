@@ -1,8 +1,8 @@
 {
  "generated": "2026-11-30T18:29:49",
  "certificate": {
-  "library": "Z:\\[Vibe Coded (AI)]\\(Tsotchke)\\mirrors\\libirrep\\build_mingw\\liblibirrep.dll",
-  "runtime_dir": "C:\\Program Files\\CodeBlocks\\MinGW\\bin",
+  "library": "<external:libirrep/build_mingw/liblibirrep.dll>",
+  "runtime_dir": "<external:mingw/bin>",
   "C1_unitarity_max_error": 6.661962216228178e-16,
   "C1_pass": true,
   "C2_cg_probes": {
