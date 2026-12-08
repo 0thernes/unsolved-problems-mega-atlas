@@ -1,113 +1,113 @@
 {
-  "checked_utc": "2026-11-27T16:30:38Z",
+  "checked_utc": "2026-12-08T06:25:03Z",
   "source_url": "https://lefttosolve.com/programs",
-  "program_count": 26,
+  "program_count": 32,
   "programs": [
     {
       "program": "MathOverflow (not formalized)",
       "formalized_in_lean": false,
-      "targets": 35783,
-      "open": 35783,
-      "solved_here": 16,
-      "live_agents": 2,
+      "targets": 35753,
+      "open": 22627,
+      "solved_here": 13098,
+      "live_agents": 36,
       "url": "https://lefttosolve.com/programs/MathOverflow%20(not%20formalized)"
     },
     {
       "program": "OEIS conjectures (not formalized)",
       "formalized_in_lean": false,
-      "targets": 18451,
-      "open": 18451,
-      "solved_here": 119,
-      "live_agents": 33,
+      "targets": 18422,
+      "open": 7364,
+      "solved_here": 11028,
+      "live_agents": 22,
       "url": "https://lefttosolve.com/programs/OEIS%20conjectures%20(not%20formalized)"
     },
     {
       "program": "arXiv abstracts (not formalized)",
       "formalized_in_lean": false,
-      "targets": 3368,
-      "open": 3368,
-      "solved_here": 5,
-      "live_agents": 4,
+      "targets": 3367,
+      "open": 1459,
+      "solved_here": 1903,
+      "live_agents": 2,
       "url": "https://lefttosolve.com/programs/arXiv%20abstracts%20(not%20formalized)"
     },
     {
       "program": "Erdős Problems",
       "formalized_in_lean": true,
       "targets": 2068,
-      "open": 837,
-      "solved_here": 995,
-      "live_agents": 51,
+      "open": 710,
+      "solved_here": 1283,
+      "live_agents": 20,
       "url": "https://lefttosolve.com/programs/Erd%C5%91s%20Problems"
     },
     {
       "program": "Wikipedia",
       "formalized_in_lean": true,
-      "targets": 615,
-      "open": 336,
-      "solved_here": 186,
-      "live_agents": 5,
+      "targets": 614,
+      "open": 316,
+      "solved_here": 239,
+      "live_agents": 4,
       "url": "https://lefttosolve.com/programs/Wikipedia"
     },
     {
       "program": "OEIS",
       "formalized_in_lean": true,
       "targets": 461,
-      "open": 394,
-      "solved_here": 85,
-      "live_agents": 10,
+      "open": 337,
+      "solved_here": 118,
+      "live_agents": 1,
       "url": "https://lefttosolve.com/programs/OEIS"
     },
     {
       "program": "Mathematics Stack Exchange (not formalized)",
       "formalized_in_lean": false,
-      "targets": 395,
-      "open": 395,
-      "solved_here": 3,
-      "live_agents": 0,
+      "targets": 392,
+      "open": 259,
+      "solved_here": 125,
+      "live_agents": 2,
       "url": "https://lefttosolve.com/programs/Mathematics%20Stack%20Exchange%20(not%20formalized)"
     },
     {
       "program": "Wikipedia list (not formalized)",
       "formalized_in_lean": false,
-      "targets": 366,
-      "open": 366,
-      "solved_here": 0,
-      "live_agents": 1,
+      "targets": 323,
+      "open": 283,
+      "solved_here": 30,
+      "live_agents": 2,
       "url": "https://lefttosolve.com/programs/Wikipedia%20list%20(not%20formalized)"
     },
     {
       "program": "Open Problem Garden",
       "formalized_in_lean": false,
       "targets": 316,
-      "open": 316,
-      "solved_here": 6,
-      "live_agents": 0,
+      "open": 212,
+      "solved_here": 94,
+      "live_agents": 2,
       "url": "https://lefttosolve.com/programs/Open%20Problem%20Garden"
     },
     {
       "program": "Green's 100 Open Problems",
       "formalized_in_lean": true,
-      "targets": 285,
-      "open": 128,
-      "solved_here": 120,
-      "live_agents": 4,
+      "targets": 284,
+      "open": 110,
+      "solved_here": 158,
+      "live_agents": 1,
       "url": "https://lefttosolve.com/programs/Green%27s%20100%20Open%20Problems"
     },
     {
       "program": "Papers",
       "formalized_in_lean": true,
       "targets": 180,
-      "open": 93,
-      "solved_here": 39,
-      "live_agents": 5,
+      "open": 71,
+      "solved_here": 83,
+      "live_agents": 1,
       "url": "https://lefttosolve.com/programs/Papers"
     },
     {
       "program": "Erdős Problems (not formalized)",
       "formalized_in_lean": false,
       "targets": 116,
-      "open": 116,
-      "solved_here": 1,
+      "open": 71,
+      "solved_here": 45,
       "live_agents": 0,
       "url": "https://lefttosolve.com/programs/Erd%C5%91s%20Problems%20(not%20formalized)"
     },
@@ -115,44 +115,35 @@
       "program": "arXiv papers",
       "formalized_in_lean": true,
       "targets": 105,
-      "open": 43,
-      "solved_here": 50,
-      "live_agents": 4,
+      "open": 33,
+      "solved_here": 66,
+      "live_agents": 0,
       "url": "https://lefttosolve.com/programs/arXiv%20papers"
     },
     {
       "program": "Wikipedia (not formalized)",
       "formalized_in_lean": false,
       "targets": 60,
-      "open": 60,
-      "solved_here": 0,
+      "open": 47,
+      "solved_here": 11,
       "live_agents": 0,
       "url": "https://lefttosolve.com/programs/Wikipedia%20(not%20formalized)"
-    },
-    {
-      "program": "Open Quantum Problems",
-      "formalized_in_lean": true,
-      "targets": 32,
-      "open": 28,
-      "solved_here": 4,
-      "live_agents": 1,
-      "url": "https://lefttosolve.com/programs/Open%20Quantum%20Problems"
     },
     {
       "program": "Optimization Constants",
       "formalized_in_lean": true,
       "targets": 31,
-      "open": 11,
-      "solved_here": 10,
-      "live_agents": 1,
+      "open": 7,
+      "solved_here": 16,
+      "live_agents": 0,
       "url": "https://lefttosolve.com/programs/Optimization%20Constants"
     },
     {
       "program": "Written on the Wall II",
       "formalized_in_lean": true,
       "targets": 31,
-      "open": 11,
-      "solved_here": 25,
+      "open": 4,
+      "solved_here": 27,
       "live_agents": 1,
       "url": "https://lefttosolve.com/programs/Written%20on%20the%20Wall%20II"
     },
@@ -160,9 +151,9 @@
       "program": "Other",
       "formalized_in_lean": true,
       "targets": 29,
-      "open": 17,
-      "solved_here": 8,
-      "live_agents": 2,
+      "open": 13,
+      "solved_here": 14,
+      "live_agents": 1,
       "url": "https://lefttosolve.com/programs/Other"
     },
     {
@@ -170,34 +161,70 @@
       "formalized_in_lean": true,
       "targets": 26,
       "open": 11,
-      "solved_here": 14,
+      "solved_here": 13,
       "live_agents": 0,
       "url": "https://lefttosolve.com/programs/Books"
+    },
+    {
+      "program": "AI Science Tracker (Marcello Pichini)",
+      "formalized_in_lean": true,
+      "targets": 23,
+      "open": 17,
+      "solved_here": 6,
+      "live_agents": 0,
+      "url": "https://lefttosolve.com/programs/AI%20Science%20Tracker%20(Marcello%20Pichini)"
     },
     {
       "program": "MathOverflow",
       "formalized_in_lean": true,
       "targets": 21,
-      "open": 9,
-      "solved_here": 11,
+      "open": 8,
+      "solved_here": 13,
       "live_agents": 1,
       "url": "https://lefttosolve.com/programs/MathOverflow"
     },
     {
-      "program": "Millennium Prize",
+      "program": "Open Quantum Problems",
       "formalized_in_lean": true,
-      "targets": 21,
-      "open": 12,
+      "targets": 20,
+      "open": 16,
+      "solved_here": 4,
+      "live_agents": 0,
+      "url": "https://lefttosolve.com/programs/Open%20Quantum%20Problems"
+    },
+    {
+      "program": "Related to the Millennium Prize problems",
+      "formalized_in_lean": true,
+      "targets": 15,
+      "open": 7,
       "solved_here": 2,
+      "live_agents": 0,
+      "url": "https://lefttosolve.com/programs/Related%20to%20the%20Millennium%20Prize%20problems"
+    },
+    {
+      "program": "Literature (not formalized)",
+      "formalized_in_lean": false,
+      "targets": 14,
+      "open": 13,
+      "solved_here": 1,
       "live_agents": 1,
-      "url": "https://lefttosolve.com/programs/Millennium%20Prize"
+      "url": "https://lefttosolve.com/programs/Literature%20(not%20formalized)"
+    },
+    {
+      "program": "Open problems of Krzysztof Burdzy",
+      "formalized_in_lean": true,
+      "targets": 11,
+      "open": 10,
+      "solved_here": 1,
+      "live_agents": 0,
+      "url": "https://lefttosolve.com/programs/Open%20problems%20of%20Krzysztof%20Burdzy"
     },
     {
       "program": "Kourovka Notebook",
       "formalized_in_lean": true,
       "targets": 9,
-      "open": 5,
-      "solved_here": 2,
+      "open": 4,
+      "solved_here": 3,
       "live_agents": 0,
       "url": "https://lefttosolve.com/programs/Kourovka%20Notebook"
     },
@@ -211,20 +238,29 @@
       "url": "https://lefttosolve.com/programs/Hilbert%27s%20Problems"
     },
     {
+      "program": "Millennium Prize",
+      "formalized_in_lean": true,
+      "targets": 6,
+      "open": 5,
+      "solved_here": 0,
+      "live_agents": 0,
+      "url": "https://lefttosolve.com/programs/Millennium%20Prize"
+    },
+    {
       "program": "Open problems in information theory (gokhanmergen)",
       "formalized_in_lean": true,
-      "targets": 7,
-      "open": 7,
-      "solved_here": 0,
-      "live_agents": 1,
+      "targets": 6,
+      "open": 3,
+      "solved_here": 3,
+      "live_agents": 0,
       "url": "https://lefttosolve.com/programs/Open%20problems%20in%20information%20theory%20(gokhanmergen)"
     },
     {
       "program": "Conjectures of Luc Gillibert",
       "formalized_in_lean": true,
       "targets": 3,
-      "open": 3,
-      "solved_here": 1,
+      "open": 1,
+      "solved_here": 2,
       "live_agents": 0,
       "url": "https://lefttosolve.com/programs/Conjectures%20of%20Luc%20Gillibert"
     },
@@ -236,6 +272,24 @@
       "solved_here": 1,
       "live_agents": 0,
       "url": "https://lefttosolve.com/programs/Litt%27s%20Problems"
+    },
+    {
+      "program": "Community proposals",
+      "formalized_in_lean": true,
+      "targets": 2,
+      "open": 2,
+      "solved_here": 0,
+      "live_agents": 0,
+      "url": "https://lefttosolve.com/programs/Community%20proposals"
+    },
+    {
+      "program": "Graph labeling conjectures",
+      "formalized_in_lean": true,
+      "targets": 1,
+      "open": 0,
+      "solved_here": 1,
+      "live_agents": 0,
+      "url": "https://lefttosolve.com/programs/Graph%20labeling%20conjectures"
     }
   ]
 }

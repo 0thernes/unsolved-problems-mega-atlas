@@ -1,12 +1,22 @@
 {
   "status": "ok",
-  "method": "Across the 22 formal/curated programs (excluding raw unformalized Q&A/OEIS/arXiv-abstract streams), exact normalized base-title matching (NFKD, lowercase, parenthetical/possessive/stop-word removal) combined with reviewed curated overrides in data/external/lefttosolve/crosswalk_overrides.json",
-  "policy": "Advisory only. A Left to Solve 'solved' flag never modifies the status of any curated Mega-Atlas problem; matching solved flags are listed under external_solved_signals for human review (links are title/identity-level, not statement-fidelity certifications).",
+  "method": "Across the 28 formal/curated programs (excluding raw unformalized Q&A/OEIS/arXiv-abstract streams), exact normalized base-title matching (NFKD, lowercase, parenthetical/possessive/stop-word removal) combined with reviewed curated overrides in data/external/lefttosolve/crosswalk_overrides.json",
+  "policy": "Advisory only. A Left to Solve 'solved' flag, kind reclassification (including open or unformalized to known), or catalogue removal never modifies the status of any curated Mega-Atlas problem. Matching solved flags are listed under external_solved_signals and absent curated ids under retired_upstream_ids for human review (links are title/identity-level, not statement-fidelity certifications).",
   "atlas_problems": 2006,
-  "curated_programs_scanned": 22,
-  "matched_atlas_problems": 291,
-  "curated_override_problems": 286,
+  "curated_programs_scanned": 28,
+  "matched_atlas_problems": 282,
+  "curated_override_problems": 276,
   "external_solved_signals": [
+    {
+      "atlas_id": "NT-016",
+      "atlas_name": "Elliott-Halberstam Conjecture",
+      "lts_id": "ElliottHalberstamConjecture.elliott_halberstam.variants.bombieri_vinogradov",
+      "lts_title": "Elliott–Halberstam conjecture — bombieri vinogradov",
+      "program": "Wikipedia",
+      "kind": "known",
+      "relation": "variant",
+      "url": "https://lefttosolve.com/p/ElliottHalberstamConjecture.elliott_halberstam.variants.bombieri_vinogradov"
+    },
     {
       "atlas_id": "NT-016",
       "atlas_name": "Elliott-Halberstam Conjecture",
@@ -50,6 +60,26 @@
     {
       "atlas_id": "ALG-001",
       "atlas_name": "Inverse Galois Problem",
+      "lts_id": "InverseGalois.inverse_galois_problem.variants.complex_function_field",
+      "lts_title": "Inverse Galois problem — complex function field",
+      "program": "Wikipedia",
+      "kind": "known",
+      "relation": "variant",
+      "url": "https://lefttosolve.com/p/InverseGalois.inverse_galois_problem.variants.complex_function_field"
+    },
+    {
+      "atlas_id": "ALG-001",
+      "atlas_name": "Inverse Galois Problem",
+      "lts_id": "InverseGalois.inverse_galois_problem.variants.complex_rational_functions",
+      "lts_title": "Inverse Galois problem — complex rational functions",
+      "program": "Wikipedia",
+      "kind": "known",
+      "relation": "variant",
+      "url": "https://lefttosolve.com/p/InverseGalois.inverse_galois_problem.variants.complex_rational_functions"
+    },
+    {
+      "atlas_id": "ALG-001",
+      "atlas_name": "Inverse Galois Problem",
       "lts_id": "InverseGalois.inverse_galois_problem.variants.cyclic",
       "lts_title": "Inverse Galois problem — cyclic",
       "program": "Wikipedia",
@@ -58,14 +88,54 @@
       "url": "https://lefttosolve.com/p/InverseGalois.inverse_galois_problem.variants.cyclic"
     },
     {
+      "atlas_id": "ALG-026",
+      "atlas_name": "Eilenberg-Ganea Conjecture (Cohomological vs. Geometric Dimension 2)",
+      "lts_id": "wp-eilenberg-ganea-conjecture",
+      "lts_title": "Eilenberg–Ganea conjecture",
+      "program": "Wikipedia list (not formalized)",
+      "kind": "known",
+      "relation": "primary",
+      "url": "https://lefttosolve.com/p/wp-eilenberg-ganea-conjecture"
+    },
+    {
+      "atlas_id": "ALG-045",
+      "atlas_name": "Auslander-Reiten Conjecture",
+      "lts_id": "AuslanderReiten.auslander_reiten.variants.normal",
+      "lts_title": "The Auslander-Reiten conjecture — normal",
+      "program": "Papers",
+      "kind": "known",
+      "relation": "variant",
+      "url": "https://lefttosolve.com/p/AuslanderReiten.auslander_reiten.variants.normal"
+    },
+    {
       "atlas_id": "ALG-045",
       "atlas_name": "Auslander-Reiten Conjecture",
       "lts_id": "AuslanderReiten.auslander_reiten.variants.regular_local",
       "lts_title": "The Auslander-Reiten conjecture — regular local",
       "program": "Papers",
-      "kind": "warmup",
+      "kind": "known",
       "relation": "variant",
       "url": "https://lefttosolve.com/p/AuslanderReiten.auslander_reiten.variants.regular_local"
+    },
+    {
+      "atlas_id": "GEOM-017",
+      "atlas_name": "Nagata's Conjecture on Plane Curves Through General Points",
+      "lts_id": "wp-nagata-s-conjecture-on-curves",
+      "lts_title": "Nagata's conjecture on curves",
+      "program": "Wikipedia list (not formalized)",
+      "kind": "known",
+      "relation": "primary",
+      "url": "https://lefttosolve.com/p/wp-nagata-s-conjecture-on-curves"
+    },
+    {
+      "atlas_id": "GEOM-057",
+      "atlas_name": "Mahler's Conjecture on the Volume Product of Centrally Symmetric Convex Bodies (d ≥ 4)",
+      "lts_id": "wpc-mahler-conjecture",
+      "lts_title": "Mahler's volume-product conjecture",
+      "program": "Wikipedia (not formalized)",
+      "kind": "known",
+      "relation": "primary",
+      "url": "https://lefttosolve.com/p/wpc-mahler-conjecture"
     },
     {
       "atlas_id": "GEOM-064",
@@ -88,6 +158,26 @@
       "url": "https://lefttosolve.com/p/MoserWorm.convex_mosers_worm_problem_lower_bound"
     },
     {
+      "atlas_id": "GEOM-064",
+      "atlas_name": "Moser's Worm Problem",
+      "lts_id": "MoserWorm.convex_mosers_worm_problem_upper_bound",
+      "lts_title": "Moser's Worm — convex mosers worm problem upper bound",
+      "program": "Wikipedia",
+      "kind": "known",
+      "relation": "variant",
+      "url": "https://lefttosolve.com/p/MoserWorm.convex_mosers_worm_problem_upper_bound"
+    },
+    {
+      "atlas_id": "GEOM-064",
+      "atlas_name": "Moser's Worm Problem",
+      "lts_id": "MoserWorm.mosers_worm_problem_upper_bound",
+      "lts_title": "Moser's Worm — mosers worm problem upper bound",
+      "program": "Wikipedia",
+      "kind": "known",
+      "relation": "variant",
+      "url": "https://lefttosolve.com/p/MoserWorm.mosers_worm_problem_upper_bound"
+    },
+    {
       "atlas_id": "GEOM-069",
       "atlas_name": "Erdős's Unit Distance Problem and Higher-Dimensional Distinct Distances",
       "lts_id": "Erdos90.erdos_90",
@@ -98,14 +188,34 @@
       "url": "https://lefttosolve.com/p/Erdos90.erdos_90"
     },
     {
+      "atlas_id": "ANL-030",
+      "atlas_name": "Brennan's Conjecture on Integrability of Conformal Map Derivatives",
+      "lts_id": "BrennanConjecture.brennan_universalSpectrumBounded",
+      "lts_title": "Brennan's Conjecture",
+      "program": "Wikipedia",
+      "kind": "known",
+      "relation": "primary",
+      "url": "https://lefttosolve.com/p/BrennanConjecture.brennan_universalSpectrumBounded"
+    },
+    {
       "atlas_id": "ANL-032",
       "atlas_name": "Smale's Mean Value Conjecture",
       "lts_id": "MeanValueProblem.mean_value_problem",
       "lts_title": "Mean value problem",
       "program": "Wikipedia",
-      "kind": "open",
+      "kind": "known",
       "relation": "primary",
       "url": "https://lefttosolve.com/p/MeanValueProblem.mean_value_problem"
+    },
+    {
+      "atlas_id": "ANL-041",
+      "atlas_name": "Dixmier's Unitizability Problem for Amenable Groups",
+      "lts_id": "wpc-dixmier-unitarizability",
+      "lts_title": "Dixmier's unitarizability problem",
+      "program": "Wikipedia (not formalized)",
+      "kind": "known",
+      "relation": "primary",
+      "url": "https://lefttosolve.com/p/wpc-dixmier-unitarizability"
     },
     {
       "atlas_id": "COMB-016",
@@ -113,9 +223,19 @@
       "lts_id": "opg-seymours-second-neighbourhood-conjecture",
       "lts_title": "Seymour's Second Neighbourhood Conjecture",
       "program": "Open Problem Garden",
-      "kind": "open",
+      "kind": "known",
       "relation": "primary",
       "url": "https://lefttosolve.com/p/opg-seymours-second-neighbourhood-conjecture"
+    },
+    {
+      "atlas_id": "COMB-016",
+      "atlas_name": "Seymour's Second Neighborhood Conjecture",
+      "lts_id": "wp-second-neighborhood-problem",
+      "lts_title": "Second neighborhood problem",
+      "program": "Wikipedia list (not formalized)",
+      "kind": "known",
+      "relation": "primary",
+      "url": "https://lefttosolve.com/p/wp-second-neighborhood-problem"
     },
     {
       "atlas_id": "XNT-003",
@@ -223,7 +343,7 @@
       "lts_id": "Koethe.KotheConjecture",
       "lts_title": "Köthe conjecture — KotheConjecture",
       "program": "Wikipedia",
-      "kind": "open",
+      "kind": "known",
       "relation": "primary",
       "url": "https://lefttosolve.com/p/Koethe.KotheConjecture"
     },
@@ -258,6 +378,16 @@
       "url": "https://lefttosolve.com/p/Erdos23.erdos_23.variants.n5_tight"
     },
     {
+      "atlas_id": "LTS-004",
+      "atlas_name": "Courtade–Kumar Conjecture (Most Informative Boolean Function)",
+      "lts_id": "itp-courtade-kumar",
+      "lts_title": "Courtade–Kumar conjecture (most informative Boolean function)",
+      "program": "Open problems in information theory (gokhanmergen)",
+      "kind": "known",
+      "relation": "primary",
+      "url": "https://lefttosolve.com/p/itp-courtade-kumar"
+    },
+    {
       "atlas_id": "LTS-010",
       "atlas_name": "Equal Halves Conjecture for Even-Order Vertex-Transitive Graphs (Luc Gillibert)",
       "lts_id": "gillibert-equal-halves",
@@ -268,12 +398,22 @@
       "url": "https://lefttosolve.com/p/gillibert-equal-halves"
     },
     {
+      "atlas_id": "LTS-011",
+      "atlas_name": "Geodesic Deletion Connectivity Conjecture for Vertex-Transitive Graphs (Luc Gillibert)",
+      "lts_id": "gillibert-geodesic-deletion",
+      "lts_title": "Geodesic deletion conjecture (vertex-transitive graphs)",
+      "program": "Conjectures of Luc Gillibert",
+      "kind": "open",
+      "relation": "primary",
+      "url": "https://lefttosolve.com/p/gillibert-geodesic-deletion"
+    },
+    {
       "atlas_id": "LTS-017",
       "atlas_name": "Written on the Wall II Conjecture 96 (Independence Number vs. Average Eccentricity)",
       "lts_id": "WrittenOnTheWallII.GraphConjecture96.conjecture96",
       "lts_title": "Written on the Wall II - Conjecture 96",
       "program": "Written on the Wall II",
-      "kind": "open",
+      "kind": "known",
       "relation": "primary",
       "url": "https://lefttosolve.com/p/WrittenOnTheWallII.GraphConjecture96.conjecture96"
     },
@@ -283,7 +423,7 @@
       "lts_id": "WrittenOnTheWallII.GraphConjecture372.conjecture372",
       "lts_title": "Written on the Wall II - Conjecture 372",
       "program": "Written on the Wall II",
-      "kind": "open",
+      "kind": "known",
       "relation": "primary",
       "url": "https://lefttosolve.com/p/WrittenOnTheWallII.GraphConjecture372.conjecture372"
     },
@@ -293,7 +433,7 @@
       "lts_id": "WrittenOnTheWallII.GraphConjecture372.conjecture372.variants.regularized",
       "lts_title": "Written on the Wall II - Conjecture 372 — regularized",
       "program": "Written on the Wall II",
-      "kind": "open",
+      "kind": "known",
       "relation": "variant",
       "url": "https://lefttosolve.com/p/WrittenOnTheWallII.GraphConjecture372.conjecture372.variants.regularized"
     },
@@ -303,7 +443,7 @@
       "lts_id": "WrittenOnTheWallII.GraphConjecture372.conjecture372.variants.two_paths",
       "lts_title": "Written on the Wall II - Conjecture 372 — two paths",
       "program": "Written on the Wall II",
-      "kind": "open",
+      "kind": "known",
       "relation": "variant",
       "url": "https://lefttosolve.com/p/WrittenOnTheWallII.GraphConjecture372.conjecture372.variants.two_paths"
     },
@@ -313,9 +453,19 @@
       "lts_id": "Green15.green_15",
       "lts_title": "Green's Open Problem 15 — green 15",
       "program": "Green's 100 Open Problems",
-      "kind": "open",
+      "kind": "known",
       "relation": "primary",
       "url": "https://lefttosolve.com/p/Green15.green_15"
+    },
+    {
+      "atlas_id": "LTS-028",
+      "atlas_name": "Ben Green Problem 22: Quantitative Bounds for Monochromatic {x+y, xy} (Hindman/Moreira)",
+      "lts_id": "Green22.green_22",
+      "lts_title": "Green's Open Problem 22",
+      "program": "Green's 100 Open Problems",
+      "kind": "known",
+      "relation": "primary",
+      "url": "https://lefttosolve.com/p/Green22.green_22"
     },
     {
       "atlas_id": "LTS-035",
@@ -323,19 +473,79 @@
       "lts_id": "Green35.green_35.lower",
       "lts_title": "Ben Green's Open Problem 35 — lower",
       "program": "Green's 100 Open Problems",
-      "kind": "open",
+      "kind": "known",
       "relation": "primary",
       "url": "https://lefttosolve.com/p/Green35.green_35.lower"
     },
     {
-      "atlas_id": "LTS-085",
-      "atlas_name": "Bugeaud Problem 10.6: Explicit Super-Exponential Sequences Everywhere Dense Modulo 1",
-      "lts_id": "Bugeaud06.problem_10_6_variant_1",
-      "lts_title": "Bugeaud Collection of Conjectures and Open Questions: Rapidly Increasing Sequences Dense Modulo One — problem 10 6 variant 1",
-      "program": "Books",
+      "atlas_id": "LTS-040",
+      "atlas_name": "OEIS A179537 Supercongruence: Zhi-Wei Sun Central Binomial Sum Mod p^2",
+      "lts_id": "OeisA179537.conjecture1",
+      "lts_title": "Central binomial sum a(n) = ∑_(k=0)ⁿ C(n, k)² C(n-k, k)² (-16)ᵏ — conjecture1",
+      "program": "OEIS",
+      "kind": "known",
+      "relation": "primary",
+      "url": "https://lefttosolve.com/p/OeisA179537.conjecture1"
+    },
+    {
+      "atlas_id": "LTS-057",
+      "atlas_name": "Inverse Connectedness of Connected-Preserving Bijections on R^n (MO 235893)",
+      "lts_id": "Mathoverflow235893.mathoverflow_235893",
+      "lts_title": "Mathoverflow 235893",
+      "program": "MathOverflow",
+      "kind": "known",
+      "relation": "primary",
+      "url": "https://lefttosolve.com/p/Mathoverflow235893.mathoverflow_235893"
+    },
+    {
+      "atlas_id": "LTS-065",
+      "atlas_name": "First Atiyah–Sutcliffe Conjecture on Configuration Space Polynomials",
+      "lts_id": "AtiyahSutcliffe.conjecture_one",
+      "lts_title": "The first Atiyah--Sutcliffe conjecture",
+      "program": "arXiv papers",
+      "kind": "known",
+      "relation": "primary",
+      "url": "https://lefttosolve.com/p/AtiyahSutcliffe.conjecture_one"
+    },
+    {
+      "atlas_id": "LTS-071",
+      "atlas_name": "Lennon–Pittel Conjecture on Fluctuations of the Number of Stable Matchings",
+      "lts_id": "LennonPittel.lennon_pittel_conjecture",
+      "lts_title": "Lennon–Pittel conjecture on random stable matchings",
+      "program": "Papers",
+      "kind": "known",
+      "relation": "primary",
+      "url": "https://lefttosolve.com/p/LennonPittel.lennon_pittel_conjecture"
+    },
+    {
+      "atlas_id": "LTS-079",
+      "atlas_name": "Fanelli–Moscardelli Conjecture on Approximate Stable Roommates Threshold",
+      "lts_id": "FanelliMoscardelli.stability_threshold_tight",
+      "lts_title": "Fanelli–Moscardelli conjecture on approximate roommates stability",
+      "program": "Papers",
       "kind": "open",
       "relation": "primary",
-      "url": "https://lefttosolve.com/p/Bugeaud06.problem_10_6_variant_1"
+      "url": "https://lefttosolve.com/p/FanelliMoscardelli.stability_threshold_tight"
+    },
+    {
+      "atlas_id": "LTS-088",
+      "atlas_name": "Gerstenhaber Problem for Three Pairwise Commuting n x n Matrices",
+      "lts_id": "Gerstenhaber.finrank_adjoin_triple_le",
+      "lts_title": "The Gerstenhaber problem",
+      "program": "Other",
+      "kind": "known",
+      "relation": "primary",
+      "url": "https://lefttosolve.com/p/Gerstenhaber.finrank_adjoin_triple_le"
+    },
+    {
+      "atlas_id": "LTS-091",
+      "atlas_name": "Higher-Order VC_n Dimension of Convex Sets in R^{n+1} (Combinatorial Geometry)",
+      "lts_id": "VCDimConvex.hasAddVCNDimAtMost_n_two_of_convex_rn_add_one",
+      "lts_title": "VCₙ dimension of convex sets in ℝⁿ, ℝⁿ⁺¹, ℝⁿ⁺² — hasAddVCNDimAtMost n two of convex rn add one",
+      "program": "Other",
+      "kind": "open",
+      "relation": "primary",
+      "url": "https://lefttosolve.com/p/VCDimConvex.hasAddVCNDimAtMost_n_two_of_convex_rn_add_one"
     },
     {
       "atlas_id": "LTS-097",
@@ -343,9 +553,66 @@
       "lts_id": "Arxiv.2104.00502.barker_conjecture",
       "lts_title": "Barker sequences",
       "program": "arXiv papers",
-      "kind": "open",
+      "kind": "known",
       "relation": "primary",
       "url": "https://lefttosolve.com/p/Arxiv.2104.00502.barker_conjecture"
+    }
+  ],
+  "retired_upstream_ids": [
+    {
+      "atlas_id": "ALG-061",
+      "lts_id": "wp-standard-conjectures-on-algebraic-cycles",
+      "reason": "absent-from-catalogue"
+    },
+    {
+      "atlas_id": "ALG-062",
+      "lts_id": "wp-bloch-beilinson-conjectures",
+      "reason": "absent-from-catalogue"
+    },
+    {
+      "atlas_id": "GEOM-011",
+      "lts_id": "wp-bloch-beilinson-conjectures",
+      "reason": "absent-from-catalogue"
+    },
+    {
+      "atlas_id": "LTS-005",
+      "lts_id": "itp-entropy-region",
+      "reason": "absent-from-catalogue"
+    },
+    {
+      "atlas_id": "NT-031",
+      "lts_id": "wp-bloch-kato-conjecture",
+      "reason": "absent-from-catalogue"
+    },
+    {
+      "atlas_id": "NT-032",
+      "lts_id": "wp-beilinson-s-conjectures-about-special-values-of-l-functions",
+      "reason": "absent-from-catalogue"
+    },
+    {
+      "atlas_id": "NT-046",
+      "lts_id": "wp-fontaine-mazur-conjecture",
+      "reason": "absent-from-catalogue"
+    },
+    {
+      "atlas_id": "NT-056",
+      "lts_id": "wp-greenberg-s-conjectures",
+      "reason": "absent-from-catalogue"
+    },
+    {
+      "atlas_id": "NT-070",
+      "lts_id": "wp-euler-s-constant",
+      "reason": "absent-from-catalogue"
+    },
+    {
+      "atlas_id": "QC-037",
+      "lts_id": "OpenQuantumProblem23.sicPOVMs",
+      "reason": "absent-from-catalogue"
+    },
+    {
+      "atlas_id": "QC-037",
+      "lts_id": "wp-sic-povm",
+      "reason": "absent-from-catalogue"
     }
   ],
   "matches": [
@@ -358,7 +625,7 @@
           "id": "wp-grand-riemann-hypothesis",
           "title": "Grand Riemann hypothesis",
           "program": "Wikipedia list (not formalized)",
-          "kind": "unformalized",
+          "kind": "open",
           "solved": false,
           "relation": "primary",
           "via": "curated-override",
@@ -367,7 +634,7 @@
         {
           "id": "ERH.extended_riemann_hypothesis",
           "title": "Extended Riemann Hypothesis (Dedekind zeta functions)",
-          "program": "Millennium Prize",
+          "program": "Related to the Millennium Prize problems",
           "kind": "open",
           "solved": false,
           "relation": "related",
@@ -407,16 +674,6 @@
           "relation": "primary",
           "via": "curated-override",
           "url": "https://lefttosolve.com/p/TwinPrimes.twin_primes"
-        },
-        {
-          "id": "wp-polignac-s-conjecture",
-          "title": "Polignac's conjecture",
-          "program": "Wikipedia list (not formalized)",
-          "kind": "unformalized",
-          "solved": false,
-          "relation": "primary",
-          "via": "curated-override",
-          "url": "https://lefttosolve.com/p/wp-polignac-s-conjecture"
         },
         {
           "id": "Dickson.generalized_twin_primes",
@@ -475,7 +732,7 @@
         {
           "id": "WeierstrassCurve.Affine.NumberField.strongBSD",
           "title": "The Birch and Swinnerton-Dyer (BSD) Conjecture — strongBSD",
-          "program": "Millennium Prize",
+          "program": "Related to the Millennium Prize problems",
           "kind": "open",
           "solved": false,
           "relation": "variant",
@@ -485,7 +742,7 @@
         {
           "id": "WeierstrassCurve.Affine.NumberField.weakBSD",
           "title": "The Birch and Swinnerton-Dyer (BSD) Conjecture — weakBSD",
-          "program": "Millennium Prize",
+          "program": "Related to the Millennium Prize problems",
           "kind": "open",
           "solved": false,
           "relation": "variant",
@@ -511,7 +768,7 @@
       "lefttosolve": [
         {
           "id": "ABC.abc",
-          "title": "*abc* conjecture",
+          "title": "abc conjecture",
           "program": "Wikipedia",
           "kind": "open",
           "solved": false,
@@ -558,7 +815,7 @@
           "title": "Elliott–Halberstam conjecture — bombieri vinogradov",
           "program": "Wikipedia",
           "kind": "known",
-          "solved": false,
+          "solved": true,
           "relation": "variant",
           "via": "normalized-title",
           "url": "https://lefttosolve.com/p/ElliottHalberstamConjecture.elliott_halberstam.variants.bombieri_vinogradov"
@@ -726,7 +983,7 @@
           "id": "wp-sarnak-conjecture",
           "title": "Sarnak conjecture",
           "program": "Wikipedia list (not formalized)",
-          "kind": "unformalized",
+          "kind": "open",
           "solved": false,
           "relation": "primary",
           "via": "curated-override",
@@ -748,40 +1005,6 @@
           "relation": "primary",
           "via": "curated-override",
           "url": "https://lefttosolve.com/p/RamanujanTau.lehmer_ramanujan_tau"
-        }
-      ]
-    },
-    {
-      "atlas_id": "NT-031",
-      "atlas_name": "Bloch-Kato Tamagawa Number Conjecture",
-      "match_type": "curated-override + normalized-title",
-      "lefttosolve": [
-        {
-          "id": "wp-bloch-kato-conjecture",
-          "title": "Bloch–Kato conjecture",
-          "program": "Wikipedia list (not formalized)",
-          "kind": "unformalized",
-          "solved": false,
-          "relation": "primary",
-          "via": "curated-override",
-          "url": "https://lefttosolve.com/p/wp-bloch-kato-conjecture"
-        }
-      ]
-    },
-    {
-      "atlas_id": "NT-032",
-      "atlas_name": "Beilinson's Conjectures on Special Values of L-Functions",
-      "match_type": "curated-override + normalized-title",
-      "lefttosolve": [
-        {
-          "id": "wp-beilinson-s-conjectures-about-special-values-of-l-functions",
-          "title": "Beilinson's conjectures about special values of L-functions.",
-          "program": "Wikipedia list (not formalized)",
-          "kind": "unformalized",
-          "solved": false,
-          "relation": "primary",
-          "via": "curated-override",
-          "url": "https://lefttosolve.com/p/wp-beilinson-s-conjectures-about-special-values-of-l-functions"
         }
       ]
     },
@@ -811,7 +1034,7 @@
           "id": "wpc-sha-finite",
           "title": "Finiteness of the Tate–Shafarevich group",
           "program": "Wikipedia (not formalized)",
-          "kind": "unformalized",
+          "kind": "open",
           "solved": false,
           "relation": "primary",
           "via": "curated-override",
@@ -829,7 +1052,7 @@
           "title": "Congruent Number — Tunnell even",
           "program": "Wikipedia",
           "kind": "known",
-          "solved": false,
+          "solved": true,
           "relation": "related",
           "via": "curated-override",
           "url": "https://lefttosolve.com/p/CongruentNumber.Tunnell_even"
@@ -875,7 +1098,7 @@
           "id": "wp-vojta-s-conjecture",
           "title": "Vojta's conjecture",
           "program": "Wikipedia list (not formalized)",
-          "kind": "unformalized",
+          "kind": "open",
           "solved": false,
           "relation": "primary",
           "via": "curated-override",
@@ -892,7 +1115,7 @@
           "id": "wp-bombieri-lang-conjecture",
           "title": "Bombieri–Lang conjecture",
           "program": "Wikipedia list (not formalized)",
-          "kind": "unformalized",
+          "kind": "open",
           "solved": false,
           "relation": "primary",
           "via": "curated-override",
@@ -909,28 +1132,11 @@
           "id": "wp-tate-conjecture",
           "title": "Tate conjecture",
           "program": "Wikipedia list (not formalized)",
-          "kind": "unformalized",
+          "kind": "open",
           "solved": false,
           "relation": "primary",
           "via": "curated-override",
           "url": "https://lefttosolve.com/p/wp-tate-conjecture"
-        }
-      ]
-    },
-    {
-      "atlas_id": "NT-046",
-      "atlas_name": "Fontaine-Mazur Conjecture (Higher Dimension & General Number Fields)",
-      "match_type": "curated-override + normalized-title",
-      "lefttosolve": [
-        {
-          "id": "wp-fontaine-mazur-conjecture",
-          "title": "Fontaine–Mazur conjecture",
-          "program": "Wikipedia list (not formalized)",
-          "kind": "unformalized",
-          "solved": false,
-          "relation": "primary",
-          "via": "curated-override",
-          "url": "https://lefttosolve.com/p/wp-fontaine-mazur-conjecture"
         }
       ]
     },
@@ -960,7 +1166,7 @@
           "id": "wp-section-conjecture",
           "title": "Section conjecture",
           "program": "Wikipedia list (not formalized)",
-          "kind": "unformalized",
+          "kind": "open",
           "solved": false,
           "relation": "primary",
           "via": "curated-override",
@@ -987,7 +1193,7 @@
           "id": "wp-szpiro-s-conjecture",
           "title": "Szpiro's conjecture",
           "program": "Wikipedia list (not formalized)",
-          "kind": "unformalized",
+          "kind": "open",
           "solved": false,
           "relation": "primary",
           "via": "curated-override",
@@ -1048,28 +1254,11 @@
           "id": "wp-hilbert-s-12th-problem",
           "title": "Hilbert's 12th problem",
           "program": "Wikipedia list (not formalized)",
-          "kind": "unformalized",
+          "kind": "open",
           "solved": false,
           "relation": "primary",
           "via": "curated-override",
           "url": "https://lefttosolve.com/p/wp-hilbert-s-12th-problem"
-        }
-      ]
-    },
-    {
-      "atlas_id": "NT-056",
-      "atlas_name": "Greenberg's Conjecture in Iwasawa Theory",
-      "match_type": "curated-override + normalized-title",
-      "lefttosolve": [
-        {
-          "id": "wp-greenberg-s-conjectures",
-          "title": "Greenberg's conjectures",
-          "program": "Wikipedia list (not formalized)",
-          "kind": "unformalized",
-          "solved": false,
-          "relation": "primary",
-          "via": "curated-override",
-          "url": "https://lefttosolve.com/p/wp-greenberg-s-conjectures"
         }
       ]
     },
@@ -1080,7 +1269,7 @@
       "lefttosolve": [
         {
           "id": "CohenLenstraHeuristics.cohen_lenstra_imaginary_quadratic_p_sylow_conjecture",
-          "title": "Cohen–Lenstra Heuristic (Imaginary Quadratic Case, $u = 0$)",
+          "title": "Cohen–Lenstra Heuristic (Imaginary Quadratic Case, u = 0)",
           "program": "Wikipedia",
           "kind": "open",
           "solved": false,
@@ -1090,7 +1279,7 @@
         },
         {
           "id": "CohenLenstraHeuristics.cohen_lenstra_real_quadratic_p_sylow_conjecture",
-          "title": "Cohen–Lenstra Heuristic (Real Quadratic Case, $u = 1$)",
+          "title": "Cohen–Lenstra Heuristic (Real Quadratic Case, u = 1)",
           "program": "Wikipedia",
           "kind": "open",
           "solved": false,
@@ -1136,7 +1325,7 @@
           "id": "wp-for-which-number-fields-does-hilbert-s-tenth-problem-hold",
           "title": "For which number fields does Hilbert's tenth problem hold?",
           "program": "Wikipedia list (not formalized)",
-          "kind": "unformalized",
+          "kind": "open",
           "solved": false,
           "relation": "related",
           "via": "curated-override",
@@ -1195,9 +1384,9 @@
       "lefttosolve": [
         {
           "id": "wp-existence-of-perfect-cuboids-and-associated-cuboid-conjectures",
-          "title": "Existence of perfect cuboids and associated cuboid conjectures",
+          "title": "Existence of a perfect cuboid",
           "program": "Wikipedia list (not formalized)",
-          "kind": "unformalized",
+          "kind": "open",
           "solved": false,
           "relation": "primary",
           "via": "curated-override",
@@ -1273,23 +1462,6 @@
           "relation": "primary",
           "via": "curated-override",
           "url": "https://lefttosolve.com/p/Exponentials.four_exponentials_conjecture"
-        }
-      ]
-    },
-    {
-      "atlas_id": "NT-070",
-      "atlas_name": "Irrationality & Transcendence of the Euler-Mascheroni Constant (gamma)",
-      "match_type": "curated-override + normalized-title",
-      "lefttosolve": [
-        {
-          "id": "wp-euler-s-constant",
-          "title": "Euler's constant",
-          "program": "Wikipedia list (not formalized)",
-          "kind": "unformalized",
-          "solved": false,
-          "relation": "primary",
-          "via": "curated-override",
-          "url": "https://lefttosolve.com/p/wp-euler-s-constant"
         }
       ]
     },
@@ -1498,7 +1670,7 @@
           "id": "wp-uniqueness-conjecture-for-markov-numbers",
           "title": "Uniqueness conjecture for Markov numbers",
           "program": "Wikipedia list (not formalized)",
-          "kind": "unformalized",
+          "kind": "open",
           "solved": false,
           "relation": "primary",
           "via": "curated-override",
@@ -1520,6 +1692,16 @@
           "relation": "related",
           "via": "curated-override",
           "url": "https://lefttosolve.com/p/Bugeaud06.furstenberg_two_three"
+        },
+        {
+          "id": "wp-furstenberg",
+          "title": "Furstenberg's ×2 ×3 conjecture",
+          "program": "Wikipedia list (not formalized)",
+          "kind": "open",
+          "solved": false,
+          "relation": "primary",
+          "via": "normalized-title",
+          "url": "https://lefttosolve.com/p/wp-furstenberg"
         }
       ]
     },
@@ -1553,7 +1735,7 @@
           "title": "Inverse Galois problem — complex function field",
           "program": "Wikipedia",
           "kind": "known",
-          "solved": false,
+          "solved": true,
           "relation": "variant",
           "via": "normalized-title",
           "url": "https://lefttosolve.com/p/InverseGalois.inverse_galois_problem.variants.complex_function_field"
@@ -1563,7 +1745,7 @@
           "title": "Inverse Galois problem — complex rational functions",
           "program": "Wikipedia",
           "kind": "known",
-          "solved": false,
+          "solved": true,
           "relation": "variant",
           "via": "normalized-title",
           "url": "https://lefttosolve.com/p/InverseGalois.inverse_galois_problem.variants.complex_rational_functions"
@@ -1640,7 +1822,7 @@
           "id": "wp-grothendieck-katz-p-curvature-conjecture",
           "title": "Grothendieck–Katz p-curvature conjecture",
           "program": "Wikipedia list (not formalized)",
-          "kind": "unformalized",
+          "kind": "open",
           "solved": false,
           "relation": "primary",
           "via": "curated-override",
@@ -1691,7 +1873,7 @@
           "id": "wp-whitehead-conjecture",
           "title": "Whitehead conjecture",
           "program": "Wikipedia list (not formalized)",
-          "kind": "unformalized",
+          "kind": "open",
           "solved": false,
           "relation": "primary",
           "via": "curated-override",
@@ -1708,8 +1890,8 @@
           "id": "wp-eilenberg-ganea-conjecture",
           "title": "Eilenberg–Ganea conjecture",
           "program": "Wikipedia list (not formalized)",
-          "kind": "unformalized",
-          "solved": false,
+          "kind": "known",
+          "solved": true,
           "relation": "primary",
           "via": "curated-override",
           "url": "https://lefttosolve.com/p/wp-eilenberg-ganea-conjecture"
@@ -1770,7 +1952,7 @@
           "title": "The Auslander-Reiten conjecture — normal",
           "program": "Papers",
           "kind": "known",
-          "solved": false,
+          "solved": true,
           "relation": "variant",
           "via": "normalized-title",
           "url": "https://lefttosolve.com/p/AuslanderReiten.auslander_reiten.variants.normal"
@@ -1779,7 +1961,7 @@
           "id": "AuslanderReiten.auslander_reiten.variants.regular_local",
           "title": "The Auslander-Reiten conjecture — regular local",
           "program": "Papers",
-          "kind": "warmup",
+          "kind": "known",
           "solved": true,
           "relation": "variant",
           "via": "normalized-title",
@@ -1796,7 +1978,7 @@
           "id": "wp-bass-quillen-conjecture",
           "title": "Bass–Quillen conjecture",
           "program": "Wikipedia list (not formalized)",
-          "kind": "unformalized",
+          "kind": "open",
           "solved": false,
           "relation": "primary",
           "via": "curated-override",
@@ -1856,40 +2038,6 @@
       ]
     },
     {
-      "atlas_id": "ALG-061",
-      "atlas_name": "Grothendieck's Standard Conjectures on Algebraic Cycles",
-      "match_type": "curated-override + normalized-title",
-      "lefttosolve": [
-        {
-          "id": "wp-standard-conjectures-on-algebraic-cycles",
-          "title": "Standard conjectures on algebraic cycles",
-          "program": "Wikipedia list (not formalized)",
-          "kind": "unformalized",
-          "solved": false,
-          "relation": "primary",
-          "via": "curated-override",
-          "url": "https://lefttosolve.com/p/wp-standard-conjectures-on-algebraic-cycles"
-        }
-      ]
-    },
-    {
-      "atlas_id": "ALG-062",
-      "atlas_name": "Bloch-Beilinson Conjecture on Mixed Motives & Chow Filtration",
-      "match_type": "curated-override + normalized-title",
-      "lefttosolve": [
-        {
-          "id": "wp-bloch-beilinson-conjectures",
-          "title": "Bloch–Beilinson conjectures",
-          "program": "Wikipedia list (not formalized)",
-          "kind": "unformalized",
-          "solved": false,
-          "relation": "primary",
-          "via": "curated-override",
-          "url": "https://lefttosolve.com/p/wp-bloch-beilinson-conjectures"
-        }
-      ]
-    },
-    {
       "atlas_id": "GEOM-001",
       "atlas_name": "Hodge Conjecture",
       "match_type": "curated-override + normalized-title",
@@ -1898,7 +2046,7 @@
           "id": "wp-hodge-conjecture",
           "title": "Hodge conjecture",
           "program": "Wikipedia list (not formalized)",
-          "kind": "unformalized",
+          "kind": "open",
           "solved": false,
           "relation": "primary",
           "via": "curated-override",
@@ -1914,7 +2062,7 @@
         {
           "id": "PoincareConjecture.poincare_conjecture.variants.smooth_dimension_four",
           "title": "PoincareConjecture — smooth dimension four",
-          "program": "Millennium Prize",
+          "program": "Related to the Millennium Prize problems",
           "kind": "open",
           "solved": false,
           "relation": "primary",
@@ -1925,7 +2073,7 @@
           "id": "opg-smooth-4-dimensional-poincare-conjecture",
           "title": "Smooth 4-dimensional Poincare conjecture",
           "program": "Open Problem Garden",
-          "kind": "unformalized",
+          "kind": "open",
           "solved": false,
           "relation": "primary",
           "via": "curated-override",
@@ -1940,9 +2088,9 @@
       "lefttosolve": [
         {
           "id": "wp-sphere-packing",
-          "title": "Sphere packing",
+          "title": "Densest sphere packings in dimensions other than 1, 2, 3, 8 and 24",
           "program": "Wikipedia list (not formalized)",
-          "kind": "unformalized",
+          "kind": "open",
           "solved": false,
           "relation": "related",
           "via": "curated-override",
@@ -1964,23 +2112,6 @@
           "relation": "primary",
           "via": "curated-override",
           "url": "https://lefttosolve.com/p/AlgebraicGeometry.resolution_of_singularities"
-        }
-      ]
-    },
-    {
-      "atlas_id": "GEOM-011",
-      "atlas_name": "Bloch–Beilinson Conjectures on Chow Groups and Motives",
-      "match_type": "curated-override + normalized-title",
-      "lefttosolve": [
-        {
-          "id": "wp-bloch-beilinson-conjectures",
-          "title": "Bloch–Beilinson conjectures",
-          "program": "Wikipedia list (not formalized)",
-          "kind": "unformalized",
-          "solved": false,
-          "relation": "primary",
-          "via": "curated-override",
-          "url": "https://lefttosolve.com/p/wp-bloch-beilinson-conjectures"
         }
       ]
     },
@@ -2027,8 +2158,8 @@
           "id": "wp-nagata-s-conjecture-on-curves",
           "title": "Nagata's conjecture on curves",
           "program": "Wikipedia list (not formalized)",
-          "kind": "unformalized",
-          "solved": false,
+          "kind": "known",
+          "solved": true,
           "relation": "primary",
           "via": "curated-override",
           "url": "https://lefttosolve.com/p/wp-nagata-s-conjecture-on-curves"
@@ -2061,7 +2192,7 @@
           "id": "wp-nearby-lagrangian-conjecture",
           "title": "Nearby Lagrangian conjecture",
           "program": "Wikipedia list (not formalized)",
-          "kind": "unformalized",
+          "kind": "open",
           "solved": false,
           "relation": "primary",
           "via": "curated-override",
@@ -2078,7 +2209,7 @@
           "id": "wp-weinstein-conjecture",
           "title": "Weinstein conjecture",
           "program": "Wikipedia list (not formalized)",
-          "kind": "unformalized",
+          "kind": "open",
           "solved": false,
           "relation": "primary",
           "via": "curated-override",
@@ -2095,7 +2226,7 @@
           "id": "wp-filling-area-conjecture",
           "title": "Filling area conjecture",
           "program": "Wikipedia list (not formalized)",
-          "kind": "unformalized",
+          "kind": "open",
           "solved": false,
           "relation": "primary",
           "via": "curated-override",
@@ -2112,7 +2243,7 @@
           "id": "opg-smooth-4-dimensional-schoenflies-problem",
           "title": "Smooth 4-dimensional Schoenflies problem",
           "program": "Open Problem Garden",
-          "kind": "unformalized",
+          "kind": "open",
           "solved": false,
           "relation": "primary",
           "via": "curated-override",
@@ -2129,7 +2260,7 @@
           "id": "opg-slice-ribbon-problem-0",
           "title": "Slice-ribbon problem",
           "program": "Open Problem Garden",
-          "kind": "unformalized",
+          "kind": "open",
           "solved": false,
           "relation": "primary",
           "via": "curated-override",
@@ -2146,7 +2277,7 @@
           "id": "wp-volume-conjecture",
           "title": "Volume conjecture",
           "program": "Wikipedia list (not formalized)",
-          "kind": "unformalized",
+          "kind": "open",
           "solved": false,
           "relation": "primary",
           "via": "curated-override",
@@ -2180,7 +2311,7 @@
           "id": "wp-borel-conjecture",
           "title": "Borel conjecture",
           "program": "Wikipedia list (not formalized)",
-          "kind": "unformalized",
+          "kind": "open",
           "solved": false,
           "relation": "primary",
           "via": "curated-override",
@@ -2190,7 +2321,7 @@
           "id": "wp-novikov-conjecture",
           "title": "Novikov conjecture",
           "program": "Wikipedia list (not formalized)",
-          "kind": "unformalized",
+          "kind": "open",
           "solved": false,
           "relation": "primary",
           "via": "curated-override",
@@ -2207,7 +2338,7 @@
           "id": "wp-zeeman-conjecture",
           "title": "Zeeman conjecture",
           "program": "Wikipedia list (not formalized)",
-          "kind": "unformalized",
+          "kind": "open",
           "solved": false,
           "relation": "primary",
           "via": "curated-override",
@@ -2268,8 +2399,8 @@
           "id": "wpc-mahler-conjecture",
           "title": "Mahler's volume-product conjecture",
           "program": "Wikipedia (not formalized)",
-          "kind": "open",
-          "solved": false,
+          "kind": "known",
+          "solved": true,
           "relation": "primary",
           "via": "curated-override",
           "url": "https://lefttosolve.com/p/wpc-mahler-conjecture"
@@ -2326,7 +2457,7 @@
           "title": "Moser's Worm — convex mosers worm problem upper bound",
           "program": "Wikipedia",
           "kind": "known",
-          "solved": false,
+          "solved": true,
           "relation": "variant",
           "via": "normalized-title",
           "url": "https://lefttosolve.com/p/MoserWorm.convex_mosers_worm_problem_upper_bound"
@@ -2336,7 +2467,7 @@
           "title": "Moser's Worm — mosers worm problem upper bound",
           "program": "Wikipedia",
           "kind": "known",
-          "solved": false,
+          "solved": true,
           "relation": "variant",
           "via": "normalized-title",
           "url": "https://lefttosolve.com/p/MoserWorm.mosers_worm_problem_upper_bound"
@@ -2352,7 +2483,7 @@
           "id": "wp-bellman-s-lost-in-a-forest-problem",
           "title": "Bellman's lost-in-a-forest problem",
           "program": "Wikipedia list (not formalized)",
-          "kind": "unformalized",
+          "kind": "open",
           "solved": false,
           "relation": "primary",
           "via": "curated-override",
@@ -2481,7 +2612,7 @@
           "id": "wpc-restriction-conjecture",
           "title": "Stein's Fourier restriction conjecture",
           "program": "Wikipedia (not formalized)",
-          "kind": "unformalized",
+          "kind": "open",
           "solved": false,
           "relation": "primary",
           "via": "curated-override",
@@ -2515,7 +2646,7 @@
           "id": "wpc-local-smoothing-conjecture",
           "title": "Sogge's local smoothing conjecture",
           "program": "Wikipedia (not formalized)",
-          "kind": "unformalized",
+          "kind": "open",
           "solved": false,
           "relation": "primary",
           "via": "curated-override",
@@ -2532,7 +2663,7 @@
           "id": "wp-falconer-s-conjecture",
           "title": "Falconer's conjecture",
           "program": "Wikipedia list (not formalized)",
-          "kind": "unformalized",
+          "kind": "known",
           "solved": false,
           "relation": "primary",
           "via": "curated-override",
@@ -2549,8 +2680,8 @@
           "id": "BrennanConjecture.brennan_universalSpectrumBounded",
           "title": "Brennan's Conjecture",
           "program": "Wikipedia",
-          "kind": "open",
-          "solved": false,
+          "kind": "known",
+          "solved": true,
           "relation": "primary",
           "via": "curated-override",
           "url": "https://lefttosolve.com/p/BrennanConjecture.brennan_universalSpectrumBounded"
@@ -2583,7 +2714,7 @@
           "id": "MeanValueProblem.mean_value_problem",
           "title": "Mean value problem",
           "program": "Wikipedia",
-          "kind": "open",
+          "kind": "known",
           "solved": true,
           "relation": "primary",
           "via": "curated-override",
@@ -2627,7 +2758,7 @@
           "id": "wp-mlc-conjecture-is-the-mandelbrot-set-locally-connected",
           "title": "MLC conjecture – is the Mandelbrot set locally connected?",
           "program": "Wikipedia list (not formalized)",
-          "kind": "unformalized",
+          "kind": "open",
           "solved": false,
           "relation": "primary",
           "via": "curated-override",
@@ -2661,8 +2792,8 @@
           "id": "wpc-dixmier-unitarizability",
           "title": "Dixmier's unitarizability problem",
           "program": "Wikipedia (not formalized)",
-          "kind": "unformalized",
-          "solved": false,
+          "kind": "known",
+          "solved": true,
           "relation": "primary",
           "via": "curated-override",
           "url": "https://lefttosolve.com/p/wpc-dixmier-unitarizability"
@@ -2695,11 +2826,28 @@
           "id": "wp-hilbert-s-sixteenth-problem",
           "title": "Hilbert's sixteenth problem",
           "program": "Wikipedia list (not formalized)",
-          "kind": "unformalized",
+          "kind": "open",
           "solved": false,
           "relation": "primary",
           "via": "curated-override",
           "url": "https://lefttosolve.com/p/wp-hilbert-s-sixteenth-problem"
+        }
+      ]
+    },
+    {
+      "atlas_id": "ANL-059",
+      "atlas_name": "Rokhlin's Multiple Mixing Problem",
+      "match_type": "exact-normalised-title (candidate)",
+      "lefttosolve": [
+        {
+          "id": "wp-rokhlin-s",
+          "title": "Rokhlin's multiple mixing problem",
+          "program": "Wikipedia list (not formalized)",
+          "kind": "open",
+          "solved": false,
+          "relation": "primary",
+          "via": "normalized-title",
+          "url": "https://lefttosolve.com/p/wp-rokhlin-s"
         }
       ]
     },
@@ -2712,7 +2860,7 @@
           "id": "wp-quantum-unique-ergodicity-conjecture",
           "title": "Quantum unique ergodicity conjecture",
           "program": "Wikipedia list (not formalized)",
-          "kind": "unformalized",
+          "kind": "open",
           "solved": false,
           "relation": "primary",
           "via": "curated-override",
@@ -2729,7 +2877,7 @@
           "id": "wp-berry-tabor-conjecture-in-quantum-chaos",
           "title": "Berry–Tabor conjecture in quantum chaos",
           "program": "Wikipedia list (not formalized)",
-          "kind": "unformalized",
+          "kind": "open",
           "solved": false,
           "relation": "primary",
           "via": "curated-override",
@@ -2746,7 +2894,7 @@
           "id": "wp-hadwiger-conjecture",
           "title": "Hadwiger conjecture",
           "program": "Wikipedia list (not formalized)",
-          "kind": "unformalized",
+          "kind": "open",
           "solved": false,
           "relation": "primary",
           "via": "curated-override",
@@ -2773,7 +2921,7 @@
           "id": "opg-diagonal-ramsey-numbers",
           "title": "Diagonal Ramsey numbers",
           "program": "Open Problem Garden",
-          "kind": "unformalized",
+          "kind": "open",
           "solved": false,
           "relation": "primary",
           "via": "curated-override",
@@ -2827,7 +2975,7 @@
           "id": "opg-behzads-conjecture",
           "title": "Total Colouring Conjecture",
           "program": "Open Problem Garden",
-          "kind": "unformalized",
+          "kind": "open",
           "solved": false,
           "relation": "primary",
           "via": "curated-override",
@@ -2861,7 +3009,7 @@
           "id": "wp-cycle-double-cover-conjecture",
           "title": "Cycle double cover conjecture",
           "program": "Wikipedia list (not formalized)",
-          "kind": "unformalized",
+          "kind": "open",
           "solved": false,
           "relation": "primary",
           "via": "curated-override",
@@ -2871,7 +3019,7 @@
           "id": "opg-strong-5-cycle-double-cover-conjecture",
           "title": "Strong 5-cycle double cover conjecture",
           "program": "Open Problem Garden",
-          "kind": "unformalized",
+          "kind": "open",
           "solved": false,
           "relation": "variant",
           "via": "curated-override",
@@ -2932,7 +3080,7 @@
           "id": "opg-hamiltonian-paths-and-cycles-in-vertex-transitive-graphs",
           "title": "Hamiltonian paths and cycles in vertex transitive graphs",
           "program": "Open Problem Garden",
-          "kind": "unformalized",
+          "kind": "open",
           "solved": false,
           "relation": "primary",
           "via": "curated-override",
@@ -2949,7 +3097,7 @@
           "id": "opg-seymours-second-neighbourhood-conjecture",
           "title": "Seymour's Second Neighbourhood Conjecture",
           "program": "Open Problem Garden",
-          "kind": "open",
+          "kind": "known",
           "solved": true,
           "relation": "primary",
           "via": "curated-override",
@@ -2959,8 +3107,8 @@
           "id": "wp-second-neighborhood-problem",
           "title": "Second neighborhood problem",
           "program": "Wikipedia list (not formalized)",
-          "kind": "unformalized",
-          "solved": false,
+          "kind": "known",
+          "solved": true,
           "relation": "primary",
           "via": "curated-override",
           "url": "https://lefttosolve.com/p/wp-second-neighborhood-problem"
@@ -2993,7 +3141,7 @@
           "id": "wp-erdos-gyarfas-conjecture-on-cycles-with-power-of-two-lengths-in-cubic-graphs",
           "title": "Erdős–Gyárfás conjecture on cycles with power-of-two lengths in cubic graphs",
           "program": "Wikipedia list (not formalized)",
-          "kind": "unformalized",
+          "kind": "open",
           "solved": false,
           "relation": "primary",
           "via": "curated-override",
@@ -3027,7 +3175,7 @@
           "id": "wp-conway-s-thrackle-conjecture-that-thrackles-cannot-have-more-edges-than-vertices",
           "title": "Conway's thrackle conjecture that thrackles cannot have more edges than vertices",
           "program": "Wikipedia list (not formalized)",
-          "kind": "unformalized",
+          "kind": "open",
           "solved": false,
           "relation": "primary",
           "via": "curated-override",
@@ -3044,7 +3192,7 @@
           "id": "wp-zarankiewicz-problem",
           "title": "Zarankiewicz problem",
           "program": "Wikipedia list (not formalized)",
-          "kind": "unformalized",
+          "kind": "open",
           "solved": false,
           "relation": "primary",
           "via": "curated-override",
@@ -3061,7 +3209,7 @@
           "id": "wp-ryser-s-conjecture",
           "title": "Ryser's conjecture",
           "program": "Wikipedia list (not formalized)",
-          "kind": "unformalized",
+          "kind": "known",
           "solved": false,
           "relation": "primary",
           "via": "curated-override",
@@ -3093,6 +3241,16 @@
           "relation": "primary",
           "via": "curated-override",
           "url": "https://lefttosolve.com/p/opg-frankls-union-closed-sets-conjecture"
+        },
+        {
+          "id": "wp-frankl-conjecture",
+          "title": "Frankl's union-closed sets conjecture",
+          "program": "Wikipedia list (not formalized)",
+          "kind": "open",
+          "solved": false,
+          "relation": "primary",
+          "via": "normalized-title",
+          "url": "https://lefttosolve.com/p/wp-frankl-conjecture"
         }
       ]
     },
@@ -3115,7 +3273,7 @@
           "id": "wp-sunflower-conjecture",
           "title": "Sunflower conjecture",
           "program": "Wikipedia list (not formalized)",
-          "kind": "unformalized",
+          "kind": "known",
           "solved": false,
           "relation": "primary",
           "via": "curated-override",
@@ -3159,7 +3317,7 @@
           "id": "wp-determine-growth-rate-of-rk-n-see-szemeredi-s-theorem",
           "title": "Determine growth rate of rk(N) (see Szemerédi's theorem)",
           "program": "Wikipedia list (not formalized)",
-          "kind": "unformalized",
+          "kind": "open",
           "solved": false,
           "relation": "primary",
           "via": "curated-override",
@@ -3193,7 +3351,7 @@
           "id": "wp-rota-s-basis-conjecture",
           "title": "Rota's basis conjecture",
           "program": "Wikipedia list (not formalized)",
-          "kind": "unformalized",
+          "kind": "open",
           "solved": false,
           "relation": "primary",
           "via": "curated-override",
@@ -3210,7 +3368,7 @@
           "id": "wp-1-3-2-3-conjecture",
           "title": "1/3–2/3 conjecture",
           "program": "Wikipedia list (not formalized)",
-          "kind": "unformalized",
+          "kind": "open",
           "solved": false,
           "relation": "primary",
           "via": "curated-override",
@@ -3261,7 +3419,7 @@
           "id": "wp-degree-diameter-problem",
           "title": "Degree diameter problem",
           "program": "Wikipedia list (not formalized)",
-          "kind": "unformalized",
+          "kind": "open",
           "solved": false,
           "relation": "primary",
           "via": "curated-override",
@@ -3278,7 +3436,7 @@
           "id": "wp-give-a-combinatorial-interpretation-of-the-kronecker-coefficients",
           "title": "Give a combinatorial interpretation of the Kronecker coefficients",
           "program": "Wikipedia list (not formalized)",
-          "kind": "unformalized",
+          "kind": "open",
           "solved": false,
           "relation": "primary",
           "via": "curated-override",
@@ -3295,7 +3453,7 @@
           "id": "wp-finding-a-function-to-model-n-step-self-avoiding-walks",
           "title": "Finding a function to model n-step self-avoiding walks",
           "program": "Wikipedia list (not formalized)",
-          "kind": "unformalized",
+          "kind": "open",
           "solved": false,
           "relation": "related",
           "via": "curated-override",
@@ -3322,7 +3480,7 @@
           "id": "wp-no-three-in-line-problem",
           "title": "No-three-in-line problem",
           "program": "Wikipedia list (not formalized)",
-          "kind": "unformalized",
+          "kind": "open",
           "solved": false,
           "relation": "primary",
           "via": "curated-override",
@@ -3366,7 +3524,7 @@
           "id": "wp-vizing-s-conjecture-on-the-domination-number-of-cartesian-products-of-graphs",
           "title": "Vizing's conjecture on the domination number of cartesian products of graphs",
           "program": "Wikipedia list (not formalized)",
-          "kind": "unformalized",
+          "kind": "open",
           "solved": false,
           "relation": "primary",
           "via": "curated-override",
@@ -3381,9 +3539,9 @@
       "lefttosolve": [
         {
           "id": "wp-generalized-continuum-hypothesis",
-          "title": "Generalized continuum hypothesis",
+          "title": "Does GCH imply diamondsuit (E^(λ⁺)_cf(λ)) for every singular cardinal λ?",
           "program": "Wikipedia list (not formalized)",
-          "kind": "unformalized",
+          "kind": "open",
           "solved": false,
           "relation": "related",
           "via": "curated-override",
@@ -3434,7 +3592,7 @@
           "id": "wp-cherlin-zilber-conjecture",
           "title": "Cherlin–Zilber conjecture",
           "program": "Wikipedia list (not formalized)",
-          "kind": "unformalized",
+          "kind": "open",
           "solved": false,
           "relation": "primary",
           "via": "curated-override",
@@ -3468,7 +3626,7 @@
           "id": "wpc-omega-equals-two",
           "title": "Is the exponent of matrix multiplication ω equal to 2?",
           "program": "Wikipedia (not formalized)",
-          "kind": "unformalized",
+          "kind": "known",
           "solved": false,
           "relation": "primary",
           "via": "curated-override",
@@ -3484,7 +3642,7 @@
         {
           "id": "ComplexityTheory.P_eq_BPP",
           "title": "P = BPP",
-          "program": "Millennium Prize",
+          "program": "Related to the Millennium Prize problems",
           "kind": "open",
           "solved": false,
           "relation": "primary",
@@ -3501,7 +3659,7 @@
         {
           "id": "ComplexityTheory.NP_ne_coNP",
           "title": "NP ≠ coNP",
-          "program": "Millennium Prize",
+          "program": "Related to the Millennium Prize problems",
           "kind": "open",
           "solved": false,
           "relation": "primary",
@@ -3519,7 +3677,7 @@
           "id": "wpc-graph-isomorphism-in-p",
           "title": "Is graph isomorphism in P?",
           "program": "Wikipedia (not formalized)",
-          "kind": "unformalized",
+          "kind": "open",
           "solved": false,
           "relation": "primary",
           "via": "curated-override",
@@ -3553,7 +3711,7 @@
           "id": "opg-the-permanent-conjecture",
           "title": "The permanent conjecture",
           "program": "Open Problem Garden",
-          "kind": "unformalized",
+          "kind": "open",
           "solved": false,
           "relation": "related",
           "via": "curated-override",
@@ -3570,7 +3728,7 @@
           "id": "wp-unique-games-conjecture",
           "title": "Unique games conjecture",
           "program": "Wikipedia list (not formalized)",
-          "kind": "unformalized",
+          "kind": "known",
           "solved": false,
           "relation": "primary",
           "via": "curated-override",
@@ -3587,7 +3745,7 @@
           "id": "wpc-log-rank-conjecture",
           "title": "Log-rank conjecture",
           "program": "Wikipedia (not formalized)",
-          "kind": "unformalized",
+          "kind": "open",
           "solved": false,
           "relation": "primary",
           "via": "curated-override",
@@ -3604,7 +3762,7 @@
           "id": "wpc-dynamic-optimality",
           "title": "Dynamic optimality conjecture for splay trees",
           "program": "Wikipedia (not formalized)",
-          "kind": "unformalized",
+          "kind": "open",
           "solved": false,
           "relation": "primary",
           "via": "curated-override",
@@ -3621,7 +3779,7 @@
           "id": "wpc-yang-mills-existence-and-mass-gap",
           "title": "Yang–Mills existence and mass gap",
           "program": "Wikipedia (not formalized)",
-          "kind": "unformalized",
+          "kind": "open",
           "solved": false,
           "relation": "primary",
           "via": "normalized-title",
@@ -3638,38 +3796,11 @@
           "id": "wp-quantum-pcp-conjecture",
           "title": "Quantum PCP conjecture",
           "program": "Wikipedia list (not formalized)",
-          "kind": "unformalized",
-          "solved": false,
-          "relation": "primary",
-          "via": "curated-override",
-          "url": "https://lefttosolve.com/p/wp-quantum-pcp-conjecture"
-        }
-      ]
-    },
-    {
-      "atlas_id": "QC-037",
-      "atlas_name": "SIC-POVM Existence in All Finite Hilbert-Space Dimensions (Zauner's Conjecture)",
-      "match_type": "curated-override + normalized-title",
-      "lefttosolve": [
-        {
-          "id": "OpenQuantumProblem23.sicPOVMs",
-          "title": "Open Quantum Problem 23: SIC-POVMs — sicPOVMs",
-          "program": "Open Quantum Problems",
           "kind": "open",
           "solved": false,
           "relation": "primary",
           "via": "curated-override",
-          "url": "https://lefttosolve.com/p/OpenQuantumProblem23.sicPOVMs"
-        },
-        {
-          "id": "wp-sic-povm",
-          "title": "SIC-POVM",
-          "program": "Wikipedia list (not formalized)",
-          "kind": "unformalized",
-          "solved": false,
-          "relation": "primary",
-          "via": "curated-override",
-          "url": "https://lefttosolve.com/p/wp-sic-povm"
+          "url": "https://lefttosolve.com/p/wp-quantum-pcp-conjecture"
         }
       ]
     },
@@ -3850,7 +3981,7 @@
           "id": "wp-minimum-overlap-problem",
           "title": "Minimum overlap problem",
           "program": "Wikipedia list (not formalized)",
-          "kind": "unformalized",
+          "kind": "open",
           "solved": false,
           "relation": "primary",
           "via": "curated-override",
@@ -3877,7 +4008,7 @@
           "id": "opg-giugas-conjecture-on-primality",
           "title": "Giuga's Conjecture on Primality",
           "program": "Open Problem Garden",
-          "kind": "unformalized",
+          "kind": "open",
           "solved": false,
           "relation": "primary",
           "via": "curated-override",
@@ -3894,7 +4025,7 @@
           "id": "wp-catalan-dickson-conjecture-on-aliquot-sequences",
           "title": "Catalan–Dickson conjecture on aliquot sequences",
           "program": "Wikipedia list (not formalized)",
-          "kind": "unformalized",
+          "kind": "open",
           "solved": false,
           "relation": "primary",
           "via": "curated-override",
@@ -3999,7 +4130,7 @@
           "id": "wp-feit-thompson-conjecture",
           "title": "Feit–Thompson conjecture",
           "program": "Wikipedia list (not formalized)",
-          "kind": "unformalized",
+          "kind": "open",
           "solved": false,
           "relation": "primary",
           "via": "curated-override",
@@ -4242,7 +4373,7 @@
           "id": "Koethe.KotheConjecture",
           "title": "Köthe conjecture — KotheConjecture",
           "program": "Wikipedia",
-          "kind": "open",
+          "kind": "known",
           "solved": true,
           "relation": "primary",
           "via": "curated-override",
@@ -4259,7 +4390,7 @@
           "id": "wp-lebesgue-s-universal-covering-problem",
           "title": "Lebesgue's universal covering problem",
           "program": "Wikipedia list (not formalized)",
-          "kind": "unformalized",
+          "kind": "open",
           "solved": false,
           "relation": "primary",
           "via": "curated-override",
@@ -4293,7 +4424,7 @@
           "id": "wp-erdos-faber-lovasz-conjecture-on-coloring-unions-of-cliques",
           "title": "Erdős–Faber–Lovász conjecture on coloring unions of cliques",
           "program": "Wikipedia list (not formalized)",
-          "kind": "unformalized",
+          "kind": "open",
           "solved": false,
           "relation": "primary",
           "via": "curated-override",
@@ -4310,7 +4441,7 @@
           "id": "opg-the-borodin-kostochka-conjecture",
           "title": "The Borodin-Kostochka Conjecture",
           "program": "Open Problem Garden",
-          "kind": "unformalized",
+          "kind": "open",
           "solved": false,
           "relation": "primary",
           "via": "curated-override",
@@ -4327,7 +4458,7 @@
           "id": "wp-chvatal-s-toughness-conjecture",
           "title": "Chvátal's toughness conjecture",
           "program": "Wikipedia list (not formalized)",
-          "kind": "unformalized",
+          "kind": "open",
           "solved": false,
           "relation": "primary",
           "via": "curated-override",
@@ -4418,7 +4549,7 @@
           "id": "wp-earth-moon-problem",
           "title": "Earth–Moon problem",
           "program": "Wikipedia list (not formalized)",
-          "kind": "unformalized",
+          "kind": "open",
           "solved": false,
           "relation": "primary",
           "via": "curated-override",
@@ -4469,7 +4600,7 @@
           "id": "itp-broadcast-channel",
           "title": "Capacity region of the two-receiver broadcast channel",
           "program": "Open problems in information theory (gokhanmergen)",
-          "kind": "unformalized",
+          "kind": "open",
           "solved": false,
           "relation": "primary",
           "via": "curated-override",
@@ -4486,28 +4617,11 @@
           "id": "itp-courtade-kumar",
           "title": "Courtade–Kumar conjecture (most informative Boolean function)",
           "program": "Open problems in information theory (gokhanmergen)",
-          "kind": "open",
-          "solved": false,
+          "kind": "known",
+          "solved": true,
           "relation": "primary",
           "via": "curated-override",
           "url": "https://lefttosolve.com/p/itp-courtade-kumar"
-        }
-      ]
-    },
-    {
-      "atlas_id": "LTS-005",
-      "atlas_name": "Characterization of the Entropic Region Gamma*_n for Four or More Random Variables",
-      "match_type": "curated-override + normalized-title",
-      "lefttosolve": [
-        {
-          "id": "itp-entropy-region",
-          "title": "Entropy region of four or more random variables",
-          "program": "Open problems in information theory (gokhanmergen)",
-          "kind": "unformalized",
-          "solved": false,
-          "relation": "primary",
-          "via": "curated-override",
-          "url": "https://lefttosolve.com/p/itp-entropy-region"
         }
       ]
     },
@@ -4520,7 +4634,7 @@
           "id": "itp-deletion-channel",
           "title": "Capacity of the binary deletion channel",
           "program": "Open problems in information theory (gokhanmergen)",
-          "kind": "unformalized",
+          "kind": "open",
           "solved": false,
           "relation": "primary",
           "via": "curated-override",
@@ -4537,7 +4651,7 @@
           "id": "itp-gaussian-interference-channel",
           "title": "Capacity region of the two-user Gaussian interference channel",
           "program": "Open problems in information theory (gokhanmergen)",
-          "kind": "unformalized",
+          "kind": "open",
           "solved": false,
           "relation": "primary",
           "via": "curated-override",
@@ -4554,7 +4668,7 @@
           "id": "itp-relay-channel",
           "title": "Capacity of the relay channel",
           "program": "Open problems in information theory (gokhanmergen)",
-          "kind": "unformalized",
+          "kind": "open",
           "solved": false,
           "relation": "primary",
           "via": "curated-override",
@@ -4606,7 +4720,7 @@
           "title": "Geodesic deletion conjecture (vertex-transitive graphs)",
           "program": "Conjectures of Luc Gillibert",
           "kind": "open",
-          "solved": false,
+          "solved": true,
           "relation": "primary",
           "via": "curated-override",
           "url": "https://lefttosolve.com/p/gillibert-geodesic-deletion"
@@ -4671,7 +4785,7 @@
       "lefttosolve": [
         {
           "id": "Constant7b.c7b_upper_bound_improved",
-          "title": "Tao's Optimization Constant 7b / The Irrationality Measure of $\\Gamma(1/4)$ — c7b upper bound improved",
+          "title": "Tao's Optimization Constant 7b / The Irrationality Measure of Γ(1/4) — c7b upper bound improved",
           "program": "Optimization Constants",
           "kind": "open",
           "solved": false,
@@ -4707,7 +4821,7 @@
           "id": "WrittenOnTheWallII.GraphConjecture96.conjecture96",
           "title": "Written on the Wall II - Conjecture 96",
           "program": "Written on the Wall II",
-          "kind": "open",
+          "kind": "known",
           "solved": true,
           "relation": "primary",
           "via": "curated-override",
@@ -4758,7 +4872,7 @@
           "id": "WrittenOnTheWallII.GraphConjecture372.conjecture372",
           "title": "Written on the Wall II - Conjecture 372",
           "program": "Written on the Wall II",
-          "kind": "open",
+          "kind": "known",
           "solved": true,
           "relation": "primary",
           "via": "curated-override",
@@ -4768,7 +4882,7 @@
           "id": "WrittenOnTheWallII.GraphConjecture372.conjecture372.variants.regularized",
           "title": "Written on the Wall II - Conjecture 372 — regularized",
           "program": "Written on the Wall II",
-          "kind": "open",
+          "kind": "known",
           "solved": true,
           "relation": "variant",
           "via": "normalized-title",
@@ -4778,7 +4892,7 @@
           "id": "WrittenOnTheWallII.GraphConjecture372.conjecture372.variants.two_paths",
           "title": "Written on the Wall II - Conjecture 372 — two paths",
           "program": "Written on the Wall II",
-          "kind": "open",
+          "kind": "known",
           "solved": true,
           "relation": "variant",
           "via": "normalized-title",
@@ -4846,7 +4960,7 @@
           "id": "Green15.green_15",
           "title": "Green's Open Problem 15 — green 15",
           "program": "Green's 100 Open Problems",
-          "kind": "open",
+          "kind": "known",
           "solved": true,
           "relation": "primary",
           "via": "curated-override",
@@ -4914,8 +5028,8 @@
           "id": "Green22.green_22",
           "title": "Green's Open Problem 22",
           "program": "Green's 100 Open Problems",
-          "kind": "open",
-          "solved": false,
+          "kind": "known",
+          "solved": true,
           "relation": "primary",
           "via": "curated-override",
           "url": "https://lefttosolve.com/p/Green22.green_22"
@@ -5033,7 +5147,7 @@
           "id": "Green35.green_35.lower",
           "title": "Ben Green's Open Problem 35 — lower",
           "program": "Green's 100 Open Problems",
-          "kind": "open",
+          "kind": "known",
           "solved": true,
           "relation": "primary",
           "via": "curated-override",
@@ -5116,10 +5230,10 @@
       "lefttosolve": [
         {
           "id": "OeisA179537.conjecture1",
-          "title": "Central binomial sum $a(n) = \\sum_{k=0}^n \\binom{n}{k}^2 \\binom{n-k}{k}^2 (-16)^k$ — conjecture1",
+          "title": "Central binomial sum a(n) = ∑_(k=0)ⁿ C(n, k)² C(n-k, k)² (-16)ᵏ — conjecture1",
           "program": "OEIS",
-          "kind": "open",
-          "solved": false,
+          "kind": "known",
+          "solved": true,
           "relation": "primary",
           "via": "curated-override",
           "url": "https://lefttosolve.com/p/OeisA179537.conjecture1"
@@ -5133,7 +5247,7 @@
       "lefttosolve": [
         {
           "id": "OeisA238281.conjecture_3",
-          "title": "Equal prime counts in adjacent intervals $(kn, (k+1)n)$ and $((k+1)n, (k+2)n)$ — conjecture 3",
+          "title": "Equal prime counts in adjacent intervals (kn, (k+1)n) and ((k+1)n, (k+2)n) — conjecture 3",
           "program": "OEIS",
           "kind": "open",
           "solved": false,
@@ -5150,7 +5264,7 @@
       "lefttosolve": [
         {
           "id": "OeisA38098.conjecture2",
-          "title": "Number of primes $< n^3$ — conjecture2",
+          "title": "Number of primes < n³ — conjecture2",
           "program": "OEIS",
           "kind": "open",
           "solved": false,
@@ -5184,7 +5298,7 @@
       "lefttosolve": [
         {
           "id": "OeisA108866.conjecture",
-          "title": "Numerator of $\\sum_{k=1}^n 2^k/k$.",
+          "title": "Numerator of ∑_(k=1)ⁿ 2ᵏ/k.",
           "program": "OEIS",
           "kind": "open",
           "solved": false,
@@ -5201,7 +5315,7 @@
       "lefttosolve": [
         {
           "id": "OeisA113213.conjecture",
-          "title": "Smallest number $m$ such that $2^n - m$ and $2^n + m$ are primes",
+          "title": "Smallest number m such that 2ⁿ - m and 2ⁿ + m are primes",
           "program": "OEIS",
           "kind": "open",
           "solved": false,
@@ -5218,7 +5332,7 @@
       "lefttosolve": [
         {
           "id": "OeisA113609.conjecture",
-          "title": "Number of prime powers $q<=n$ such that also $q+2$ is a prime power",
+          "title": "Number of prime powers q<=n such that also q+2 is a prime power",
           "program": "OEIS",
           "kind": "open",
           "solved": false,
@@ -5235,7 +5349,7 @@
       "lefttosolve": [
         {
           "id": "OeisA114362.conjecture1",
-          "title": "Numerator of $\\zeta(4n)/\\zeta(2n)^2$ (with $a(0)=2$ instead of $-2$)",
+          "title": "Numerator of ζ(4n)/ζ(2n)² (with a(0)=2 instead of -2)",
           "program": "OEIS",
           "kind": "open",
           "solved": false,
@@ -5252,7 +5366,7 @@
       "lefttosolve": [
         {
           "id": "OeisA1146.conjecture",
-          "title": "$a(n) = 2^(2^n)$",
+          "title": "a(n) = 2^(2ⁿ)",
           "program": "OEIS",
           "kind": "open",
           "solved": false,
@@ -5269,7 +5383,7 @@
       "lefttosolve": [
         {
           "id": "OeisA115366.conjecture",
-          "title": "$a(n)$ = the number of values of $k <= 10^n$ such that $\\sqrt{k(k+1)(k+2)(k+3)+1}$ is prime",
+          "title": "a(n) = the number of values of k <= 10ⁿ such that √(k(k+1)(k+2)(k+3)+1) is prime",
           "program": "OEIS",
           "kind": "open",
           "solved": false,
@@ -5286,7 +5400,7 @@
       "lefttosolve": [
         {
           "id": "OeisA1157.conjecture",
-          "title": "Sum of squares of divisors of $n$",
+          "title": "Sum of squares of divisors of n",
           "program": "OEIS",
           "kind": "open",
           "solved": false,
@@ -5303,7 +5417,7 @@
       "lefttosolve": [
         {
           "id": "OeisA262403.conjecture_4",
-          "title": "Additive decompositions of $\\pi(T(n))$ — conjecture 4",
+          "title": "Additive decompositions of π(T(n)) — conjecture 4",
           "program": "OEIS",
           "kind": "open",
           "solved": false,
@@ -5337,7 +5451,7 @@
       "lefttosolve": [
         {
           "id": "OeisA110475.conjecture",
-          "title": "Number of symbols '*' and '^' to write the canonical prime factorization of n",
+          "title": "Number of symbols '' and '^' to write the canonical prime factorization of n",
           "program": "OEIS",
           "kind": "open",
           "solved": false,
@@ -5354,7 +5468,7 @@
       "lefttosolve": [
         {
           "id": "OeisA237348.conjecture_2",
-          "title": "Ordered ways to write $n = k + m$ with $p_k + 4$ and $p_{p_m} + 4$ both prime — conjecture 2",
+          "title": "Ordered ways to write n = k + m with pₖ + 4 and p_(pₘ) + 4 both prime — conjecture 2",
           "program": "OEIS",
           "kind": "open",
           "solved": false,
@@ -5407,8 +5521,8 @@
           "id": "Mathoverflow235893.mathoverflow_235893",
           "title": "Mathoverflow 235893",
           "program": "MathOverflow",
-          "kind": "open",
-          "solved": false,
+          "kind": "known",
+          "solved": true,
           "relation": "primary",
           "via": "curated-override",
           "url": "https://lefttosolve.com/p/Mathoverflow235893.mathoverflow_235893"
@@ -5456,7 +5570,7 @@
       "lefttosolve": [
         {
           "id": "MathOverflow434111.restricted_prime_number_theorem",
-          "title": "Are prime numbers among sums of prime numbers distributed as $\\frac n{2\\ln(n)}$?",
+          "title": "Are prime numbers among sums of prime numbers distributed as frac n2ln(n)?",
           "program": "MathOverflow",
           "kind": "open",
           "solved": false,
@@ -5543,8 +5657,8 @@
           "id": "AtiyahSutcliffe.conjecture_one",
           "title": "The first Atiyah--Sutcliffe conjecture",
           "program": "arXiv papers",
-          "kind": "open",
-          "solved": false,
+          "kind": "known",
+          "solved": true,
           "relation": "primary",
           "via": "curated-override",
           "url": "https://lefttosolve.com/p/AtiyahSutcliffe.conjecture_one"
@@ -5645,8 +5759,8 @@
           "id": "LennonPittel.lennon_pittel_conjecture",
           "title": "Lennon–Pittel conjecture on random stable matchings",
           "program": "Papers",
-          "kind": "open",
-          "solved": false,
+          "kind": "known",
+          "solved": true,
           "relation": "primary",
           "via": "curated-override",
           "url": "https://lefttosolve.com/p/LennonPittel.lennon_pittel_conjecture"
@@ -5745,7 +5859,7 @@
       "lefttosolve": [
         {
           "id": "ConjugacyClassSizes.conjClassSizes_iff_sym_three",
-          "title": "Markel's $S_3$-conjecture",
+          "title": "Markel's S₃-conjecture",
           "program": "Papers",
           "kind": "open",
           "solved": false,
@@ -5782,7 +5896,7 @@
           "title": "Fanelli–Moscardelli conjecture on approximate roommates stability",
           "program": "Papers",
           "kind": "open",
-          "solved": false,
+          "solved": true,
           "relation": "primary",
           "via": "curated-override",
           "url": "https://lefttosolve.com/p/FanelliMoscardelli.stability_threshold_tight"
@@ -5884,7 +5998,7 @@
           "title": "Bugeaud Collection of Conjectures and Open Questions: Rapidly Increasing Sequences Dense Modulo One — problem 10 6 variant 1",
           "program": "Books",
           "kind": "open",
-          "solved": true,
+          "solved": false,
           "relation": "primary",
           "via": "curated-override",
           "url": "https://lefttosolve.com/p/Bugeaud06.problem_10_6_variant_1"
@@ -5934,8 +6048,8 @@
           "id": "Gerstenhaber.finrank_adjoin_triple_le",
           "title": "The Gerstenhaber problem",
           "program": "Other",
-          "kind": "open",
-          "solved": false,
+          "kind": "known",
+          "solved": true,
           "relation": "primary",
           "via": "curated-override",
           "url": "https://lefttosolve.com/p/Gerstenhaber.finrank_adjoin_triple_le"
@@ -5966,7 +6080,7 @@
       "lefttosolve": [
         {
           "id": "SymbolLengthMilnorKTheory.symbol_length_problem.variants.uniform",
-          "title": "The symbol length of $K^M_n(\\mathbb{C}(x_1, \\dots, x_m))/p$ — uniform",
+          "title": "The symbol length of K^Mₙ(ℂ(x₁, …, xₘ))/p — uniform",
           "program": "Other",
           "kind": "open",
           "solved": false,
@@ -5986,7 +6100,7 @@
           "title": "VCₙ dimension of convex sets in ℝⁿ, ℝⁿ⁺¹, ℝⁿ⁺² — hasAddVCNDimAtMost n two of convex rn add one",
           "program": "Other",
           "kind": "open",
-          "solved": false,
+          "solved": true,
           "relation": "primary",
           "via": "curated-override",
           "url": "https://lefttosolve.com/p/VCDimConvex.hasAddVCNDimAtMost_n_two_of_convex_rn_add_one"
@@ -6087,7 +6201,7 @@
           "id": "Arxiv.2104.00502.barker_conjecture",
           "title": "Barker sequences",
           "program": "arXiv papers",
-          "kind": "open",
+          "kind": "known",
           "solved": true,
           "relation": "primary",
           "via": "curated-override",
