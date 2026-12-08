@@ -2,6 +2,18 @@
 
 All notable changes to the **Unsolved Problems Mega-Atlas** are documented in this file following [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and [Semantic Versioning](https://semver.org/).
 
+## [Unreleased]
+
+### Fixed — Daily Left to Solve sync no longer fails when upstream kind labels or catalogue rows change
+- The scheduled workflow "Daily Open-Problem Registries & Left to Solve Sync" failed on all 8 runs from 2026-11-28 through 2026-12-07 (last success 2026-11-27). Latest red run: `https://github.com/0thernes/unsolved-problems-mega-atlas/actions/runs/47763778438`. The live crawl succeeded. Pytest then rejected the refreshed mirror. No GitHub issue was open for this failure. Finding class: `issue` (tests froze a volatile upstream label).
+- Live `GET https://lefttosolve.com/api/problems/{id}` on 2026-12-08, for all 100 `LTS-*` primaries and the eight crosswalk anchors:
+  - 87 primaries were still `kind=open`.
+  - 12 were `kind=known` with `category` `research open`, including `LTS-004` `itp-courtade-kumar` (the statement says the conjecture is open in general, and known only in the high-noise regime) and `LTS-097` `Arxiv.2104.00502.barker_conjecture`.
+  - `LTS-005` `itp-entropy-region` returned HTTP 410 `settled`. The upstream summary is a 28 Nov 2026 Lean claim that the closure of Γ\*\_4 is not semialgebraic, and it invites further human review. That claim is narrower than the Atlas question (the characterization of Γ\*\_n for n ≥ 4). `LTS-005` stays `Completely Open`.
+  - `QC-037` ids `OpenQuantumProblem23.sicPOVMs` (HTTP 410; the body describes a 26 Nov 2026 Lean claim and says it is not peer-reviewed) and `wp-sic-povm` (HTTP 404) are gone. `QC-037` stays `Partially Solved / Special Cases`.
+- No Atlas problem was marked solved. `build_crosswalk` now records absent curated ids in `retired_upstream_ids`. Tests require every curated override that is still in the mirror to appear in the crosswalk, accept catalogue kinds `open` / `known` / `warmup` / `unformalized`, and still fail if a live override is dropped, if fewer than 90 of the 100 LTS primaries remain in the mirror, or if fewer than 70 of them remain `open` or `unformalized`. A `solved=true` flag is advisory: on this crawl 15 of the 100 primaries carried it, including the two research-open statements above, so the suite fails only if more than half are flagged. The program search for "Millennium" is a substring check, because the catalogue now has both `Millennium Prize` and `Related to the Millennium Prize problems`.
+- A local live crawl on 2026-12-08 (`scripts/sync_lefttosolve.py --live`) retrieved 62,716 problems in 32 programs (282 crosswalk candidates) and `pytest tests/` passed against that mirror (122 passed, 1 skipped: Lean is not installed in this environment). The crawl also deleted the indexed shard `mathoverflow-not-formalized.part-003.jsonl`. The workflow size check now skips index paths that are no longer files, matching `ci.yml`, so a removed shard does not crash the step. The committed mirror in this commit is unchanged; the daily workflow writes the refreshed mirror after the suite passes.
+
 ## [2.12.0] — 2026-12-03
 
 ### Added — Discovered Materials Grand Challenges and three owner-proposed Hodge–catalytic candidates

@@ -377,6 +377,7 @@ def build_crosswalk(programs: dict[str, list[dict[str, Any]]]) -> dict[str, Any]
 
     matches = []
     solved_signals: list[dict[str, Any]] = []
+    retired_upstream_ids: list[dict[str, str]] = []
     curated_count = 0
     for aid, aname in atlas:
         base_a = aname.split(" — ")[0].split(" - ")[0].split(":")[0]
@@ -403,6 +404,11 @@ def build_crosswalk(programs: dict[str, list[dict[str, Any]]]) -> dict[str, Any]
             iid = entry if isinstance(entry, str) else str(entry["id"])
             if iid not in by_id:
                 print(f"[WARN] crosswalk_overrides.json include[{aid}]: skipping retired upstream id {iid!r}", file=sys.stderr)
+                retired_upstream_ids.append({
+                    "atlas_id": aid,
+                    "lts_id": iid,
+                    "reason": "absent-from-catalogue",
+                })
                 continue
             rel = "primary" if isinstance(entry, str) else str(entry.get("relation") or "primary")
             if rel not in CROSSWALK_RELATIONS:
@@ -457,15 +463,18 @@ def build_crosswalk(programs: dict[str, list[dict[str, Any]]]) -> dict[str, Any]
             "combined with reviewed curated overrides in data/external/lefttosolve/crosswalk_overrides.json"
         ),
         "policy": (
-            "Advisory only. A Left to Solve 'solved' flag never modifies the status of any "
-            "curated Mega-Atlas problem; matching solved flags are listed under "
-            "external_solved_signals for human review (links are title/identity-level, not statement-fidelity certifications)."
+            "Advisory only. A Left to Solve 'solved' flag, kind reclassification "
+            "(including open or unformalized to known), or catalogue removal never modifies "
+            "the status of any curated Mega-Atlas problem. Matching solved flags are listed under "
+            "external_solved_signals and absent curated ids under retired_upstream_ids "
+            "for human review (links are title/identity-level, not statement-fidelity certifications)."
         ),
         "atlas_problems": len(atlas),
         "curated_programs_scanned": curated_progs_n,
         "matched_atlas_problems": len(matches),
         "curated_override_problems": curated_count,
         "external_solved_signals": solved_signals,
+        "retired_upstream_ids": sorted(retired_upstream_ids, key=lambda r: (r["atlas_id"], r["lts_id"])),
         "matches": matches,
     }
 
@@ -541,11 +550,30 @@ def render_report(snap: dict[str, Any], delta: dict[str, Any], crosswalk: dict[s
             out.append(
                 f"| `{s['atlas_id']}` | {s['atlas_name']} | [`{s['lts_id']}`]({s['url']}) | {s['program']} | `{s['relation']}` |"
             )
+    retired = crosswalk.get("retired_upstream_ids") or []
+    if retired:
+        out += [
+            "",
+            f"## Curated override ids absent from this catalogue snapshot ({len(retired)} — advisory, zero Atlas retirements)",
+            "",
+            "These `crosswalk_overrides.json` ids were not in the mirrored catalogue. "
+            "Absence can mean an upstream rename, a deletion, or a Left to Solve `settled` response. "
+            "No Mega-Atlas status was changed.",
+            "",
+            "| Atlas ID | Left to Solve ID | Reason |",
+            "|---|---|---|",
+        ]
+        for row in retired:
+            out.append(f"| `{row['atlas_id']}` | `{row['lts_id']}` | `{row.get('reason', '')}` |")
     out += [
         "",
         "## Field semantics",
         "",
-        "- `open` marks a problem Left to Solve classifies as open; `known` marks a statement whose answer is already known in the literature but formalized as a Lean proof target; `warmup` marks a smaller companion exercise; `unformalized` marks an entry without an upstream Lean statement.",
+        "- `open` marks a catalogue entry Left to Solve currently labels open. "
+        "`known` is an upstream kind label; on 2026-12-08 it still included statements whose category was `research open` "
+        "(Courtade–Kumar, the Barker sequence conjecture, and ten other `LTS-*` primaries), so it is not evidence that a Mega-Atlas problem is solved. "
+        "`warmup` marks a smaller companion exercise. `unformalized` marks an entry without an upstream Lean statement. "
+        "A curated override id missing from the catalogue is listed in `retired_upstream_ids` and does not change any Atlas status.",
         "- `Lean-stated` counts `open + known + warmup`. `Solved (by kind)` reports Left to Solve's own checker flag disaggregated by kind (for example, Millennium Prize `warmup: 2` reflects warmup targets, not solved Millennium Prize problems). Nothing here is re-verified by this repository.",
         "",
         "## Provenance, licensing & limits",

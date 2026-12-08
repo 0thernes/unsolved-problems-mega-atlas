@@ -68,10 +68,15 @@ def test_markdown_render_contains_pinned_commit_and_orcid():
 
 
 def test_scaffold_sovereign_bridge_creates_palomar_and_bridge_files(tmp_path: Path):
+    target_id = "Arxiv.2104.00502.barker_conjecture"
     dest = tmp_path / "barker-demo"
-    res = mst.scaffold_sovereign_bridge("Arxiv.2104.00502.barker_conjecture", dest)
-    assert res["target_id"] == "Arxiv.2104.00502.barker_conjecture"
-    assert res["kind"] == "open"
+    mirror_rec = next(r for r in mst.load_lean_stated_targets() if r.get("id") == target_id)
+    res = mst.scaffold_sovereign_bridge(target_id, dest)
+    assert res["target_id"] == target_id
+    # Kind is copied from the mirror. On 2026-12-08 Left to Solve labeled this target
+    # ``known`` while its category remained ``research open``; the Atlas row stays open.
+    assert res["kind"] == mirror_rec["kind"]
+    assert res["kind"] in {"open", "known", "warmup", "unformalized"}
     assert (dest / "lean" / "Challenge.lean").is_file()
     assert (dest / "lean" / "FormalConjecturesBridge.lean").is_file()
     assert (dest / "lean" / "Reduction.lean").is_file()
@@ -86,6 +91,7 @@ def test_scaffold_sovereign_bridge_creates_palomar_and_bridge_files(tmp_path: Pa
     assert mst.AUTHOR_ORCID in fyaml
     assert "Independent Researcher" in fyaml
     assert "0thernes LLC" not in fyaml
+    assert f"kind: {json.dumps(res['kind'])}" in fyaml
 
 
 def test_scaffold_rejects_unknown_target_id(tmp_path: Path):
@@ -133,7 +139,7 @@ def test_scaffold_escapes_quotes_and_sanitizes_project_name(tmp_path: Path):
     row = {
         "id": "Demo.quoted_problem",
         "title": 'The "Quoted" \\ Conjecture',
-        "kind": "open",
+        "kind": "known",
         "difficulty": 50,
         "fields": [],
         "solved": False,
@@ -144,6 +150,7 @@ def test_scaffold_escapes_quotes_and_sanitizes_project_name(tmp_path: Path):
     dest = tmp_path / "out"
     res = mst.scaffold_sovereign_bridge("Demo.quoted_problem", dest, mirror_dir=mirror, project_name="99-bad name!")
     assert res["project_name"] == "T_99_bad_name_"
+    assert res["kind"] == "known"
     fyaml = (dest / "formalization.yaml").read_text(encoding="utf-8")
     assert r'title: "The \"Quoted\" \\ Conjecture — Sovereign Formalization"' in fyaml
     ch = (dest / "lean" / "Challenge.lean").read_text(encoding="utf-8")

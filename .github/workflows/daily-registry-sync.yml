@@ -45,7 +45,7 @@ jobs:
           python scripts/sync_lefttosolve.py --offline
           python scripts/sync_external_registries.py --offline
           pytest tests/ -q
-          python -c "import subprocess, pathlib; files = subprocess.check_output(['git','ls-files','--others','--cached','--exclude-standard','data/external']).decode().splitlines(); big = [f for f in files if pathlib.Path(f).stat().st_size >= 5*1024*1024]; assert not big, big; print(f'PASS: {len(files)} mirror files < 5 MB')"
+          python -c "import subprocess, pathlib; files = subprocess.check_output(['git','ls-files','--others','--cached','--exclude-standard','data/external']).decode().splitlines(); present = [f for f in files if pathlib.Path(f).is_file()]; big = [f for f in present if pathlib.Path(f).stat().st_size >= 5*1024*1024]; assert not big, big; print(f'PASS: {len(present)} mirror files < 5 MB')"
       - name: Commit & push daily mirror + telemetry straight to main (outside frozen CHECKSUMS.sha256)
         id: commit
         run: |

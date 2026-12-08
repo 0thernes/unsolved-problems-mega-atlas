@@ -56,8 +56,35 @@ def test_html_dashboard_has_strict_csp_and_disaggregated_fields():
     assert "not affiliated" in html_text.lower()
 
 
+# Famous problems used as crosswalk anchors. An anchor is required only while at
+# least one of its curated upstream ids is still in the mirror. Catalogue removal
+# (HTTP 410/404) drops the anchor without retiring the Atlas row. QC-037's ids
+# left the catalogue on 2026-11-26/2026-12-07; the other seven were still present
+# on 2026-12-08. The floor below survives one further anchor retirement.
+_CROSSWALK_ANCHORS = (
+    "CS-001", "NT-003", "NT-005", "NT-006", "ANL-001", "QC-037", "COMB-050", "XNT-027",
+)
+
+
+def _mirror_ids() -> set[str]:
+    ids: set[str] = set()
+    for jl in sorted(lts.PROGRAM_DIR.glob("*.jsonl")):
+        for ln in jl.read_text(encoding="utf-8").splitlines():
+            if ln.strip():
+                ids.add(str(json.loads(ln)["id"]))
+    return ids
+
+
+def _override_id(entry: str | dict) -> str:
+    if isinstance(entry, str):
+        return entry
+    return str(entry["id"])
+
+
 def test_crosswalk_carries_kind_solved_and_advisory_policy():
     cw = json.loads(lts.CROSSWALK.read_text(encoding="utf-8"))
+    include = json.loads((lts.OUT_DIR / "crosswalk_overrides.json").read_text(encoding="utf-8"))["include"]
+    mirror_ids = _mirror_ids()
     assert cw["status"] == "ok"
     assert cw["atlas_problems"] == 2006
     assert cw["matched_atlas_problems"] == len(cw["matches"])
@@ -66,13 +93,44 @@ def test_crosswalk_carries_kind_solved_and_advisory_policy():
     assert "Advisory only" in cw["policy"]
     assert isinstance(cw["external_solved_signals"], list)
     matched_ids = {m["atlas_id"] for m in cw["matches"]}
-    assert {"CS-001", "NT-003", "NT-005", "NT-006", "ANL-001", "QC-037", "COMB-050", "XNT-027"}.issubset(matched_ids)
+    live_atlas = {
+        aid for aid, entries in include.items()
+        if any(_override_id(e) in mirror_ids for e in entries)
+    }
+    # Every curated override whose upstream id is still in the catalogue must be crosswalked.
+    # Ids that have left the catalogue are not required, so a legitimate retirement does not fail CI.
+    assert live_atlas.issubset(matched_ids)
+    assert cw["curated_override_problems"] == len(live_atlas)
+    matched_anchors = [aid for aid in _CROSSWALK_ANCHORS if aid in matched_ids]
+    for aid in _CROSSWALK_ANCHORS:
+        if aid not in matched_ids:
+            assert aid not in live_atlas, f"{aid} still has a live upstream id but dropped out of the crosswalk"
+    assert len(matched_anchors) >= 6, f"too many anchor problems left the crosswalk: {matched_anchors}"
     # Explicit false-positive exclusions must not leak back in
     assert "GEO-039" not in matched_ids
     assert "GR-018" not in matched_ids
+    if "retired_upstream_ids" in cw:
+        retired = cw["retired_upstream_ids"]
+        assert isinstance(retired, list)
+        retired_pairs = {(r["atlas_id"], r["lts_id"]) for r in retired}
+        for aid, entries in include.items():
+            for entry in entries:
+                iid = _override_id(entry)
+                if iid not in mirror_ids:
+                    assert (aid, iid) in retired_pairs, f"absent override {aid}/{iid} was not recorded"
+    else:
+        # Snapshot written before retired_upstream_ids existed: every curated id is still mirrored.
+        missing = [
+            (aid, _override_id(entry))
+            for aid, entries in include.items()
+            for entry in entries
+            if _override_id(entry) not in mirror_ids
+        ]
+        assert not missing, missing
     for m in cw["matches"]:
         for c in m["lefttosolve"]:
-            assert "kind" in c and "solved" in c and isinstance(c["solved"], bool)
+            assert "kind" in c and c["kind"] in lts.KINDS
+            assert "solved" in c and isinstance(c["solved"], bool)
             assert c.get("relation") in {"primary", "variant", "related"}
             assert c.get("via") in {"normalized-title", "curated-override"}
 
@@ -190,8 +248,12 @@ def test_mcp_tool_query_lefttosolve_summary_search_and_crosswalk():
         "query_lefttosolve_programs",
         {"action": "search", "program": "Millennium", "query": "Riemann", "limit": 10},
     )
-    assert search["programs_searched"] == 1
+    # Substring filter. "Millennium Prize" and "Related to the Millennium Prize problems"
+    # both match; a new similarly named front must not fail this check.
+    assert 1 <= search["programs_searched"] < summary["program_count"]
     assert search["total_matches"] >= 1
+    assert search["results"]
+    assert all("millennium" in r["program"].lower() for r in search["results"])
     assert all(r["url"].startswith("https://lefttosolve.com/p/") for r in search["results"])
 
     cw = mcp.dispatch_tool("query_lefttosolve_programs", {"action": "crosswalk", "atlas_id": "NT-005"})
@@ -208,6 +270,24 @@ def test_expanded_external_registry_program_parser():
     assert len(parsed) == 1
     assert parsed[0]["program"] == "Millennium Prize"
     assert (parsed[0]["targets"], parsed[0]["open"], parsed[0]["solved_here"]) == (21, 14, 7)
+
+
+def test_absent_curated_override_is_recorded_without_changing_policy():
+    """Dropping a live override id must be recorded and must not rewrite Atlas status."""
+    programs, _, _ = lts.load_committed_by_program()
+    dropped = "itp-courtade-kumar"
+    trimmed = {
+        name: [it for it in items if it["id"] != dropped]
+        for name, items in programs.items()
+    }
+    cw = lts.build_crosswalk(trimmed)
+    retired = {(r["atlas_id"], r["lts_id"], r["reason"]) for r in cw["retired_upstream_ids"]}
+    assert ("LTS-004", dropped, "absent-from-catalogue") in retired
+    assert cw["status"] == "ok"
+    assert "Advisory only" in cw["policy"]
+    assert "never modifies" in cw["policy"]
+    # The generator does not emit an Atlas status field at all.
+    assert "status_2026" not in cw
 
 
 def test_mcp_query_lefttosolve_rejects_oversized_filter_strings():

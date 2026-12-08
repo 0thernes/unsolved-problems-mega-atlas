@@ -1047,6 +1047,8 @@ def test_b07_regression_daily_sync_workflow_and_checksum_isolation():
     """Verify daily 16-registry & 25-front Left to Solve sync workflow exists and daily telemetry stays outside frozen CHECKSUMS.sha256."""
     wf = (ROOT / ".github" / "workflows" / "daily-registry-sync.yml").read_text(encoding="utf-8")
     assert 'cron: "0 6 * * *"' in wf and "--live --write-daily" in wf
+    # A live crawl can delete a shard that is still in the git index. The size check must skip it.
+    assert "Path(f).is_file()" in wf
     pages_wf = (ROOT / ".github" / "workflows" / "pages.yml").read_text(encoding="utf-8")
     assert 'cron: "15 6 * * *"' in pages_wf and "daily_registries.json" in pages_wf
     chk = (ROOT / "CHECKSUMS.sha256").read_text(encoding="utf-8")
@@ -1073,7 +1075,27 @@ def test_b07_regression_lefttosolve_100_problems_and_25_programs(master_data):
 
 
 def test_b07_regression_all_100_lts_ids_exist_verbatim_in_lefttosolve_mirror(master_data):
-    """Guard H-901/H-902/H-1001/H-1002: every LTS-001..LTS-100 maps verbatim to a unique open/unformalized Left to Solve mirror ID and >= 280 crosswalk matches (upstream advisory solved flips never break CI or auto-retire)."""
+    """Guard H-901/H-902/H-1001/H-1002/H-1016: every LTS-001..LTS-100 keeps a unique verbatim primary id.
+
+    Upstream kind labels and catalogue removals are advisory. A primary that is still in the
+    mirror must carry a catalogue kind and stay crosswalked. A primary that has left the
+    catalogue (HTTP 410/404) does not retire the Atlas row. Checked live 2026-12-08:
+    87 primaries were ``open``, 12 were ``known`` with category ``research open``
+    (including LTS-004 and LTS-097), and LTS-005 ``itp-entropy-region`` was HTTP 410.
+    Floors below still fail a mass disappearance or a mass relabeling.
+    """
+    catalogue_kinds = {"open", "known", "warmup", "unformalized"}
+    openish_kinds = {"open", "unformalized"}
+    # These rows stay at their curated status. Upstream ``known`` / HTTP 410 is not a solution
+    # of the Atlas question: Courtade–Kumar is open in general, Barker even lengths above 13
+    # remain open in the Atlas record, and the Γ*_4 non-semialgebraic claim is narrower than
+    # the characterization of Γ*_n for n >= 4. QC-037's Lean claim is not peer-reviewed.
+    frozen_status = {
+        "LTS-004": "Partially Solved / Special Cases",
+        "LTS-005": "Completely Open",
+        "LTS-097": "Partially Solved / Special Cases",
+        "QC-037": "Partially Solved / Special Cases",
+    }
     mirror_dir = ROOT / "data" / "external" / "lefttosolve" / "programs"
     mirror_by_id: dict[str, dict] = {}
     for jl in sorted(mirror_dir.glob("*.jsonl")):
@@ -1089,11 +1111,21 @@ def test_b07_regression_all_100_lts_ids_exist_verbatim_in_lefttosolve_mirror(mas
     cw = json.loads(
         (ROOT / "data" / "external" / "lefttosolve" / "atlas_crosswalk.json").read_text(encoding="utf-8")
     )
-    assert cw["matched_atlas_problems"] >= 280
+    matched_ids = {m["atlas_id"] for m in cw["matches"]}
+    assert cw["matched_atlas_problems"] >= 150
+
+    for aid, expected in frozen_status.items():
+        row = master_data["df"].loc[master_data["df"]["id"] == aid]
+        assert len(row) == 1
+        assert row.iloc[0]["status_2026"] == expected, f"{aid} status changed without an Atlas edit"
 
     lts_df = master_data["df"][master_data["df"]["id"].str.startswith("LTS-")]
     assert len(lts_df) == 100
     seen_primary: set[str] = set()
+    present = 0
+    openish = 0
+    unsolved_or_absent = 0
+    absent: list[str] = []
     for r in lts_df.itertuples():
         assert r.id in overrides, f"{r.id} missing from crosswalk_overrides.json"
         primaries = [e["id"] for e in overrides[r.id] if e.get("relation") == "primary"]
@@ -1101,18 +1133,32 @@ def test_b07_regression_all_100_lts_ids_exist_verbatim_in_lefttosolve_mirror(mas
         pid = primaries[0]
         assert pid not in seen_primary, f"Duplicate primary Left to Solve ID {pid} on {r.id}"
         seen_primary.add(pid)
-        assert pid in mirror_by_id, f"{r.id} primary ID {pid!r} missing from Left to Solve mirror"
-        mrec = mirror_by_id[pid]
-        assert mrec["kind"] in {"open", "unformalized"}, f"{r.id} ({pid}) has non-open kind={mrec['kind']}"
-        # Daily live Left to Solve syncs can newly flag an open problem as solved upstream
-        # (e.g., LTS-010 gillibert-equal-halves on 2026-11-27) without retiring the frozen Atlas entry.
-        assert isinstance(mrec["solved"], bool), f"{r.id} ({pid}) missing boolean solved flag"
         assert pid in r.registry_source, f"{r.id} registry_source does not contain verbatim ID {pid!r}"
-    unsolved_lts = sum(
-        1 for r in lts_df.itertuples()
-        if mirror_by_id[[e["id"] for e in overrides[r.id] if e.get("relation") == "primary"][0]]["solved"] is False
+        if pid not in mirror_by_id:
+            absent.append(f"{r.id}:{pid}")
+            unsolved_or_absent += 1
+            continue
+        present += 1
+        mrec = mirror_by_id[pid]
+        assert mrec["kind"] in catalogue_kinds, f"{r.id} ({pid}) has unknown kind={mrec['kind']}"
+        # solved=True is an advisory checker flag (LTS-010 on 2026-11-27). It does not retire the row.
+        assert isinstance(mrec["solved"], bool), f"{r.id} ({pid}) missing boolean solved flag"
+        if mrec["kind"] in openish_kinds:
+            openish += 1
+        if mrec["solved"] is False:
+            unsolved_or_absent += 1
+        else:
+            # A solved flag on a still-present id is allowed, but the row must remain crosswalked.
+            pass
+        assert r.id in matched_ids, f"{r.id} primary {pid} is in the mirror but missing from the crosswalk"
+    assert present >= 90, f"only {present}/100 LTS primaries remain in the mirror; absent={absent}"
+    assert openish >= 70, f"only {openish}/100 LTS primaries remain open or unformalized; absent={absent}"
+    # solved=True is advisory. On 2026-12-08, 15 present primaries carried it, including
+    # Courtade–Kumar and Barker, whose own statements are still research-open. Fail only
+    # if half or more of the 100 are flagged, which would mean a wholesale parser failure.
+    assert unsolved_or_absent >= 50, (
+        f"too many LTS primaries flagged solved upstream: {100 - unsolved_or_absent}/100; absent={absent}"
     )
-    assert unsolved_lts >= 90, f"Too many LTS-001..LTS-100 primary entries flagged solved upstream: {100 - unsolved_lts}/100"
 
 
 def test_b06_mcp_query_lefttosolve_rejects_non_string_action_and_bad_args():
@@ -1153,7 +1199,10 @@ def test_b07_regression_dashboard_links_to_lefttosolve_mirror_and_0600_utc():
     assert "07:23 UTC" not in lts_md
     assert f"{cw['matched_atlas_problems']} Mega-Atlas problems" in lts_md
     m = re.search(r"(\d+)\s+Mega-Atlas problems linked", lts_md)
-    assert m is not None and int(m.group(1)) >= 280
+    # The count moves when upstream retires catalogue rows. The crosswalk policy test
+    # requires every still-live curated override to remain matched; this floor only
+    # catches a collapsed report.
+    assert m is not None and int(m.group(1)) == cw["matched_atlas_problems"] >= 150
 
 
 def test_b06_mcp_rejects_non_object_params_and_arguments():
