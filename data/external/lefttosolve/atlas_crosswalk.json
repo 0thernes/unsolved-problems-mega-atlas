@@ -2124,7 +2124,7 @@
           "id": "wpc-homological-mirror-symmetry",
           "title": "Kontsevich's homological mirror symmetry conjecture",
           "program": "Wikipedia (not formalized)",
-          "kind": "unformalized",
+          "kind": "open",
           "solved": false,
           "relation": "primary",
           "via": "curated-override",

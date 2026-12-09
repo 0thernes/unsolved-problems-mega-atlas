@@ -2,7 +2,7 @@
   "schema_version": "1.0.0",
   "source": "https://lefttosolve.com/programs",
   "api": "https://lefttosolve.com/api/problems",
-  "retrieved_utc": "2026-12-08T06:24:56Z",
+  "retrieved_utc": "2026-12-09T06:29:31Z",
   "kept_fields": [
     "id",
     "title",
@@ -17,21 +17,21 @@
   "crosswalk_matches": 282,
   "solved_by_kind": {
     "open": 3091,
-    "known": 8494,
+    "known": 8589,
     "warmup": 82,
     "unformalized": 0
   },
-  "reported_total": 62720,
-  "fetched_total": 62720,
+  "reported_total": 62730,
+  "fetched_total": 62730,
   "upstream": {
     "repo": "https://github.com/google-deepmind/formal-conjectures",
     "commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53"
   },
   "catalog": {
-    "open": 35458,
-    "known": 8799,
+    "open": 36123,
+    "known": 8891,
     "warmup": 82,
-    "unformalized": 18381
+    "unformalized": 17634
   },
   "reported_program_totals": {
     "AI Science Tracker (Marcello Pichini)": 23,
@@ -51,7 +51,7 @@
     "Mathematics Stack Exchange (not formalized)": 392,
     "Millennium Prize": 6,
     "OEIS": 461,
-    "OEIS conjectures (not formalized)": 18422,
+    "OEIS conjectures (not formalized)": 18432,
     "Open Problem Garden": 316,
     "Open Quantum Problems": 20,
     "Open problems in information theory (gokhanmergen)": 6,
@@ -74,16 +74,16 @@
       "url": "https://lefttosolve.com/programs/MathOverflow%20%28not%20formalized%29",
       "total": 35753,
       "by_kind": {
-        "open": 16955,
-        "known": 1455,
+        "open": 17578,
+        "known": 1505,
         "warmup": 0,
-        "unformalized": 17343
+        "unformalized": 16670
       },
-      "formalized_in_lean": 18410,
-      "solved": 1713,
+      "formalized_in_lean": 19083,
+      "solved": 1761,
       "solved_by_kind": {
         "open": 286,
-        "known": 1427,
+        "known": 1475,
         "warmup": 0,
         "unformalized": 0
       },
@@ -105,18 +105,18 @@
       "program": "OEIS conjectures (not formalized)",
       "slug": "oeis-conjectures-not-formalized",
       "url": "https://lefttosolve.com/programs/OEIS%20conjectures%20%28not%20formalized%29",
-      "total": 18422,
+      "total": 18432,
       "by_kind": {
-        "open": 13598,
-        "known": 4541,
+        "open": 13601,
+        "known": 4581,
         "warmup": 0,
-        "unformalized": 283
+        "unformalized": 250
       },
-      "formalized_in_lean": 18139,
-      "solved": 7224,
+      "formalized_in_lean": 18182,
+      "solved": 7263,
       "solved_by_kind": {
         "open": 2713,
-        "known": 4511,
+        "known": 4550,
         "warmup": 0,
         "unformalized": 0
       },
@@ -139,16 +139,16 @@
       "url": "https://lefttosolve.com/programs/arXiv%20abstracts%20%28not%20formalized%29",
       "total": 3367,
       "by_kind": {
-        "open": 2269,
-        "known": 429,
+        "open": 2305,
+        "known": 430,
         "warmup": 0,
-        "unformalized": 669
+        "unformalized": 632
       },
-      "formalized_in_lean": 2698,
-      "solved": 452,
+      "formalized_in_lean": 2735,
+      "solved": 454,
       "solved_by_kind": {
         "open": 28,
-        "known": 424,
+        "known": 426,
         "warmup": 0,
         "unformalized": 0
       },
@@ -171,16 +171,16 @@
       "url": "https://lefttosolve.com/programs/Erd%C5%91s%20Problems",
       "total": 2068,
       "by_kind": {
-        "open": 729,
-        "known": 1325,
+        "open": 730,
+        "known": 1324,
         "warmup": 14,
         "unformalized": 0
       },
       "formalized_in_lean": 2068,
-      "solved": 1275,
+      "solved": 1276,
       "solved_by_kind": {
         "open": 11,
-        "known": 1250,
+        "known": 1251,
         "warmup": 14,
         "unformalized": 0
       },
@@ -209,10 +209,10 @@
         "unformalized": 0
       },
       "formalized_in_lean": 614,
-      "solved": 236,
+      "solved": 237,
       "solved_by_kind": {
         "open": 2,
-        "known": 229,
+        "known": 230,
         "warmup": 5,
         "unformalized": 0
       },
@@ -299,12 +299,12 @@
       "url": "https://lefttosolve.com/programs/Wikipedia%20list%20%28not%20formalized%29",
       "total": 323,
       "by_kind": {
-        "open": 274,
+        "open": 275,
         "known": 32,
         "warmup": 0,
-        "unformalized": 17
+        "unformalized": 16
       },
-      "formalized_in_lean": 306,
+      "formalized_in_lean": 307,
       "solved": 22,
       "solved_by_kind": {
         "open": 0,
@@ -331,16 +331,16 @@
       "url": "https://lefttosolve.com/programs/Open%20Problem%20Garden",
       "total": 316,
       "by_kind": {
-        "open": 229,
-        "known": 83,
+        "open": 228,
+        "known": 84,
         "warmup": 0,
         "unformalized": 4
       },
       "formalized_in_lean": 312,
-      "solved": 82,
+      "solved": 83,
       "solved_by_kind": {
         "open": 9,
-        "known": 73,
+        "known": 74,
         "warmup": 0,
         "unformalized": 0
       },
@@ -401,10 +401,10 @@
         "unformalized": 0
       },
       "formalized_in_lean": 180,
-      "solved": 81,
+      "solved": 83,
       "solved_by_kind": {
         "open": 2,
-        "known": 74,
+        "known": 76,
         "warmup": 5,
         "unformalized": 0
       },
@@ -427,12 +427,12 @@
       "url": "https://lefttosolve.com/programs/Erd%C5%91s%20Problems%20%28not%20formalized%29",
       "total": 116,
       "by_kind": {
-        "open": 73,
+        "open": 74,
         "known": 39,
         "warmup": 0,
-        "unformalized": 4
+        "unformalized": 3
       },
-      "formalized_in_lean": 112,
+      "formalized_in_lean": 113,
       "solved": 39,
       "solved_by_kind": {
         "open": 0,
@@ -491,12 +491,12 @@
       "url": "https://lefttosolve.com/programs/Wikipedia%20%28not%20formalized%29",
       "total": 60,
       "by_kind": {
-        "open": 44,
+        "open": 45,
         "known": 9,
         "warmup": 0,
-        "unformalized": 7
+        "unformalized": 6
       },
-      "formalized_in_lean": 53,
+      "formalized_in_lean": 54,
       "solved": 7,
       "solved_by_kind": {
         "open": 0,
@@ -645,16 +645,16 @@
       "url": "https://lefttosolve.com/programs/AI%20Science%20Tracker%20%28Marcello%20Pichini%29",
       "total": 23,
       "by_kind": {
-        "open": 22,
-        "known": 1,
+        "open": 21,
+        "known": 2,
         "warmup": 0,
         "unformalized": 0
       },
       "formalized_in_lean": 23,
-      "solved": 1,
+      "solved": 2,
       "solved_by_kind": {
         "open": 0,
-        "known": 1,
+        "known": 2,
         "warmup": 0,
         "unformalized": 0
       },
@@ -773,12 +773,12 @@
       "url": "https://lefttosolve.com/programs/Literature%20%28not%20formalized%29",
       "total": 14,
       "by_kind": {
-        "open": 12,
+        "open": 13,
         "known": 0,
         "warmup": 0,
-        "unformalized": 2
+        "unformalized": 1
       },
-      "formalized_in_lean": 12,
+      "formalized_in_lean": 13,
       "solved": 0,
       "solved_by_kind": {
         "open": 0,
