@@ -1,364 +1,318 @@
 {
-  "retrieved_utc": "2026-12-09T06:29:31Z",
-  "reported_total": 62730,
+  "retrieved_utc": "2026-12-10T06:28:11Z",
+  "reported_total": 62736,
   "baseline_present": true,
-  "added": 10,
+  "added": 6,
   "removed": 0,
-  "newly_solved": 89,
-  "kind_changes": 831,
+  "newly_solved": 47,
+  "kind_changes": 1803,
   "program_moves": 0,
   "added_sample": [
-    "oeis-a013640",
-    "oeis-a023199",
-    "oeis-a133575",
-    "oeis-a181311",
-    "oeis-a189124",
-    "oeis-a189125",
-    "oeis-a245219",
-    "oeis-a272606",
-    "oeis-a275888",
-    "oeis-a334701"
+    "mo-482126",
+    "oeis-a173419",
+    "oeis-a189123",
+    "oeis-a260481",
+    "oeis-a325946",
+    "oeis-a386251"
   ],
   "removed_sample": [],
   "newly_solved_ids": [
-    "AlspachConjecture.alspach_conjecture",
-    "Erdos820.erdos_820.variants.erdos_lower",
-    "PartitionParity.subbarao.even",
-    "RiemannZetaMoments.moment_isEquiv-83",
-    "aist-optimal-komlos-constant",
-    "arxiv-1810.00993",
-    "arxiv-2311.10069",
-    "mo-109645",
-    "mo-130950",
-    "mo-133719",
-    "mo-199542",
-    "mo-200601",
-    "mo-211209",
-    "mo-219453",
-    "mo-219517",
-    "mo-235083",
-    "mo-242121",
-    "mo-249194",
-    "mo-268443",
-    "mo-293498",
-    "mo-300250",
-    "mo-307777",
-    "mo-324658",
-    "mo-327503",
-    "mo-32985",
-    "mo-332206",
-    "mo-332665",
-    "mo-334154",
-    "mo-348805",
-    "mo-352017",
-    "mo-359116",
-    "mo-359686",
-    "mo-361459",
-    "mo-368717",
-    "mo-402997",
-    "mo-404759",
-    "mo-416524",
-    "mo-418349",
-    "mo-419750",
-    "mo-433249",
-    "mo-446513",
-    "mo-453534",
-    "mo-454550",
-    "mo-456385",
-    "mo-467326",
-    "mo-471134",
-    "mo-483771",
-    "mo-500247",
-    "mo-504672",
-    "mo-515251",
-    "mo-72634",
-    "mo-77157",
-    "mo-78067",
-    "mo-81628",
-    "mo-92596",
-    "oeis-a038991",
-    "oeis-a058265",
-    "oeis-a067319",
-    "oeis-a082235",
-    "oeis-a097243",
-    "oeis-a101992",
-    "oeis-a104310",
-    "oeis-a146304",
-    "oeis-a207397",
-    "oeis-a208895",
-    "oeis-a213340",
-    "oeis-a243485",
-    "oeis-a250404",
-    "oeis-a258666",
-    "oeis-a262599",
-    "oeis-a263716",
-    "oeis-a271942",
-    "oeis-a273595",
-    "oeis-a280580",
-    "oeis-a302641",
-    "oeis-a303539",
-    "oeis-a323741",
-    "oeis-a342092",
-    "oeis-a350455",
-    "oeis-a363184",
-    "oeis-a363411",
-    "oeis-a366417",
-    "oeis-a367621",
-    "oeis-a371699",
-    "oeis-a380274",
-    "oeis-a381365",
-    "oeis-a386477",
-    "oeis-a392534",
-    "opg-point-sets-with-no-empty-pentagon"
+    "Erdos1.erdos_1.variants.least_N_9",
+    "Erdos687.erdos_687.variants.fgkmt",
+    "Green17.green_17.variants.bklm",
+    "Green65.green_65.variants.prime_minus_one",
+    "PartitionParity.ahlgren.even",
+    "SerreMultiplicityConjectures.intersectionMultiplicity_pos_of_equalCharacteristic",
+    "arxiv-2005.07020",
+    "arxiv-2307.03570",
+    "mo-204740",
+    "mo-218919",
+    "mo-258557",
+    "mo-261315",
+    "mo-265088",
+    "mo-292506",
+    "mo-311275",
+    "mo-314948",
+    "mo-401707",
+    "mo-510730",
+    "oeis-a055186",
+    "oeis-a058953",
+    "oeis-a065105",
+    "oeis-a067433",
+    "oeis-a092967",
+    "oeis-a133411",
+    "oeis-a133575",
+    "oeis-a166483",
+    "oeis-a181311",
+    "oeis-a186311",
+    "oeis-a203077",
+    "oeis-a215041",
+    "oeis-a250405",
+    "oeis-a258665",
+    "oeis-a259558",
+    "oeis-a275885",
+    "oeis-a275888",
+    "oeis-a281508",
+    "oeis-a283431",
+    "oeis-a300792",
+    "oeis-a307616",
+    "oeis-a328538",
+    "oeis-a334701",
+    "oeis-a337479",
+    "oeis-a341756",
+    "oeis-a365265",
+    "oeis-a384149",
+    "oeis-a386760",
+    "wp-ehrhart-s-volume-conjecture"
   ],
   "kind_change_sample": [
     {
-      "id": "Erdos857.erdos_857",
-      "from": "known",
+      "id": "arxiv-1801.01942",
+      "from": "unformalized",
       "to": "open"
     },
     {
-      "id": "aist-optimal-komlos-constant",
+      "id": "arxiv-1801.08071",
+      "from": "unformalized",
+      "to": "open"
+    },
+    {
+      "id": "arxiv-1802.04227",
+      "from": "unformalized",
+      "to": "open"
+    },
+    {
+      "id": "arxiv-1802.08750",
+      "from": "unformalized",
+      "to": "open"
+    },
+    {
+      "id": "arxiv-1803.09804",
+      "from": "unformalized",
+      "to": "open"
+    },
+    {
+      "id": "arxiv-1804.01606",
+      "from": "unformalized",
+      "to": "open"
+    },
+    {
+      "id": "arxiv-1804.09945",
+      "from": "unformalized",
+      "to": "open"
+    },
+    {
+      "id": "arxiv-1805.09126",
+      "from": "unformalized",
+      "to": "open"
+    },
+    {
+      "id": "arxiv-1805.09535",
+      "from": "unformalized",
+      "to": "open"
+    },
+    {
+      "id": "arxiv-1806.10184",
+      "from": "unformalized",
+      "to": "open"
+    },
+    {
+      "id": "arxiv-1808.09393",
+      "from": "unformalized",
+      "to": "open"
+    },
+    {
+      "id": "arxiv-1809.06110",
+      "from": "unformalized",
+      "to": "open"
+    },
+    {
+      "id": "arxiv-1810.03178",
+      "from": "unformalized",
+      "to": "open"
+    },
+    {
+      "id": "arxiv-1810.03358",
+      "from": "unformalized",
+      "to": "open"
+    },
+    {
+      "id": "arxiv-1810.10402",
+      "from": "unformalized",
+      "to": "open"
+    },
+    {
+      "id": "arxiv-1811.06102",
+      "from": "unformalized",
+      "to": "open"
+    },
+    {
+      "id": "arxiv-1901.03787",
+      "from": "unformalized",
+      "to": "open"
+    },
+    {
+      "id": "arxiv-1902.01291",
+      "from": "unformalized",
+      "to": "open"
+    },
+    {
+      "id": "arxiv-1904.04481",
+      "from": "unformalized",
+      "to": "open"
+    },
+    {
+      "id": "arxiv-1904.05752",
+      "from": "unformalized",
+      "to": "open"
+    },
+    {
+      "id": "arxiv-1904.10315",
+      "from": "unformalized",
+      "to": "open"
+    },
+    {
+      "id": "arxiv-1905.00721",
+      "from": "unformalized",
+      "to": "open"
+    },
+    {
+      "id": "arxiv-1905.11390",
+      "from": "unformalized",
+      "to": "open"
+    },
+    {
+      "id": "arxiv-1906.09999",
+      "from": "unformalized",
+      "to": "open"
+    },
+    {
+      "id": "arxiv-1906.10655",
+      "from": "unformalized",
+      "to": "open"
+    },
+    {
+      "id": "arxiv-1907.00160",
+      "from": "unformalized",
+      "to": "open"
+    },
+    {
+      "id": "arxiv-1907.01667",
+      "from": "unformalized",
+      "to": "open"
+    },
+    {
+      "id": "arxiv-1907.04555",
+      "from": "unformalized",
+      "to": "open"
+    },
+    {
+      "id": "arxiv-1907.09338",
+      "from": "unformalized",
+      "to": "open"
+    },
+    {
+      "id": "arxiv-1909.04872",
+      "from": "unformalized",
+      "to": "open"
+    },
+    {
+      "id": "arxiv-1909.06914",
+      "from": "unformalized",
+      "to": "open"
+    },
+    {
+      "id": "arxiv-1909.08360",
+      "from": "unformalized",
+      "to": "open"
+    },
+    {
+      "id": "arxiv-1909.11247",
+      "from": "unformalized",
+      "to": "open"
+    },
+    {
+      "id": "arxiv-1910.04486",
+      "from": "unformalized",
+      "to": "open"
+    },
+    {
+      "id": "arxiv-1911.06580",
+      "from": "unformalized",
+      "to": "open"
+    },
+    {
+      "id": "arxiv-1912.08734",
+      "from": "unformalized",
+      "to": "open"
+    },
+    {
+      "id": "arxiv-2002.04445",
+      "from": "unformalized",
+      "to": "open"
+    },
+    {
+      "id": "arxiv-2002.04804",
+      "from": "unformalized",
+      "to": "open"
+    },
+    {
+      "id": "arxiv-2003.03889",
+      "from": "unformalized",
+      "to": "open"
+    },
+    {
+      "id": "arxiv-2003.05205",
+      "from": "unformalized",
+      "to": "open"
+    },
+    {
+      "id": "arxiv-2003.09584",
+      "from": "unformalized",
+      "to": "open"
+    },
+    {
+      "id": "arxiv-2003.11739",
+      "from": "unformalized",
+      "to": "open"
+    },
+    {
+      "id": "arxiv-2004.04553",
+      "from": "unformalized",
+      "to": "open"
+    },
+    {
+      "id": "arxiv-2004.11704",
+      "from": "unformalized",
+      "to": "open"
+    },
+    {
+      "id": "arxiv-2005.07020",
       "from": "open",
       "to": "known"
     },
     {
-      "id": "arxiv-1806.05168",
+      "id": "arxiv-2005.11661",
       "from": "unformalized",
       "to": "open"
     },
     {
-      "id": "arxiv-1808.02329",
+      "id": "arxiv-2006.10183",
       "from": "unformalized",
       "to": "open"
     },
     {
-      "id": "arxiv-1810.00993",
-      "from": "open",
-      "to": "known"
-    },
-    {
-      "id": "arxiv-1901.04453",
+      "id": "arxiv-2006.10209",
       "from": "unformalized",
       "to": "open"
     },
     {
-      "id": "arxiv-1902.10749",
+      "id": "arxiv-2007.03664",
       "from": "unformalized",
       "to": "open"
     },
     {
-      "id": "arxiv-1906.07856",
-      "from": "unformalized",
-      "to": "open"
-    },
-    {
-      "id": "arxiv-2001.04240",
-      "from": "unformalized",
-      "to": "open"
-    },
-    {
-      "id": "arxiv-2003.10731",
-      "from": "unformalized",
-      "to": "open"
-    },
-    {
-      "id": "arxiv-2006.04195",
-      "from": "unformalized",
-      "to": "open"
-    },
-    {
-      "id": "arxiv-2006.05362",
-      "from": "unformalized",
-      "to": "open"
-    },
-    {
-      "id": "arxiv-2007.06527",
-      "from": "unformalized",
-      "to": "open"
-    },
-    {
-      "id": "arxiv-2010.10766",
-      "from": "unformalized",
-      "to": "open"
-    },
-    {
-      "id": "arxiv-2101.07405",
-      "from": "unformalized",
-      "to": "open"
-    },
-    {
-      "id": "arxiv-2103.14143",
-      "from": "unformalized",
-      "to": "open"
-    },
-    {
-      "id": "arxiv-2207.02319",
-      "from": "unformalized",
-      "to": "open"
-    },
-    {
-      "id": "arxiv-2210.10159",
-      "from": "unformalized",
-      "to": "open"
-    },
-    {
-      "id": "arxiv-2210.13935",
-      "from": "unformalized",
-      "to": "open"
-    },
-    {
-      "id": "arxiv-2212.08422",
-      "from": "unformalized",
-      "to": "open"
-    },
-    {
-      "id": "arxiv-2303.14266",
-      "from": "unformalized",
-      "to": "open"
-    },
-    {
-      "id": "arxiv-2304.04329",
-      "from": "unformalized",
-      "to": "open"
-    },
-    {
-      "id": "arxiv-2305.08580",
-      "from": "unformalized",
-      "to": "open"
-    },
-    {
-      "id": "arxiv-2306.10633",
-      "from": "unformalized",
-      "to": "open"
-    },
-    {
-      "id": "arxiv-2306.17377",
-      "from": "unformalized",
-      "to": "open"
-    },
-    {
-      "id": "arxiv-2309.12522",
-      "from": "unformalized",
-      "to": "open"
-    },
-    {
-      "id": "arxiv-2309.13663",
-      "from": "unformalized",
-      "to": "open"
-    },
-    {
-      "id": "arxiv-2310.19648",
-      "from": "unformalized",
-      "to": "open"
-    },
-    {
-      "id": "arxiv-2311.06526",
-      "from": "unformalized",
-      "to": "open"
-    },
-    {
-      "id": "arxiv-2311.07974",
-      "from": "unformalized",
-      "to": "open"
-    },
-    {
-      "id": "arxiv-2405.05677",
-      "from": "unformalized",
-      "to": "open"
-    },
-    {
-      "id": "arxiv-2407.00238",
-      "from": "unformalized",
-      "to": "open"
-    },
-    {
-      "id": "arxiv-2407.01341",
-      "from": "unformalized",
-      "to": "open"
-    },
-    {
-      "id": "arxiv-2407.09636",
-      "from": "unformalized",
-      "to": "open"
-    },
-    {
-      "id": "arxiv-2409.16234",
-      "from": "unformalized",
-      "to": "open"
-    },
-    {
-      "id": "arxiv-2501.00250",
-      "from": "unformalized",
-      "to": "open"
-    },
-    {
-      "id": "arxiv-2505.24387",
-      "from": "unformalized",
-      "to": "open"
-    },
-    {
-      "id": "arxiv-2511.16403",
-      "from": "unformalized",
-      "to": "open"
-    },
-    {
-      "id": "arxiv-2602.08153",
-      "from": "unformalized",
-      "to": "open"
-    },
-    {
-      "id": "arxiv-2610.37520",
-      "from": "unformalized",
-      "to": "open"
-    },
-    {
-      "id": "erdos-335",
-      "from": "unformalized",
-      "to": "open"
-    },
-    {
-      "id": "mo-102903",
-      "from": "unformalized",
-      "to": "open"
-    },
-    {
-      "id": "mo-103124",
-      "from": "unformalized",
-      "to": "open"
-    },
-    {
-      "id": "mo-103992",
-      "from": "unformalized",
-      "to": "open"
-    },
-    {
-      "id": "mo-104179",
-      "from": "unformalized",
-      "to": "open"
-    },
-    {
-      "id": "mo-104624",
-      "from": "unformalized",
-      "to": "open"
-    },
-    {
-      "id": "mo-105627",
-      "from": "unformalized",
-      "to": "open"
-    },
-    {
-      "id": "mo-106257",
-      "from": "unformalized",
-      "to": "open"
-    },
-    {
-      "id": "mo-108588",
-      "from": "unformalized",
-      "to": "open"
-    },
-    {
-      "id": "mo-108875",
+      "id": "arxiv-2007.12527",
       "from": "unformalized",
       "to": "open"
     }
