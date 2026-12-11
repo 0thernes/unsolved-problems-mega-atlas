@@ -27,7 +27,7 @@
 {"difficulty":60,"fields":["Geometry"],"id":"erdos-1208","kind":"open","prize":null,"solved":false,"title":"Erdős Problem 1208","url":"https://lefttosolve.com/p/erdos-1208"}
 {"difficulty":60,"fields":["Number Theory"],"id":"erdos-1212","kind":"open","prize":null,"solved":false,"title":"Erdős Problem 1212","url":"https://lefttosolve.com/p/erdos-1212"}
 {"difficulty":60,"fields":["Combinatorics","Logic & Foundations"],"id":"erdos-1218","kind":"open","prize":null,"solved":false,"title":"Erdős Problem 1218","url":"https://lefttosolve.com/p/erdos-1218"}
-{"difficulty":60,"fields":["Number Theory"],"id":"erdos-122","kind":"unformalized","prize":null,"solved":false,"title":"Erdős Problem 122","url":"https://lefttosolve.com/p/erdos-122"}
+{"difficulty":60,"fields":["Number Theory"],"id":"erdos-122","kind":"open","prize":null,"solved":false,"title":"Erdős Problem 122","url":"https://lefttosolve.com/p/erdos-122"}
 {"difficulty":60,"fields":["Combinatorics","Logic & Foundations"],"id":"erdos-1220","kind":"open","prize":null,"solved":false,"title":"Erdős Problem 1220","url":"https://lefttosolve.com/p/erdos-1220"}
 {"difficulty":60,"fields":["Combinatorics"],"id":"erdos-129","kind":"known","prize":null,"solved":true,"title":"Erdős Problem 129","url":"https://lefttosolve.com/p/erdos-129"}
 {"difficulty":60,"fields":["Combinatorics"],"id":"erdos-130","kind":"known","prize":null,"solved":true,"title":"Erdős Problem 130","url":"https://lefttosolve.com/p/erdos-130"}
@@ -61,7 +61,7 @@
 {"difficulty":60,"fields":["Number Theory"],"id":"erdos-411","kind":"open","prize":null,"solved":false,"title":"Erdős Problem 411","url":"https://lefttosolve.com/p/erdos-411"}
 {"difficulty":60,"fields":["Number Theory"],"id":"erdos-415","kind":"known","prize":null,"solved":true,"title":"Erdős Problem 415","url":"https://lefttosolve.com/p/erdos-415"}
 {"difficulty":60,"fields":["Number Theory"],"id":"erdos-431","kind":"open","prize":null,"solved":false,"title":"Erdős Problem 431","url":"https://lefttosolve.com/p/erdos-431"}
-{"difficulty":60,"fields":["Number Theory"],"id":"erdos-432","kind":"unformalized","prize":null,"solved":false,"title":"Erdős Problem 432","url":"https://lefttosolve.com/p/erdos-432"}
+{"difficulty":60,"fields":["Number Theory"],"id":"erdos-432","kind":"open","prize":null,"solved":false,"title":"Erdős Problem 432","url":"https://lefttosolve.com/p/erdos-432"}
 {"difficulty":60,"fields":["Number Theory"],"id":"erdos-451","kind":"open","prize":null,"solved":false,"title":"Erdős Problem 451","url":"https://lefttosolve.com/p/erdos-451"}
 {"difficulty":60,"fields":["Number Theory"],"id":"erdos-460","kind":"open","prize":null,"solved":false,"title":"Erdős Problem 460","url":"https://lefttosolve.com/p/erdos-460"}
 {"difficulty":60,"fields":["Number Theory"],"id":"erdos-468","kind":"known","prize":null,"solved":true,"title":"Erdős Problem 468","url":"https://lefttosolve.com/p/erdos-468"}
