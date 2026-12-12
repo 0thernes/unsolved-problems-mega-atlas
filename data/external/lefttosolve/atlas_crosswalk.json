@@ -98,6 +98,16 @@
       "url": "https://lefttosolve.com/p/wp-eilenberg-ganea-conjecture"
     },
     {
+      "atlas_id": "ALG-027",
+      "atlas_name": "Gromov's Residual Finiteness Problem for Hyperbolic Groups",
+      "lts_id": "HyperbolicGroupsResiduallyFinite.hyperbolic_exists_finiteIndex_ne_top",
+      "lts_title": "Residual finiteness of hyperbolic groups — hyperbolic exists finiteIndex ne top",
+      "program": "Other",
+      "kind": "known",
+      "relation": "primary",
+      "url": "https://lefttosolve.com/p/HyperbolicGroupsResiduallyFinite.hyperbolic_exists_finiteIndex_ne_top"
+    },
+    {
       "atlas_id": "ALG-045",
       "atlas_name": "Auslander-Reiten Conjecture",
       "lts_id": "AuslanderReiten.auslander_reiten.variants.normal",
@@ -236,6 +246,16 @@
       "kind": "known",
       "relation": "primary",
       "url": "https://lefttosolve.com/p/wp-second-neighborhood-problem"
+    },
+    {
+      "atlas_id": "XNT-001",
+      "atlas_name": "Erdős Problem #10 (All Integers as a Prime Plus a Bounded Number of Powers of Two)",
+      "lts_id": "Erdos10.erdos_10.variants.gallagher",
+      "lts_title": "Erdős Problem 10 — gallagher",
+      "program": "Erdős Problems",
+      "kind": "known",
+      "relation": "variant",
+      "url": "https://lefttosolve.com/p/Erdos10.erdos_10.variants.gallagher"
     },
     {
       "atlas_id": "XNT-003",
@@ -1908,7 +1928,7 @@
           "title": "Residual finiteness of hyperbolic groups — hyperbolic exists finiteIndex ne top",
           "program": "Other",
           "kind": "known",
-          "solved": false,
+          "solved": true,
           "relation": "primary",
           "via": "curated-override",
           "url": "https://lefttosolve.com/p/HyperbolicGroupsResiduallyFinite.hyperbolic_exists_finiteIndex_ne_top"
@@ -2141,7 +2161,7 @@
           "id": "wpc-syz-conjecture",
           "title": "Strominger–Yau–Zaslow (SYZ) conjecture",
           "program": "Wikipedia (not formalized)",
-          "kind": "unformalized",
+          "kind": "open",
           "solved": false,
           "relation": "primary",
           "via": "curated-override",
@@ -3824,7 +3844,7 @@
           "title": "Erdős Problem 10 — gallagher",
           "program": "Erdős Problems",
           "kind": "known",
-          "solved": false,
+          "solved": true,
           "relation": "variant",
           "via": "normalized-title",
           "url": "https://lefttosolve.com/p/Erdos10.erdos_10.variants.gallagher"

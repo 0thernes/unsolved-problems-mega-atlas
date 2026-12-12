@@ -2,7 +2,7 @@
   "schema_version": "1.0.0",
   "source": "https://lefttosolve.com/programs",
   "api": "https://lefttosolve.com/api/problems",
-  "retrieved_utc": "2026-12-11T06:29:11Z",
+  "retrieved_utc": "2026-12-12T06:24:22Z",
   "kept_fields": [
     "id",
     "title",
@@ -17,26 +17,26 @@
   "crosswalk_matches": 282,
   "solved_by_kind": {
     "open": 3091,
-    "known": 8652,
+    "known": 8660,
     "warmup": 82,
     "unformalized": 0
   },
-  "reported_total": 62744,
-  "fetched_total": 62744,
+  "reported_total": 62748,
+  "fetched_total": 62748,
   "upstream": {
     "repo": "https://github.com/google-deepmind/formal-conjectures",
     "commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53"
   },
   "catalog": {
-    "open": 39253,
-    "known": 8932,
+    "open": 40601,
+    "known": 8934,
     "warmup": 82,
-    "unformalized": 14477
+    "unformalized": 13131
   },
   "reported_program_totals": {
     "AI Science Tracker (Marcello Pichini)": 23,
     "Books": 26,
-    "Community proposals": 5,
+    "Community proposals": 7,
     "Conjectures of Luc Gillibert": 3,
     "Erdős Problems": 2068,
     "Erdős Problems (not formalized)": 116,
@@ -51,7 +51,7 @@
     "Mathematics Stack Exchange (not formalized)": 392,
     "Millennium Prize": 6,
     "OEIS": 461,
-    "OEIS conjectures (not formalized)": 18442,
+    "OEIS conjectures (not formalized)": 18444,
     "Open Problem Garden": 316,
     "Open Quantum Problems": 20,
     "Open problems in information theory (gokhanmergen)": 6,
@@ -74,12 +74,12 @@
       "url": "https://lefttosolve.com/programs/MathOverflow%20%28not%20formalized%29",
       "total": 35754,
       "by_kind": {
-        "open": 20270,
+        "open": 21557,
         "known": 1515,
         "warmup": 0,
-        "unformalized": 13969
+        "unformalized": 12682
       },
-      "formalized_in_lean": 21785,
+      "formalized_in_lean": 23072,
       "solved": 1774,
       "solved_by_kind": {
         "open": 286,
@@ -105,18 +105,18 @@
       "program": "OEIS conjectures (not formalized)",
       "slug": "oeis-conjectures-not-formalized",
       "url": "https://lefttosolve.com/programs/OEIS%20conjectures%20%28not%20formalized%29",
-      "total": 18442,
+      "total": 18444,
       "by_kind": {
-        "open": 13763,
-        "known": 4611,
+        "open": 13789,
+        "known": 4613,
         "warmup": 0,
-        "unformalized": 68
+        "unformalized": 42
       },
-      "formalized_in_lean": 18374,
-      "solved": 7303,
+      "formalized_in_lean": 18402,
+      "solved": 7305,
       "solved_by_kind": {
         "open": 2713,
-        "known": 4590,
+        "known": 4592,
         "warmup": 0,
         "unformalized": 0
       },
@@ -139,12 +139,12 @@
       "url": "https://lefttosolve.com/programs/arXiv%20abstracts%20%28not%20formalized%29",
       "total": 3367,
       "by_kind": {
-        "open": 2565,
+        "open": 2588,
         "known": 431,
         "warmup": 0,
-        "unformalized": 371
+        "unformalized": 348
       },
-      "formalized_in_lean": 2996,
+      "formalized_in_lean": 3019,
       "solved": 456,
       "solved_by_kind": {
         "open": 28,
@@ -177,10 +177,10 @@
         "unformalized": 0
       },
       "formalized_in_lean": 2068,
-      "solved": 1278,
+      "solved": 1280,
       "solved_by_kind": {
         "open": 11,
-        "known": 1253,
+        "known": 1255,
         "warmup": 14,
         "unformalized": 0
       },
@@ -267,12 +267,12 @@
       "url": "https://lefttosolve.com/programs/Mathematics%20Stack%20Exchange%20%28not%20formalized%29",
       "total": 392,
       "by_kind": {
-        "open": 260,
+        "open": 264,
         "known": 87,
         "warmup": 0,
-        "unformalized": 45
+        "unformalized": 41
       },
-      "formalized_in_lean": 347,
+      "formalized_in_lean": 351,
       "solved": 97,
       "solved_by_kind": {
         "open": 18,
@@ -299,16 +299,16 @@
       "url": "https://lefttosolve.com/programs/Wikipedia%20list%20%28not%20formalized%29",
       "total": 323,
       "by_kind": {
-        "open": 279,
+        "open": 281,
         "known": 32,
         "warmup": 0,
-        "unformalized": 12
+        "unformalized": 10
       },
-      "formalized_in_lean": 311,
-      "solved": 23,
+      "formalized_in_lean": 313,
+      "solved": 25,
       "solved_by_kind": {
         "open": 0,
-        "known": 23,
+        "known": 25,
         "warmup": 0,
         "unformalized": 0
       },
@@ -331,12 +331,12 @@
       "url": "https://lefttosolve.com/programs/Open%20Problem%20Garden",
       "total": 316,
       "by_kind": {
-        "open": 230,
+        "open": 231,
         "known": 84,
         "warmup": 0,
-        "unformalized": 2
+        "unformalized": 1
       },
-      "formalized_in_lean": 314,
+      "formalized_in_lean": 315,
       "solved": 83,
       "solved_by_kind": {
         "open": 9,
@@ -427,12 +427,12 @@
       "url": "https://lefttosolve.com/programs/Erd%C5%91s%20Problems%20%28not%20formalized%29",
       "total": 116,
       "by_kind": {
-        "open": 76,
+        "open": 77,
         "known": 39,
         "warmup": 0,
-        "unformalized": 1
+        "unformalized": 0
       },
-      "formalized_in_lean": 115,
+      "formalized_in_lean": 116,
       "solved": 39,
       "solved_by_kind": {
         "open": 0,
@@ -491,12 +491,12 @@
       "url": "https://lefttosolve.com/programs/Wikipedia%20%28not%20formalized%29",
       "total": 60,
       "by_kind": {
-        "open": 47,
+        "open": 48,
         "known": 9,
         "warmup": 0,
-        "unformalized": 4
+        "unformalized": 3
       },
-      "formalized_in_lean": 56,
+      "formalized_in_lean": 57,
       "solved": 7,
       "solved_by_kind": {
         "open": 0,
@@ -589,10 +589,10 @@
         "unformalized": 0
       },
       "formalized_in_lean": 29,
-      "solved": 14,
+      "solved": 16,
       "solved_by_kind": {
         "open": 2,
-        "known": 12,
+        "known": 14,
         "warmup": 0,
         "unformalized": 0
       },
@@ -773,12 +773,12 @@
       "url": "https://lefttosolve.com/programs/Literature%20%28not%20formalized%29",
       "total": 14,
       "by_kind": {
-        "open": 13,
+        "open": 14,
         "known": 0,
         "warmup": 0,
-        "unformalized": 1
+        "unformalized": 0
       },
-      "formalized_in_lean": 13,
+      "formalized_in_lean": 14,
       "solved": 0,
       "solved_by_kind": {
         "open": 0,
@@ -893,6 +893,38 @@
       ]
     },
     {
+      "program": "Community proposals",
+      "slug": "community-proposals",
+      "url": "https://lefttosolve.com/programs/Community%20proposals",
+      "total": 7,
+      "by_kind": {
+        "open": 3,
+        "known": 0,
+        "warmup": 0,
+        "unformalized": 4
+      },
+      "formalized_in_lean": 3,
+      "solved": 0,
+      "solved_by_kind": {
+        "open": 0,
+        "known": 0,
+        "warmup": 0,
+        "unformalized": 0
+      },
+      "with_prize": 0,
+      "mean_difficulty": 60.0,
+      "top_fields": [
+        "Combinatorics",
+        "Linear Algebra",
+        "Functional Analysis",
+        "Graph Theory",
+        "Group Theory"
+      ],
+      "files": [
+        "programs/community-proposals.jsonl"
+      ]
+    },
+    {
       "program": "Millennium Prize",
       "slug": "millennium-prize",
       "url": "https://lefttosolve.com/programs/Millennium%20Prize",
@@ -952,38 +984,6 @@
       ],
       "files": [
         "programs/open-problems-in-information-theory-gokhanmergen.jsonl"
-      ]
-    },
-    {
-      "program": "Community proposals",
-      "slug": "community-proposals",
-      "url": "https://lefttosolve.com/programs/Community%20proposals",
-      "total": 5,
-      "by_kind": {
-        "open": 1,
-        "known": 0,
-        "warmup": 0,
-        "unformalized": 4
-      },
-      "formalized_in_lean": 1,
-      "solved": 0,
-      "solved_by_kind": {
-        "open": 0,
-        "known": 0,
-        "warmup": 0,
-        "unformalized": 0
-      },
-      "with_prize": 0,
-      "mean_difficulty": 60.0,
-      "top_fields": [
-        "Combinatorics",
-        "Functional Analysis",
-        "Graph Theory",
-        "Group Theory",
-        "Harmonic Analysis"
-      ],
-      "files": [
-        "programs/community-proposals.jsonl"
       ]
     },
     {
