@@ -2,7 +2,7 @@
   "schema_version": "1.0.0",
   "source": "https://lefttosolve.com/programs",
   "api": "https://lefttosolve.com/api/problems",
-  "retrieved_utc": "2026-12-12T06:24:22Z",
+  "retrieved_utc": "2026-12-13T06:27:03Z",
   "kept_fields": [
     "id",
     "title",
@@ -16,8 +16,8 @@
   "policy": "Metadata mirror only; no statement excerpts; never mutates the frozen Mega-Atlas dataset.",
   "crosswalk_matches": 282,
   "solved_by_kind": {
-    "open": 3091,
-    "known": 8660,
+    "open": 3133,
+    "known": 8680,
     "warmup": 82,
     "unformalized": 0
   },
@@ -28,15 +28,15 @@
     "commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53"
   },
   "catalog": {
-    "open": 40601,
-    "known": 8934,
+    "open": 41381,
+    "known": 8963,
     "warmup": 82,
-    "unformalized": 13131
+    "unformalized": 12322
   },
   "reported_program_totals": {
     "AI Science Tracker (Marcello Pichini)": 23,
     "Books": 26,
-    "Community proposals": 7,
+    "Community proposals": 8,
     "Conjectures of Luc Gillibert": 3,
     "Erdős Problems": 2068,
     "Erdős Problems (not formalized)": 116,
@@ -47,7 +47,7 @@
     "Literature (not formalized)": 14,
     "Litt's Problems": 3,
     "MathOverflow": 21,
-    "MathOverflow (not formalized)": 35754,
+    "MathOverflow (not formalized)": 35753,
     "Mathematics Stack Exchange (not formalized)": 392,
     "Millennium Prize": 6,
     "OEIS": 461,
@@ -72,18 +72,18 @@
       "program": "MathOverflow (not formalized)",
       "slug": "mathoverflow-not-formalized",
       "url": "https://lefttosolve.com/programs/MathOverflow%20%28not%20formalized%29",
-      "total": 35754,
+      "total": 35753,
       "by_kind": {
-        "open": 21557,
-        "known": 1515,
+        "open": 22334,
+        "known": 1528,
         "warmup": 0,
-        "unformalized": 12682
+        "unformalized": 11891
       },
-      "formalized_in_lean": 23072,
-      "solved": 1774,
+      "formalized_in_lean": 23862,
+      "solved": 1791,
       "solved_by_kind": {
-        "open": 286,
-        "known": 1488,
+        "open": 291,
+        "known": 1500,
         "warmup": 0,
         "unformalized": 0
       },
@@ -107,16 +107,16 @@
       "url": "https://lefttosolve.com/programs/OEIS%20conjectures%20%28not%20formalized%29",
       "total": 18444,
       "by_kind": {
-        "open": 13789,
-        "known": 4613,
+        "open": 13792,
+        "known": 4619,
         "warmup": 0,
-        "unformalized": 42
+        "unformalized": 33
       },
-      "formalized_in_lean": 18402,
-      "solved": 7305,
+      "formalized_in_lean": 18411,
+      "solved": 7333,
       "solved_by_kind": {
-        "open": 2713,
-        "known": 4592,
+        "open": 2737,
+        "known": 4596,
         "warmup": 0,
         "unformalized": 0
       },
@@ -139,15 +139,15 @@
       "url": "https://lefttosolve.com/programs/arXiv%20abstracts%20%28not%20formalized%29",
       "total": 3367,
       "by_kind": {
-        "open": 2588,
+        "open": 2592,
         "known": 431,
         "warmup": 0,
-        "unformalized": 348
+        "unformalized": 344
       },
-      "formalized_in_lean": 3019,
-      "solved": 456,
+      "formalized_in_lean": 3023,
+      "solved": 469,
       "solved_by_kind": {
-        "open": 28,
+        "open": 41,
         "known": 428,
         "warmup": 0,
         "unformalized": 0
@@ -171,8 +171,8 @@
       "url": "https://lefttosolve.com/programs/Erd%C5%91s%20Problems",
       "total": 2068,
       "by_kind": {
-        "open": 730,
-        "known": 1324,
+        "open": 720,
+        "known": 1334,
         "warmup": 14,
         "unformalized": 0
       },
@@ -267,16 +267,16 @@
       "url": "https://lefttosolve.com/programs/Mathematics%20Stack%20Exchange%20%28not%20formalized%29",
       "total": 392,
       "by_kind": {
-        "open": 264,
+        "open": 265,
         "known": 87,
         "warmup": 0,
-        "unformalized": 41
+        "unformalized": 40
       },
-      "formalized_in_lean": 351,
-      "solved": 97,
+      "formalized_in_lean": 352,
+      "solved": 98,
       "solved_by_kind": {
         "open": 18,
-        "known": 79,
+        "known": 80,
         "warmup": 0,
         "unformalized": 0
       },
@@ -299,12 +299,12 @@
       "url": "https://lefttosolve.com/programs/Wikipedia%20list%20%28not%20formalized%29",
       "total": 323,
       "by_kind": {
-        "open": 281,
+        "open": 283,
         "known": 32,
         "warmup": 0,
-        "unformalized": 10
+        "unformalized": 8
       },
-      "formalized_in_lean": 313,
+      "formalized_in_lean": 315,
       "solved": 25,
       "solved_by_kind": {
         "open": 0,
@@ -369,10 +369,10 @@
         "unformalized": 0
       },
       "formalized_in_lean": 284,
-      "solved": 158,
+      "solved": 160,
       "solved_by_kind": {
         "open": 0,
-        "known": 158,
+        "known": 160,
         "warmup": 0,
         "unformalized": 0
       },
@@ -861,6 +861,38 @@
       ]
     },
     {
+      "program": "Community proposals",
+      "slug": "community-proposals",
+      "url": "https://lefttosolve.com/programs/Community%20proposals",
+      "total": 8,
+      "by_kind": {
+        "open": 6,
+        "known": 0,
+        "warmup": 0,
+        "unformalized": 2
+      },
+      "formalized_in_lean": 6,
+      "solved": 0,
+      "solved_by_kind": {
+        "open": 0,
+        "known": 0,
+        "warmup": 0,
+        "unformalized": 0
+      },
+      "with_prize": 0,
+      "mean_difficulty": 60.0,
+      "top_fields": [
+        "Combinatorics",
+        "Linear Algebra",
+        "Convex & Discrete Geometry",
+        "Functional Analysis",
+        "Graph Theory"
+      ],
+      "files": [
+        "programs/community-proposals.jsonl"
+      ]
+    },
+    {
       "program": "Hilbert's Problems",
       "slug": "hilbert-s-problems",
       "url": "https://lefttosolve.com/programs/Hilbert%27s%20Problems",
@@ -872,10 +904,10 @@
         "unformalized": 0
       },
       "formalized_in_lean": 8,
-      "solved": 3,
+      "solved": 4,
       "solved_by_kind": {
         "open": 0,
-        "known": 3,
+        "known": 4,
         "warmup": 0,
         "unformalized": 0
       },
@@ -890,38 +922,6 @@
       ],
       "files": [
         "programs/hilbert-s-problems.jsonl"
-      ]
-    },
-    {
-      "program": "Community proposals",
-      "slug": "community-proposals",
-      "url": "https://lefttosolve.com/programs/Community%20proposals",
-      "total": 7,
-      "by_kind": {
-        "open": 3,
-        "known": 0,
-        "warmup": 0,
-        "unformalized": 4
-      },
-      "formalized_in_lean": 3,
-      "solved": 0,
-      "solved_by_kind": {
-        "open": 0,
-        "known": 0,
-        "warmup": 0,
-        "unformalized": 0
-      },
-      "with_prize": 0,
-      "mean_difficulty": 60.0,
-      "top_fields": [
-        "Combinatorics",
-        "Linear Algebra",
-        "Functional Analysis",
-        "Graph Theory",
-        "Group Theory"
-      ],
-      "files": [
-        "programs/community-proposals.jsonl"
       ]
     },
     {
