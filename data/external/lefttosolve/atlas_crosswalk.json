@@ -218,6 +218,16 @@
       "url": "https://lefttosolve.com/p/MeanValueProblem.mean_value_problem"
     },
     {
+      "atlas_id": "ANL-038",
+      "atlas_name": "Invariant Subspace Problem for Separable Hilbert Spaces",
+      "lts_id": "InvariantSubspaceProblem.Invariant_subspace_problem",
+      "lts_title": "Invariant Subspace Problem",
+      "program": "Wikipedia",
+      "kind": "known",
+      "relation": "primary",
+      "url": "https://lefttosolve.com/p/InvariantSubspaceProblem.Invariant_subspace_problem"
+    },
+    {
       "atlas_id": "ANL-041",
       "atlas_name": "Dixmier's Unitizability Problem for Amenable Groups",
       "lts_id": "wpc-dixmier-unitarizability",
@@ -226,6 +236,16 @@
       "kind": "known",
       "relation": "primary",
       "url": "https://lefttosolve.com/p/wpc-dixmier-unitarizability"
+    },
+    {
+      "atlas_id": "COMB-009",
+      "atlas_name": "Cycle Double Cover Conjecture (Seymour–Szekeres)",
+      "lts_id": "wp-cycle-double-cover-conjecture",
+      "lts_title": "Cycle double cover conjecture",
+      "program": "Wikipedia list (not formalized)",
+      "kind": "known",
+      "relation": "primary",
+      "url": "https://lefttosolve.com/p/wp-cycle-double-cover-conjecture"
     },
     {
       "atlas_id": "COMB-016",
@@ -396,6 +416,16 @@
       "kind": "known",
       "relation": "variant",
       "url": "https://lefttosolve.com/p/Erdos23.erdos_23.variants.n5_tight"
+    },
+    {
+      "atlas_id": "LTS-003",
+      "atlas_name": "Single-Letter Capacity Region of the General Two-Receiver Broadcast Channel",
+      "lts_id": "itp-broadcast-channel",
+      "lts_title": "Capacity region of the two-receiver broadcast channel",
+      "program": "Open problems in information theory (gokhanmergen)",
+      "kind": "known",
+      "relation": "primary",
+      "url": "https://lefttosolve.com/p/itp-broadcast-channel"
     },
     {
       "atlas_id": "LTS-004",
@@ -2795,8 +2825,8 @@
           "id": "InvariantSubspaceProblem.Invariant_subspace_problem",
           "title": "Invariant Subspace Problem",
           "program": "Wikipedia",
-          "kind": "open",
-          "solved": false,
+          "kind": "known",
+          "solved": true,
           "relation": "primary",
           "via": "curated-override",
           "url": "https://lefttosolve.com/p/InvariantSubspaceProblem.Invariant_subspace_problem"
@@ -3029,8 +3059,8 @@
           "id": "wp-cycle-double-cover-conjecture",
           "title": "Cycle double cover conjecture",
           "program": "Wikipedia list (not formalized)",
-          "kind": "open",
-          "solved": false,
+          "kind": "known",
+          "solved": true,
           "relation": "primary",
           "via": "curated-override",
           "url": "https://lefttosolve.com/p/wp-cycle-double-cover-conjecture"
@@ -4620,8 +4650,8 @@
           "id": "itp-broadcast-channel",
           "title": "Capacity region of the two-receiver broadcast channel",
           "program": "Open problems in information theory (gokhanmergen)",
-          "kind": "open",
-          "solved": false,
+          "kind": "known",
+          "solved": true,
           "relation": "primary",
           "via": "curated-override",
           "url": "https://lefttosolve.com/p/itp-broadcast-channel"
