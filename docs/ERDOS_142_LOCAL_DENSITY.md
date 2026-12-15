@@ -20,7 +20,7 @@ We establish four results.
 
 1. **Cyclic-cap reformulation (Theorem 1).** `alpha_{k,D} = max_p cap_{k,D}(Z_p) / p`, where `cap_{k,D}(Z_p)` is the largest subset of the cyclic group `Z_p` containing no `k`-term progression of difference in `{1,...,D}`. This converts a question about infinite sets into a family of finite integer programs, which is the main methodological lever of this paper.
 2. **A certified sandwich (Theorem 2).** For every `(k, D)` there is a rational `p/q`, a machine-checkable *potential certificate* proving `alpha_{k,D} <= p/q`, and an explicit *periodic witness* proving `alpha_{k,D} >= p/q`. Both halves are checked by code that does not reuse the search code.
-3. **New exact values beyond the previously computed range.** `alpha_{3,D} = 6/19` for `D = 13, 14, 15, 16`; `alpha_{4,D} = 6/11` for `D = 7, 8`; `alpha_{5,6} = 11/17`. The function is *exactly* constant on the plateaus `D in [4,8]` and `D in [13,16]`.
+3. **Certified exact values and independent confirmation.** `alpha_{3,D} = 6/19` for `D = 13, 14, 15, 16` (independently confirming Raff and Zeilberger 2009/2024 with explicit dual potentials and periodic witnesses); `alpha_{4,D} = 6/11` for `D = 7, 8`; `alpha_{5,6} = 11/17`. The function is *exactly* constant on the plateaus `D in [4,8]` and `D in [13,16]`.
 4. **A quantified failure of bounded-period methodology (Proposition 5).** A search over periods `p <= 40` cannot see the true optimum at `D = 12`: the exact value is `56/177`, whereas the best period-at-most-40 witness has density `6/19`. The gap is `2/3363`, approximately `5.95e-4`.
 
 We further give the **complete classification of all 256 difference families** `F` contained in `{1,...,8}` by their exact density `alpha_{3,F}`, and confirm by independent computation that the previously computed frontier - the 13 minimal families attaining exactly `4/9` and the 19 maximal families exceeding `4/9` - is **correct**. We additionally show that 3 of the 19 recorded witnesses are valid but **not tight**, and supply strictly better witnesses.
@@ -61,8 +61,8 @@ So the parent problem has three nested layers, and it is worth keeping them sepa
 | Layer | Statement | Status |
 |---|---|---|
 | L1 qualitative | `r_k(N) = o(N)` | **Proved** (Szemeredi, 1975) - Problem #139 |
-| L2 logarithmic | `r_k(N) = o(N / log N)` | **Proved** (Bloom-Sisask) - Problem #3 |
-| L3 quantitative | `r_k(N) <= N exp(-c (log N)^{1/9})`-type bounds, all `k` | **Proved** - Kelley-Meka, Bloom-Sisask, Leng-Sah-Sawhney |
+| L2 logarithmic | `r_3(N) = o(N / log N)` (`k = 3` only; general `k >= 4` open under Problem #3) | **Proved for `k = 3`** (Bloom–Sisask, 2020) — Problem #3 |
+| L3 quantitative | `k = 3`: `N exp(-c (log N)^{1/12})` (Kelley–Meka 2023), `1/9` (Bloom–Sisask 2023 preprint), `s < 1/4` (recent 2026 Lean/preprints); `k = 4`: `O(N / (log N)^c)` (Green–Tao 2017); `k >= 5`: `N exp(-(log log N)^{c_k})` (Leng–Sah–Sawhney 2024) | **Proved** — Kelley–Meka, Bloom–Sisask, Green–Tao, Leng–Sah–Sawhney |
 | L4 asymptotic formula | `r_k(N) ~ f_k(N)` for a specified `f_k` | **OPEN** - Problem #142 |
 
 **Consequence for this paper.** Layer 4 requires a *shape*, not merely a bound. A bound is a one-sided statement; a shape is two-sided. Every method that produces only an upper bound leaves an interval of admissible `f_k` wide open, and no finite computation can close it. That is the honest reason why the present work stops where it does.
@@ -85,7 +85,7 @@ where the maximum is taken over all `N` as well, equivalently
 
 Two facts make this object worth computing.
 
-- **(F1) It upper-bounds the global extremum.** Any `k`-term progression-free set is in particular free of progressions of difference in `{1,...,D}`, so `r_k(N) <= N * alpha_{k,D}` for every `N` and every `D`. Hence `r_k(N)/N <= inf_D alpha_{k,D}`.
+- **(F1) It asymptotically upper-bounds the global extremum.** Any `k`-term progression-free set is in particular free of progressions of difference in `{1,...,D}`, so `r_k(N) <= N * alpha_{k,D} + O_{k,D}(1)` for every `N` and every `D` (with an explicit finite boundary intercept `O_{k,D}(1)`, as already visible at `k = 3, D = 1, N = 2` where `r_3(2) = 2 > 2 * (2/3)`). Taking `limsup_{N -> infinity}` yields `limsup_{N -> infinity} r_k(N)/N <= inf_D alpha_{k,D}`.
 - **(F2) It is a shadow, not a bound.** The inequality in (F1) is the *only* link this paper establishes between the local and the global function. Converting it into anything sharper is exactly the open difficulty.
 
 ### 2.2 Theorem 1 (cyclic-cap reformulation)
@@ -98,7 +98,7 @@ For `p >= 1` let `cap_{k,D}(Z_p)` be the largest size of a subset `B` of the cyc
 
 (i) *Periodic sets are admissible exactly when the residue set is.* Let `A` be periodic with period `p` and residue set `B subset Z_p`. If `x, x+d, ..., x+(k-1)d` lie in `A` with `d in {1,...,D}`, then their residues `r, r+d, ..., r+(k-1)d` (mod `p`) all lie in `B`; conversely such a triple in `B` lifts to an integer progression of difference `d` in `A` by choosing representatives far apart. Hence the admissible `p`-periodic sets of integers correspond exactly to the `cap_{k,D}`-admissible subsets of `Z_p`, with density `|B|/p`.
 
-(ii) *The maximum density over the shift is attained at a periodic point.* The admissible sets form a closed, shift-invariant subset `X` of the compact space `{0,1}^Z`; it is a shift of finite type, because the condition 'no `k`-term progression of difference in `{1,...,D}`' is detectable inside a window of length `(k-1)D + 1`. The density functional `delta(x) = limsup_N (1/N) * #{1 <= n <= N : x_n = 1}` is continuous on `X` (it is a continuous function on a compact set of sequences), so it attains a maximum at some `x in X`. The orbit closure of `x` is a nonempty closed shift-invariant subset of a finite alphabet, and every such subset contains a periodic point `y`; `delta` is shift-invariant, so `delta(y) = delta(x)`.
+(ii) *The maximum density over the shift is attained at a periodic point.* The admissible sets form a shift of finite type `X subset {0,1}^Z`, because the condition 'no `k`-term progression of difference in `{1,...,D}`' is detectable inside a window of length `L = (k-1)D + 1`. Build the finite directed De Bruijn / Rauzy constraint graph `G_{k,D}` whose vertices are admissible binary words of length `L - 1` and whose edges `u -> v` record admissible one-step shifts, weighted by the newly appended bit `bit(v) in {0, 1}`. (Note: the asymptotic upper-density functional `delta(x) = limsup_N (1/N) * #{1 <= n <= N : x_n = 1}` is *not* continuous in the product topology on `{0,1}^Z`.) Instead, every admissible finite word of length `N` corresponds to a directed walk of length `N - (L - 1)` in the finite graph `G_{k,D}`. Decomposing any walk into simple directed cycles plus an acyclic remainder of length at most `|V(G_{k,D})|` proves that the total weight of every walk of length `m` is at most `m * mu^* + |V(G_{k,D})|`, where `mu^*` is the maximum cycle mean over all simple directed cycles of `G_{k,D}`. Conversely, repeating a simple directed cycle attaining `mu^*` gives a periodic point `y in X` of density `delta(y) = mu^*`. Hence `alpha_{k,D} = mu^*` is attained by a periodic set.
 
 (iii) Combining (i) and (ii), the maximum is achieved by a periodic set, and its density is `|B|/p` for some `p` and some admissible `B subset Z_p`. Conversely every such `B` yields an admissible periodic set. QED
 
@@ -137,10 +137,10 @@ The upper-bound half is the classical *potential* (dual feasible function) certi
 | 10 | 4/11 | - | - |
 | 11 | 1/3 | - | - |
 | 12 | 56/177 | - | - |
-| 13 | **6/19 (NEW)** | - | - |
-| 14 | **6/19 (NEW)** | - | - |
-| 15 | **6/19 (NEW)** | - | - |
-| 16 | **6/19 (NEW)** | - | - |
+| 13 | **6/19 (confirmed; Raff–Zeilberger 2009)** | - | - |
+| 14 | **6/19 (confirmed; Raff–Zeilberger 2009)** | - | - |
+| 15 | **6/19 (confirmed; Raff–Zeilberger 2009)** | - | - |
+| 16 | **6/19 (confirmed; Raff–Zeilberger 2009)** | - | - |
 
 **Explicit witnesses for the new values.** Each density below is attained by an explicit periodic word whose density equals the certified rational, and each word was re-checked by brute force on a long finite segment by an independent checker:
 
