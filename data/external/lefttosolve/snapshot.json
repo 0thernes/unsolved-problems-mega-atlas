@@ -2,7 +2,7 @@
   "schema_version": "1.0.0",
   "source": "https://lefttosolve.com/programs",
   "api": "https://lefttosolve.com/api/problems",
-  "retrieved_utc": "2026-12-14T06:36:18Z",
+  "retrieved_utc": "2026-12-16T06:24:07Z",
   "kept_fields": [
     "id",
     "title",
@@ -16,22 +16,22 @@
   "policy": "Metadata mirror only; no statement excerpts; never mutates the frozen Mega-Atlas dataset.",
   "crosswalk_matches": 282,
   "solved_by_kind": {
-    "open": 3462,
-    "known": 8972,
+    "open": 3919,
+    "known": 9072,
     "warmup": 82,
     "unformalized": 0
   },
-  "reported_total": 62750,
-  "fetched_total": 62750,
+  "reported_total": 62754,
+  "fetched_total": 62754,
   "upstream": {
     "repo": "https://github.com/google-deepmind/formal-conjectures",
     "commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53"
   },
   "catalog": {
-    "open": 42447,
-    "known": 9266,
+    "open": 43189,
+    "known": 9368,
     "warmup": 82,
-    "unformalized": 10955
+    "unformalized": 10115
   },
   "reported_program_totals": {
     "AI Science Tracker (Marcello Pichini)": 23,
@@ -47,11 +47,11 @@
     "Literature (not formalized)": 14,
     "Litt's Problems": 3,
     "MathOverflow": 21,
-    "MathOverflow (not formalized)": 35753,
+    "MathOverflow (not formalized)": 35756,
     "Mathematics Stack Exchange (not formalized)": 394,
     "Millennium Prize": 6,
     "OEIS": 461,
-    "OEIS conjectures (not formalized)": 18444,
+    "OEIS conjectures (not formalized)": 18445,
     "Open Problem Garden": 316,
     "Open Quantum Problems": 20,
     "Open problems in information theory (gokhanmergen)": 6,
@@ -72,18 +72,18 @@
       "program": "MathOverflow (not formalized)",
       "slug": "mathoverflow-not-formalized",
       "url": "https://lefttosolve.com/programs/MathOverflow%20%28not%20formalized%29",
-      "total": 35753,
+      "total": 35756,
       "by_kind": {
-        "open": 23534,
-        "known": 1634,
+        "open": 24365,
+        "known": 1668,
         "warmup": 0,
-        "unformalized": 10585
+        "unformalized": 9723
       },
-      "formalized_in_lean": 25168,
-      "solved": 1944,
+      "formalized_in_lean": 26033,
+      "solved": 2019,
       "solved_by_kind": {
-        "open": 347,
-        "known": 1597,
+        "open": 391,
+        "known": 1628,
         "warmup": 0,
         "unformalized": 0
       },
@@ -105,18 +105,18 @@
       "program": "OEIS conjectures (not formalized)",
       "slug": "oeis-conjectures-not-formalized",
       "url": "https://lefttosolve.com/programs/OEIS%20conjectures%20%28not%20formalized%29",
-      "total": 18444,
+      "total": 18445,
       "by_kind": {
-        "open": 13735,
-        "known": 4687,
+        "open": 13675,
+        "known": 4752,
         "warmup": 0,
-        "unformalized": 22
+        "unformalized": 18
       },
-      "formalized_in_lean": 18422,
-      "solved": 7427,
+      "formalized_in_lean": 18427,
+      "solved": 7895,
       "solved_by_kind": {
-        "open": 2763,
-        "known": 4664,
+        "open": 3166,
+        "known": 4729,
         "warmup": 0,
         "unformalized": 0
       },
@@ -139,16 +139,16 @@
       "url": "https://lefttosolve.com/programs/arXiv%20abstracts%20%28not%20formalized%29",
       "total": 3367,
       "by_kind": {
-        "open": 2492,
-        "known": 536,
+        "open": 2506,
+        "known": 537,
         "warmup": 0,
-        "unformalized": 339
+        "unformalized": 324
       },
-      "formalized_in_lean": 3028,
-      "solved": 814,
+      "formalized_in_lean": 3043,
+      "solved": 819,
       "solved_by_kind": {
-        "open": 283,
-        "known": 531,
+        "open": 286,
+        "known": 533,
         "warmup": 0,
         "unformalized": 0
       },
@@ -177,10 +177,10 @@
         "unformalized": 0
       },
       "formalized_in_lean": 2068,
-      "solved": 1283,
+      "solved": 1281,
       "solved_by_kind": {
         "open": 11,
-        "known": 1258,
+        "known": 1256,
         "warmup": 14,
         "unformalized": 0
       },
@@ -241,9 +241,9 @@
         "unformalized": 0
       },
       "formalized_in_lean": 461,
-      "solved": 117,
+      "solved": 118,
       "solved_by_kind": {
-        "open": 15,
+        "open": 16,
         "known": 60,
         "warmup": 42,
         "unformalized": 0
@@ -267,16 +267,16 @@
       "url": "https://lefttosolve.com/programs/Mathematics%20Stack%20Exchange%20%28not%20formalized%29",
       "total": 394,
       "by_kind": {
-        "open": 267,
+        "open": 268,
         "known": 89,
         "warmup": 0,
-        "unformalized": 38
+        "unformalized": 37
       },
-      "formalized_in_lean": 356,
-      "solved": 98,
+      "formalized_in_lean": 357,
+      "solved": 103,
       "solved_by_kind": {
-        "open": 18,
-        "known": 80,
+        "open": 21,
+        "known": 82,
         "warmup": 0,
         "unformalized": 0
       },
@@ -299,12 +299,12 @@
       "url": "https://lefttosolve.com/programs/Wikipedia%20list%20%28not%20formalized%29",
       "total": 323,
       "by_kind": {
-        "open": 278,
+        "open": 279,
         "known": 37,
         "warmup": 0,
-        "unformalized": 8
+        "unformalized": 7
       },
-      "formalized_in_lean": 315,
+      "formalized_in_lean": 316,
       "solved": 30,
       "solved_by_kind": {
         "open": 0,
@@ -331,15 +331,15 @@
       "url": "https://lefttosolve.com/programs/Open%20Problem%20Garden",
       "total": 316,
       "by_kind": {
-        "open": 222,
-        "known": 93,
+        "open": 221,
+        "known": 94,
         "warmup": 0,
         "unformalized": 1
       },
       "formalized_in_lean": 315,
-      "solved": 93,
+      "solved": 95,
       "solved_by_kind": {
-        "open": 10,
+        "open": 12,
         "known": 83,
         "warmup": 0,
         "unformalized": 0
@@ -369,10 +369,10 @@
         "unformalized": 0
       },
       "formalized_in_lean": 284,
-      "solved": 161,
+      "solved": 160,
       "solved_by_kind": {
         "open": 0,
-        "known": 161,
+        "known": 160,
         "warmup": 0,
         "unformalized": 0
       },
@@ -427,16 +427,16 @@
       "url": "https://lefttosolve.com/programs/Erd%C5%91s%20Problems%20%28not%20formalized%29",
       "total": 116,
       "by_kind": {
-        "open": 77,
-        "known": 39,
+        "open": 76,
+        "known": 40,
         "warmup": 0,
         "unformalized": 0
       },
       "formalized_in_lean": 116,
-      "solved": 39,
+      "solved": 41,
       "solved_by_kind": {
-        "open": 0,
-        "known": 39,
+        "open": 1,
+        "known": 40,
         "warmup": 0,
         "unformalized": 0
       },
@@ -465,10 +465,10 @@
         "unformalized": 0
       },
       "formalized_in_lean": 105,
-      "solved": 65,
+      "solved": 66,
       "solved_by_kind": {
         "open": 2,
-        "known": 60,
+        "known": 61,
         "warmup": 3,
         "unformalized": 0
       },
@@ -621,10 +621,10 @@
         "unformalized": 0
       },
       "formalized_in_lean": 26,
-      "solved": 13,
+      "solved": 14,
       "solved_by_kind": {
         "open": 0,
-        "known": 13,
+        "known": 14,
         "warmup": 0,
         "unformalized": 0
       },

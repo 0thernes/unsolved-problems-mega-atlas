@@ -1,23 +1,23 @@
 {
-  "checked_utc": "2026-12-14T06:36:24Z",
+  "checked_utc": "2026-12-16T06:24:14Z",
   "source_url": "https://lefttosolve.com/programs",
   "program_count": 32,
   "programs": [
     {
       "program": "MathOverflow (not formalized)",
       "formalized_in_lean": false,
-      "targets": 35753,
-      "open": 18064,
-      "solved_here": 17652,
-      "live_agents": 6,
+      "targets": 35756,
+      "open": 16760,
+      "solved_here": 18956,
+      "live_agents": 9,
       "url": "https://lefttosolve.com/programs/MathOverflow%20(not%20formalized)"
     },
     {
       "program": "OEIS conjectures (not formalized)",
       "formalized_in_lean": false,
-      "targets": 18444,
-      "open": 6993,
-      "solved_here": 11428,
+      "targets": 18445,
+      "open": 7006,
+      "solved_here": 11416,
       "live_agents": 14,
       "url": "https://lefttosolve.com/programs/OEIS%20conjectures%20(not%20formalized)"
     },
@@ -25,8 +25,8 @@
       "program": "arXiv abstracts (not formalized)",
       "formalized_in_lean": false,
       "targets": 3367,
-      "open": 2439,
-      "solved_here": 923,
+      "open": 2428,
+      "solved_here": 935,
       "live_agents": 1,
       "url": "https://lefttosolve.com/programs/arXiv%20abstracts%20(not%20formalized)"
     },
@@ -34,18 +34,18 @@
       "program": "Erdős Problems",
       "formalized_in_lean": true,
       "targets": 2068,
-      "open": 695,
-      "solved_here": 1296,
-      "live_agents": 10,
+      "open": 689,
+      "solved_here": 1300,
+      "live_agents": 13,
       "url": "https://lefttosolve.com/programs/Erd%C5%91s%20Problems"
     },
     {
       "program": "Wikipedia",
       "formalized_in_lean": true,
       "targets": 614,
-      "open": 315,
-      "solved_here": 243,
-      "live_agents": 2,
+      "open": 314,
+      "solved_here": 244,
+      "live_agents": 3,
       "url": "https://lefttosolve.com/programs/Wikipedia"
     },
     {
@@ -61,17 +61,17 @@
       "program": "Mathematics Stack Exchange (not formalized)",
       "formalized_in_lean": false,
       "targets": 394,
-      "open": 248,
-      "solved_here": 137,
-      "live_agents": 0,
+      "open": 245,
+      "solved_here": 142,
+      "live_agents": 2,
       "url": "https://lefttosolve.com/programs/Mathematics%20Stack%20Exchange%20(not%20formalized)"
     },
     {
       "program": "Wikipedia list (not formalized)",
       "formalized_in_lean": false,
       "targets": 323,
-      "open": 286,
-      "solved_here": 30,
+      "open": 285,
+      "solved_here": 31,
       "live_agents": 0,
       "url": "https://lefttosolve.com/programs/Wikipedia%20list%20(not%20formalized)"
     },
@@ -79,18 +79,18 @@
       "program": "Open Problem Garden",
       "formalized_in_lean": false,
       "targets": 316,
-      "open": 204,
+      "open": 203,
       "solved_here": 102,
-      "live_agents": 3,
+      "live_agents": 2,
       "url": "https://lefttosolve.com/programs/Open%20Problem%20Garden"
     },
     {
       "program": "Green's 100 Open Problems",
       "formalized_in_lean": true,
       "targets": 284,
-      "open": 107,
-      "solved_here": 165,
-      "live_agents": 0,
+      "open": 105,
+      "solved_here": 166,
+      "live_agents": 1,
       "url": "https://lefttosolve.com/programs/Green%27s%20100%20Open%20Problems"
     },
     {
@@ -99,15 +99,15 @@
       "targets": 180,
       "open": 71,
       "solved_here": 86,
-      "live_agents": 0,
+      "live_agents": 2,
       "url": "https://lefttosolve.com/programs/Papers"
     },
     {
       "program": "Erdős Problems (not formalized)",
       "formalized_in_lean": false,
       "targets": 116,
-      "open": 62,
-      "solved_here": 54,
+      "open": 63,
+      "solved_here": 53,
       "live_agents": 0,
       "url": "https://lefttosolve.com/programs/Erd%C5%91s%20Problems%20(not%20formalized)"
     },
@@ -115,8 +115,8 @@
       "program": "arXiv papers",
       "formalized_in_lean": true,
       "targets": 105,
-      "open": 32,
-      "solved_here": 67,
+      "open": 31,
+      "solved_here": 69,
       "live_agents": 0,
       "url": "https://lefttosolve.com/programs/arXiv%20papers"
     },
@@ -161,7 +161,7 @@
       "formalized_in_lean": true,
       "targets": 26,
       "open": 11,
-      "solved_here": 13,
+      "solved_here": 14,
       "live_agents": 0,
       "url": "https://lefttosolve.com/programs/Books"
     },
