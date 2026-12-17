@@ -2,7 +2,7 @@
   "schema_version": "1.0.0",
   "source": "https://lefttosolve.com/programs",
   "api": "https://lefttosolve.com/api/problems",
-  "retrieved_utc": "2026-12-16T06:24:07Z",
+  "retrieved_utc": "2026-12-17T06:22:01Z",
   "kept_fields": [
     "id",
     "title",
@@ -17,26 +17,26 @@
   "crosswalk_matches": 282,
   "solved_by_kind": {
     "open": 3919,
-    "known": 9072,
+    "known": 9088,
     "warmup": 82,
     "unformalized": 0
   },
-  "reported_total": 62754,
-  "fetched_total": 62754,
+  "reported_total": 62779,
+  "fetched_total": 62779,
   "upstream": {
     "repo": "https://github.com/google-deepmind/formal-conjectures",
     "commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53"
   },
   "catalog": {
-    "open": 43189,
-    "known": 9368,
+    "open": 43311,
+    "known": 9402,
     "warmup": 82,
-    "unformalized": 10115
+    "unformalized": 9984
   },
   "reported_program_totals": {
     "AI Science Tracker (Marcello Pichini)": 23,
     "Books": 26,
-    "Community proposals": 8,
+    "Community proposals": 33,
     "Conjectures of Luc Gillibert": 3,
     "Erdős Problems": 2068,
     "Erdős Problems (not formalized)": 116,
@@ -74,16 +74,16 @@
       "url": "https://lefttosolve.com/programs/MathOverflow%20%28not%20formalized%29",
       "total": 35756,
       "by_kind": {
-        "open": 24365,
-        "known": 1668,
+        "open": 24498,
+        "known": 1676,
         "warmup": 0,
-        "unformalized": 9723
+        "unformalized": 9582
       },
-      "formalized_in_lean": 26033,
-      "solved": 2019,
+      "formalized_in_lean": 26174,
+      "solved": 2028,
       "solved_by_kind": {
         "open": 391,
-        "known": 1628,
+        "known": 1637,
         "warmup": 0,
         "unformalized": 0
       },
@@ -107,16 +107,16 @@
       "url": "https://lefttosolve.com/programs/OEIS%20conjectures%20%28not%20formalized%29",
       "total": 18445,
       "by_kind": {
-        "open": 13675,
-        "known": 4752,
+        "open": 13668,
+        "known": 4759,
         "warmup": 0,
         "unformalized": 18
       },
       "formalized_in_lean": 18427,
-      "solved": 7895,
+      "solved": 7902,
       "solved_by_kind": {
         "open": 3166,
-        "known": 4729,
+        "known": 4736,
         "warmup": 0,
         "unformalized": 0
       },
@@ -139,12 +139,12 @@
       "url": "https://lefttosolve.com/programs/arXiv%20abstracts%20%28not%20formalized%29",
       "total": 3367,
       "by_kind": {
-        "open": 2506,
-        "known": 537,
+        "open": 2511,
+        "known": 538,
         "warmup": 0,
-        "unformalized": 324
+        "unformalized": 318
       },
-      "formalized_in_lean": 3043,
+      "formalized_in_lean": 3049,
       "solved": 819,
       "solved_by_kind": {
         "open": 286,
@@ -267,12 +267,12 @@
       "url": "https://lefttosolve.com/programs/Mathematics%20Stack%20Exchange%20%28not%20formalized%29",
       "total": 394,
       "by_kind": {
-        "open": 268,
+        "open": 269,
         "known": 89,
         "warmup": 0,
-        "unformalized": 37
+        "unformalized": 36
       },
-      "formalized_in_lean": 357,
+      "formalized_in_lean": 358,
       "solved": 103,
       "solved_by_kind": {
         "open": 21,
@@ -515,6 +515,38 @@
       ],
       "files": [
         "programs/wikipedia-not-formalized.jsonl"
+      ]
+    },
+    {
+      "program": "Community proposals",
+      "slug": "community-proposals",
+      "url": "https://lefttosolve.com/programs/Community%20proposals",
+      "total": 33,
+      "by_kind": {
+        "open": 7,
+        "known": 0,
+        "warmup": 0,
+        "unformalized": 26
+      },
+      "formalized_in_lean": 7,
+      "solved": 1,
+      "solved_by_kind": {
+        "open": 1,
+        "known": 0,
+        "warmup": 0,
+        "unformalized": 0
+      },
+      "with_prize": 0,
+      "mean_difficulty": 60.0,
+      "top_fields": [
+        "Combinatorics",
+        "Linear Algebra",
+        "Number Theory",
+        "Graph Theory",
+        "Convex & Discrete Geometry"
+      ],
+      "files": [
+        "programs/community-proposals.jsonl"
       ]
     },
     {
@@ -858,38 +890,6 @@
       ],
       "files": [
         "programs/kourovka-notebook.jsonl"
-      ]
-    },
-    {
-      "program": "Community proposals",
-      "slug": "community-proposals",
-      "url": "https://lefttosolve.com/programs/Community%20proposals",
-      "total": 8,
-      "by_kind": {
-        "open": 6,
-        "known": 0,
-        "warmup": 0,
-        "unformalized": 2
-      },
-      "formalized_in_lean": 6,
-      "solved": 1,
-      "solved_by_kind": {
-        "open": 1,
-        "known": 0,
-        "warmup": 0,
-        "unformalized": 0
-      },
-      "with_prize": 0,
-      "mean_difficulty": 60.0,
-      "top_fields": [
-        "Combinatorics",
-        "Linear Algebra",
-        "Convex & Discrete Geometry",
-        "Functional Analysis",
-        "Graph Theory"
-      ],
-      "files": [
-        "programs/community-proposals.jsonl"
       ]
     },
     {
