@@ -218,7 +218,7 @@
 {"difficulty":55,"fields":["General Algebra"],"id":"mse-3775949","kind":"unformalized","prize":null,"solved":false,"title":"What are the currently conjectures around symmetric group?","url":"https://lefttosolve.com/p/mse-3775949"}
 {"difficulty":55,"fields":["Number Theory"],"id":"mse-3779447","kind":"open","prize":null,"solved":false,"title":"Does the equation σ(σ(x²))=2xσ(x) have any odd solutions?","url":"https://lefttosolve.com/p/mse-3779447"}
 {"difficulty":50,"fields":["General Topology","Group Theory"],"id":"mse-380216","kind":"unformalized","prize":null,"solved":false,"title":"The classifying space of a gauge group","url":"https://lefttosolve.com/p/mse-380216"}
-{"difficulty":55,"fields":["Number Theory"],"id":"mse-380643","kind":"unformalized","prize":null,"solved":false,"title":"Is \"P vs NP\" problem solved?","url":"https://lefttosolve.com/p/mse-380643"}
+{"difficulty":55,"fields":["Number Theory"],"id":"mse-380643","kind":"open","prize":null,"solved":false,"title":"Is \"P vs NP\" problem solved?","url":"https://lefttosolve.com/p/mse-380643"}
 {"difficulty":55,"fields":["Number Theory"],"id":"mse-3821760","kind":"known","prize":null,"solved":true,"title":"A Fundamental Theorem of Algebra type Result","url":"https://lefttosolve.com/p/mse-3821760"}
 {"difficulty":55,"fields":["Number Theory"],"id":"mse-3834247","kind":"known","prize":null,"solved":true,"title":"A Question Regarding Euler's Phi Function and Composite N","url":"https://lefttosolve.com/p/mse-3834247"}
 {"difficulty":55,"fields":["Number Theory"],"id":"mse-383606","kind":"open","prize":null,"solved":false,"title":"A Problem on Time Complexity of Algorithms","url":"https://lefttosolve.com/p/mse-383606"}

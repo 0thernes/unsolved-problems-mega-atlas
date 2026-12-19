@@ -1,303 +1,275 @@
 {
-  "retrieved_utc": "2026-12-18T06:21:26Z",
-  "reported_total": 62780,
+  "retrieved_utc": "2026-12-19T06:19:22Z",
+  "reported_total": 62779,
   "baseline_present": true,
   "added": 1,
-  "removed": 0,
-  "newly_solved": 37,
-  "kind_changes": 830,
+  "removed": 2,
+  "newly_solved": 6,
+  "kind_changes": 558,
   "program_moves": 0,
   "added_sample": [
-    "mo-426476"
+    "mo-435410"
   ],
-  "removed_sample": [],
+  "removed_sample": [
+    "Green59.green_59",
+    "erdos-334"
+  ],
   "newly_solved_ids": [
-    "Erdos173.erdos_173",
-    "Erdos687.erdos_687.variants.fgkmt",
-    "Erdos706.erdos_706",
-    "Erdos911.erdos_911",
-    "mo-129341",
-    "mo-136781",
-    "mo-247644",
-    "mo-275264",
-    "mo-312841",
-    "mo-313517",
-    "mo-316028",
-    "mo-317720",
-    "mo-336037",
-    "mo-336997",
-    "mo-341846",
-    "mo-343857",
-    "mo-353411",
-    "mo-468450",
-    "mo-475391",
-    "mo-487033",
-    "mo-500224",
-    "mo-510485",
-    "mo-511573",
-    "mo-80074",
-    "oeis-a004402",
-    "oeis-a021007",
-    "oeis-a026225",
-    "oeis-a047788",
-    "oeis-a107861",
-    "oeis-a122379",
-    "oeis-a138313",
-    "oeis-a138320",
-    "oeis-a181776",
-    "oeis-a182097",
-    "oeis-a354568",
-    "opg-ptas-for-feedback-arc-set-in-tournaments",
-    "wpc-separating-words"
+    "Erdos1201.erdos_1201",
+    "Erdos559.erdos_559.variants.draganic_petrova",
+    "ZagierMZV.zagier_upper_bound",
+    "mo-130926",
+    "oeis-a278837",
+    "oeis-a379643"
   ],
   "kind_change_sample": [
     {
-      "id": "arxiv-1808.05940",
-      "from": "unformalized",
-      "to": "open"
-    },
-    {
-      "id": "arxiv-2109.14517",
-      "from": "unformalized",
-      "to": "open"
-    },
-    {
-      "id": "arxiv-2204.10300",
-      "from": "unformalized",
-      "to": "open"
-    },
-    {
-      "id": "arxiv-2311.12479",
-      "from": "unformalized",
-      "to": "open"
-    },
-    {
-      "id": "arxiv-2403.03443",
-      "from": "unformalized",
-      "to": "open"
-    },
-    {
-      "id": "arxiv-2407.02734",
-      "from": "unformalized",
-      "to": "open"
-    },
-    {
-      "id": "arxiv-2510.21499",
-      "from": "unformalized",
-      "to": "open"
-    },
-    {
-      "id": "mo-101104",
-      "from": "unformalized",
-      "to": "open"
-    },
-    {
-      "id": "mo-101332",
-      "from": "unformalized",
-      "to": "open"
-    },
-    {
-      "id": "mo-101538",
-      "from": "unformalized",
-      "to": "open"
-    },
-    {
-      "id": "mo-102531",
-      "from": "unformalized",
-      "to": "open"
-    },
-    {
-      "id": "mo-103533",
-      "from": "unformalized",
-      "to": "open"
-    },
-    {
-      "id": "mo-103646",
-      "from": "unformalized",
-      "to": "open"
-    },
-    {
-      "id": "mo-103984",
-      "from": "unformalized",
-      "to": "open"
-    },
-    {
-      "id": "mo-104397",
-      "from": "unformalized",
-      "to": "open"
-    },
-    {
-      "id": "mo-105261",
-      "from": "unformalized",
-      "to": "open"
-    },
-    {
-      "id": "mo-108438",
-      "from": "unformalized",
-      "to": "open"
-    },
-    {
-      "id": "mo-109225",
-      "from": "unformalized",
-      "to": "open"
-    },
-    {
-      "id": "mo-110360",
-      "from": "unformalized",
-      "to": "open"
-    },
-    {
-      "id": "mo-110710",
-      "from": "unformalized",
-      "to": "open"
-    },
-    {
-      "id": "mo-111370",
-      "from": "unformalized",
-      "to": "open"
-    },
-    {
-      "id": "mo-111729",
-      "from": "unformalized",
-      "to": "open"
-    },
-    {
-      "id": "mo-112368",
-      "from": "unformalized",
-      "to": "open"
-    },
-    {
-      "id": "mo-112685",
-      "from": "unformalized",
-      "to": "open"
-    },
-    {
-      "id": "mo-117070",
-      "from": "unformalized",
-      "to": "open"
-    },
-    {
-      "id": "mo-122309",
-      "from": "unformalized",
-      "to": "open"
-    },
-    {
-      "id": "mo-122724",
-      "from": "unformalized",
-      "to": "open"
-    },
-    {
-      "id": "mo-125594",
-      "from": "unformalized",
-      "to": "open"
-    },
-    {
-      "id": "mo-126365",
-      "from": "unformalized",
-      "to": "open"
-    },
-    {
-      "id": "mo-126515",
-      "from": "unformalized",
-      "to": "open"
-    },
-    {
-      "id": "mo-127351",
-      "from": "unformalized",
-      "to": "open"
-    },
-    {
-      "id": "mo-128461",
-      "from": "unformalized",
-      "to": "open"
-    },
-    {
-      "id": "mo-129341",
+      "id": "Erdos94.erdos_94.variants.regular_ngon",
       "from": "open",
       "to": "known"
     },
     {
-      "id": "mo-129573",
+      "id": "arxiv-2007.13267",
       "from": "unformalized",
       "to": "open"
     },
     {
-      "id": "mo-130337",
+      "id": "minc-gyires-permanent-ratio-inequality",
       "from": "unformalized",
       "to": "open"
     },
     {
-      "id": "mo-132419",
+      "id": "mo-102872",
       "from": "unformalized",
       "to": "open"
     },
     {
-      "id": "mo-133996",
+      "id": "mo-105713",
       "from": "unformalized",
       "to": "open"
     },
     {
-      "id": "mo-134101",
+      "id": "mo-106299",
       "from": "unformalized",
       "to": "open"
     },
     {
-      "id": "mo-134965",
+      "id": "mo-106441",
       "from": "unformalized",
       "to": "open"
     },
     {
-      "id": "mo-136745",
+      "id": "mo-106717",
       "from": "unformalized",
       "to": "open"
     },
     {
-      "id": "mo-136781",
+      "id": "mo-106971",
+      "from": "unformalized",
+      "to": "open"
+    },
+    {
+      "id": "mo-107947",
+      "from": "unformalized",
+      "to": "open"
+    },
+    {
+      "id": "mo-108437",
+      "from": "unformalized",
+      "to": "open"
+    },
+    {
+      "id": "mo-109309",
+      "from": "unformalized",
+      "to": "open"
+    },
+    {
+      "id": "mo-110101",
+      "from": "unformalized",
+      "to": "open"
+    },
+    {
+      "id": "mo-112433",
+      "from": "unformalized",
+      "to": "open"
+    },
+    {
+      "id": "mo-113812",
+      "from": "unformalized",
+      "to": "open"
+    },
+    {
+      "id": "mo-115874",
+      "from": "unformalized",
+      "to": "open"
+    },
+    {
+      "id": "mo-117371",
+      "from": "unformalized",
+      "to": "open"
+    },
+    {
+      "id": "mo-120278",
+      "from": "unformalized",
+      "to": "open"
+    },
+    {
+      "id": "mo-122351",
+      "from": "unformalized",
+      "to": "open"
+    },
+    {
+      "id": "mo-12340",
+      "from": "unformalized",
+      "to": "open"
+    },
+    {
+      "id": "mo-128740",
+      "from": "unformalized",
+      "to": "open"
+    },
+    {
+      "id": "mo-130926",
       "from": "open",
       "to": "known"
     },
     {
-      "id": "mo-137055",
+      "id": "mo-132710",
       "from": "unformalized",
       "to": "open"
     },
     {
-      "id": "mo-137438",
+      "id": "mo-133154",
       "from": "unformalized",
       "to": "open"
     },
     {
-      "id": "mo-137832",
+      "id": "mo-135150",
       "from": "unformalized",
       "to": "open"
     },
     {
-      "id": "mo-138007",
+      "id": "mo-135713",
       "from": "unformalized",
       "to": "open"
     },
     {
-      "id": "mo-138306",
+      "id": "mo-137841",
       "from": "unformalized",
       "to": "open"
     },
     {
-      "id": "mo-140153",
+      "id": "mo-139101",
       "from": "unformalized",
       "to": "open"
     },
     {
-      "id": "mo-140405",
+      "id": "mo-142166",
       "from": "unformalized",
       "to": "open"
     },
     {
-      "id": "mo-142425",
+      "id": "mo-143402",
       "from": "unformalized",
       "to": "open"
     },
     {
-      "id": "mo-142539",
+      "id": "mo-144483",
+      "from": "unformalized",
+      "to": "open"
+    },
+    {
+      "id": "mo-145515",
+      "from": "unformalized",
+      "to": "open"
+    },
+    {
+      "id": "mo-145781",
+      "from": "unformalized",
+      "to": "open"
+    },
+    {
+      "id": "mo-145821",
+      "from": "unformalized",
+      "to": "open"
+    },
+    {
+      "id": "mo-146490",
+      "from": "unformalized",
+      "to": "open"
+    },
+    {
+      "id": "mo-146936",
+      "from": "unformalized",
+      "to": "open"
+    },
+    {
+      "id": "mo-150123",
+      "from": "unformalized",
+      "to": "open"
+    },
+    {
+      "id": "mo-152034",
+      "from": "unformalized",
+      "to": "open"
+    },
+    {
+      "id": "mo-152127",
+      "from": "unformalized",
+      "to": "open"
+    },
+    {
+      "id": "mo-152341",
+      "from": "unformalized",
+      "to": "open"
+    },
+    {
+      "id": "mo-153344",
+      "from": "unformalized",
+      "to": "open"
+    },
+    {
+      "id": "mo-153531",
+      "from": "unformalized",
+      "to": "open"
+    },
+    {
+      "id": "mo-154174",
+      "from": "unformalized",
+      "to": "open"
+    },
+    {
+      "id": "mo-157615",
+      "from": "unformalized",
+      "to": "open"
+    },
+    {
+      "id": "mo-157952",
+      "from": "unformalized",
+      "to": "open"
+    },
+    {
+      "id": "mo-159657",
+      "from": "unformalized",
+      "to": "open"
+    },
+    {
+      "id": "mo-160383",
+      "from": "unformalized",
+      "to": "open"
+    },
+    {
+      "id": "mo-161868",
+      "from": "unformalized",
+      "to": "open"
+    },
+    {
+      "id": "mo-163258",
+      "from": "unformalized",
+      "to": "open"
+    },
+    {
+      "id": "mo-163629",
       "from": "unformalized",
       "to": "open"
     }

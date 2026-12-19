@@ -1,42 +1,42 @@
 {
-  "checked_utc": "2026-12-18T06:21:32Z",
+  "checked_utc": "2026-12-19T06:19:29Z",
   "source_url": "https://lefttosolve.com/programs",
   "program_count": 32,
   "programs": [
     {
       "program": "MathOverflow (not formalized)",
       "formalized_in_lean": false,
-      "targets": 35757,
-      "open": 15775,
-      "solved_here": 19941,
-      "live_agents": 4,
+      "targets": 35758,
+      "open": 15595,
+      "solved_here": 20122,
+      "live_agents": 15,
       "url": "https://lefttosolve.com/programs/MathOverflow%20(not%20formalized)"
     },
     {
       "program": "OEIS conjectures (not formalized)",
       "formalized_in_lean": false,
       "targets": 18445,
-      "open": 6978,
-      "solved_here": 11444,
-      "live_agents": 4,
+      "open": 6960,
+      "solved_here": 11466,
+      "live_agents": 5,
       "url": "https://lefttosolve.com/programs/OEIS%20conjectures%20(not%20formalized)"
     },
     {
       "program": "arXiv abstracts (not formalized)",
       "formalized_in_lean": false,
       "targets": 3367,
-      "open": 2405,
-      "solved_here": 957,
-      "live_agents": 1,
+      "open": 2396,
+      "solved_here": 966,
+      "live_agents": 2,
       "url": "https://lefttosolve.com/programs/arXiv%20abstracts%20(not%20formalized)"
     },
     {
       "program": "Erdős Problems",
       "formalized_in_lean": true,
       "targets": 2068,
-      "open": 688,
-      "solved_here": 1305,
-      "live_agents": 6,
+      "open": 685,
+      "solved_here": 1309,
+      "live_agents": 5,
       "url": "https://lefttosolve.com/programs/Erd%C5%91s%20Problems"
     },
     {
@@ -45,7 +45,7 @@
       "targets": 614,
       "open": 314,
       "solved_here": 244,
-      "live_agents": 1,
+      "live_agents": 2,
       "url": "https://lefttosolve.com/programs/Wikipedia"
     },
     {
@@ -54,7 +54,7 @@
       "targets": 461,
       "open": 337,
       "solved_here": 118,
-      "live_agents": 1,
+      "live_agents": 0,
       "url": "https://lefttosolve.com/programs/OEIS"
     },
     {
@@ -87,9 +87,9 @@
     {
       "program": "Green's 100 Open Problems",
       "formalized_in_lean": true,
-      "targets": 284,
-      "open": 102,
-      "solved_here": 169,
+      "targets": 283,
+      "open": 100,
+      "solved_here": 170,
       "live_agents": 0,
       "url": "https://lefttosolve.com/programs/Green%27s%20100%20Open%20Problems"
     },
@@ -98,15 +98,15 @@
       "formalized_in_lean": true,
       "targets": 180,
       "open": 71,
-      "solved_here": 86,
+      "solved_here": 87,
       "live_agents": 0,
       "url": "https://lefttosolve.com/programs/Papers"
     },
     {
       "program": "Erdős Problems (not formalized)",
       "formalized_in_lean": false,
-      "targets": 116,
-      "open": 62,
+      "targets": 115,
+      "open": 61,
       "solved_here": 54,
       "live_agents": 0,
       "url": "https://lefttosolve.com/programs/Erd%C5%91s%20Problems%20(not%20formalized)"
@@ -135,7 +135,7 @@
       "targets": 33,
       "open": 32,
       "solved_here": 1,
-      "live_agents": 0,
+      "live_agents": 3,
       "url": "https://lefttosolve.com/programs/Community%20proposals"
     },
     {
