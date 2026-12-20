@@ -2,7 +2,7 @@
   "schema_version": "1.0.0",
   "source": "https://lefttosolve.com/programs",
   "api": "https://lefttosolve.com/api/problems",
-  "retrieved_utc": "2026-12-19T06:19:22Z",
+  "retrieved_utc": "2026-12-20T06:19:51Z",
   "kept_fields": [
     "id",
     "title",
@@ -17,7 +17,7 @@
   "crosswalk_matches": 282,
   "solved_by_kind": {
     "open": 3919,
-    "known": 9131,
+    "known": 9164,
     "warmup": 82,
     "unformalized": 0
   },
@@ -28,10 +28,10 @@
     "commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53"
   },
   "catalog": {
-    "open": 44685,
-    "known": 9418,
+    "open": 45188,
+    "known": 9448,
     "warmup": 82,
-    "unformalized": 8594
+    "unformalized": 8061
   },
   "reported_program_totals": {
     "AI Science Tracker (Marcello Pichini)": 23,
@@ -74,16 +74,16 @@
       "url": "https://lefttosolve.com/programs/MathOverflow%20%28not%20formalized%29",
       "total": 35758,
       "by_kind": {
-        "open": 25817,
+        "open": 26380,
         "known": 1699,
         "warmup": 0,
-        "unformalized": 8242
+        "unformalized": 7679
       },
-      "formalized_in_lean": 27516,
-      "solved": 2049,
+      "formalized_in_lean": 28079,
+      "solved": 2050,
       "solved_by_kind": {
         "open": 391,
-        "known": 1658,
+        "known": 1659,
         "warmup": 0,
         "unformalized": 0
       },
@@ -107,16 +107,16 @@
       "url": "https://lefttosolve.com/programs/OEIS%20conjectures%20%28not%20formalized%29",
       "total": 18445,
       "by_kind": {
-        "open": 13660,
-        "known": 4768,
+        "open": 13632,
+        "known": 4797,
         "warmup": 0,
-        "unformalized": 17
+        "unformalized": 16
       },
-      "formalized_in_lean": 18428,
-      "solved": 7915,
+      "formalized_in_lean": 18429,
+      "solved": 7944,
       "solved_by_kind": {
         "open": 3166,
-        "known": 4749,
+        "known": 4778,
         "warmup": 0,
         "unformalized": 0
       },
@@ -171,16 +171,16 @@
       "url": "https://lefttosolve.com/programs/Erd%C5%91s%20Problems",
       "total": 2068,
       "by_kind": {
-        "open": 718,
-        "known": 1336,
+        "open": 717,
+        "known": 1337,
         "warmup": 14,
         "unformalized": 0
       },
       "formalized_in_lean": 2068,
-      "solved": 1287,
+      "solved": 1289,
       "solved_by_kind": {
         "open": 11,
-        "known": 1262,
+        "known": 1264,
         "warmup": 14,
         "unformalized": 0
       },
@@ -209,10 +209,10 @@
         "unformalized": 0
       },
       "formalized_in_lean": 614,
-      "solved": 242,
+      "solved": 243,
       "solved_by_kind": {
         "open": 2,
-        "known": 235,
+        "known": 236,
         "warmup": 5,
         "unformalized": 0
       },
@@ -267,12 +267,12 @@
       "url": "https://lefttosolve.com/programs/Mathematics%20Stack%20Exchange%20%28not%20formalized%29",
       "total": 394,
       "by_kind": {
-        "open": 272,
+        "open": 273,
         "known": 89,
         "warmup": 0,
-        "unformalized": 33
+        "unformalized": 32
       },
-      "formalized_in_lean": 361,
+      "formalized_in_lean": 362,
       "solved": 103,
       "solved_by_kind": {
         "open": 21,
@@ -491,12 +491,12 @@
       "url": "https://lefttosolve.com/programs/Wikipedia%20%28not%20formalized%29",
       "total": 60,
       "by_kind": {
-        "open": 47,
+        "open": 48,
         "known": 10,
         "warmup": 0,
-        "unformalized": 3
+        "unformalized": 2
       },
-      "formalized_in_lean": 57,
+      "formalized_in_lean": 58,
       "solved": 8,
       "solved_by_kind": {
         "open": 0,
@@ -523,12 +523,12 @@
       "url": "https://lefttosolve.com/programs/Community%20proposals",
       "total": 33,
       "by_kind": {
-        "open": 11,
+        "open": 19,
         "known": 0,
         "warmup": 0,
-        "unformalized": 22
+        "unformalized": 14
       },
-      "formalized_in_lean": 11,
+      "formalized_in_lean": 19,
       "solved": 1,
       "solved_by_kind": {
         "open": 1,
