@@ -1,297 +1,281 @@
 {
-  "retrieved_utc": "2026-12-20T06:19:51Z",
-  "reported_total": 62779,
+  "retrieved_utc": "2026-12-21T06:27:33Z",
+  "reported_total": 62781,
   "baseline_present": true,
-  "added": 0,
+  "added": 2,
   "removed": 0,
-  "newly_solved": 33,
-  "kind_changes": 604,
+  "newly_solved": 14,
+  "kind_changes": 323,
   "program_moves": 0,
-  "added_sample": [],
+  "added_sample": [
+    "mo-295380",
+    "mo-438613"
+  ],
   "removed_sample": [],
   "newly_solved_ids": [
-    "Erdos1107.erdos_1107.variants.two",
-    "Erdos940.erdos_940.variants.three_powerful",
-    "Idoneal.idoneal_numbers_completeness",
-    "mo-426476",
-    "oeis-a063719",
-    "oeis-a072491",
-    "oeis-a107393",
-    "oeis-a118534",
-    "oeis-a147306",
-    "oeis-a147639",
-    "oeis-a157489",
-    "oeis-a175348",
-    "oeis-a198291",
-    "oeis-a237017",
-    "oeis-a259562",
-    "oeis-a259614",
-    "oeis-a265742",
-    "oeis-a275148",
-    "oeis-a281181",
-    "oeis-a286636",
-    "oeis-a292618",
-    "oeis-a293559",
-    "oeis-a297557",
-    "oeis-a301452",
-    "oeis-a308649",
-    "oeis-a338615",
-    "oeis-a338776",
-    "oeis-a343448",
-    "oeis-a375009",
-    "oeis-a377090",
-    "oeis-a385591",
-    "oeis-a386915",
-    "oeis-a400985"
+    "mo-111508",
+    "mo-241747",
+    "mo-268858",
+    "mo-285217",
+    "mo-368030",
+    "mo-370007",
+    "mo-400956",
+    "mo-409573",
+    "mo-448538",
+    "mo-464797",
+    "mo-486401",
+    "mo-509799",
+    "oeis-a354774",
+    "oeis-a354798"
   ],
   "kind_change_sample": [
     {
-      "id": "Erdos212.erdos_212",
+      "id": "minc-lih-wang-permanent-convexity-inequality",
+      "from": "unformalized",
+      "to": "open"
+    },
+    {
+      "id": "mo-108839",
+      "from": "unformalized",
+      "to": "open"
+    },
+    {
+      "id": "mo-111479",
+      "from": "unformalized",
+      "to": "open"
+    },
+    {
+      "id": "mo-111508",
       "from": "open",
       "to": "known"
     },
     {
-      "id": "community-hadwigerdebrunner-s-three-of-four-piercing-problem",
+      "id": "mo-118672",
       "from": "unformalized",
       "to": "open"
     },
     {
-      "id": "factorial-separation-from-perfect-powers",
+      "id": "mo-119332",
       "from": "unformalized",
       "to": "open"
     },
     {
-      "id": "independent-transversals-count-at-twice-maximum-degree",
+      "id": "mo-120435",
       "from": "unformalized",
       "to": "open"
     },
     {
-      "id": "minc-brualdi-cohesiveness-almost-all-ones-matrix",
+      "id": "mo-120958",
       "from": "unformalized",
       "to": "open"
     },
     {
-      "id": "minc-integer-regular-minimum-permanent",
+      "id": "mo-121308",
       "from": "unformalized",
       "to": "open"
     },
     {
-      "id": "minc-marcus-block-permanent-inequality",
+      "id": "mo-123415",
       "from": "unformalized",
       "to": "open"
     },
     {
-      "id": "misere-octal-0552-0553-algebraic-periodicity",
+      "id": "mo-130198",
       "from": "unformalized",
       "to": "open"
     },
     {
-      "id": "mo-100876",
+      "id": "mo-132059",
       "from": "unformalized",
       "to": "open"
     },
     {
-      "id": "mo-101611",
+      "id": "mo-133389",
       "from": "unformalized",
       "to": "open"
     },
     {
-      "id": "mo-102353",
+      "id": "mo-133595",
       "from": "unformalized",
       "to": "open"
     },
     {
-      "id": "mo-102400",
+      "id": "mo-134810",
       "from": "unformalized",
       "to": "open"
     },
     {
-      "id": "mo-102658",
+      "id": "mo-135540",
       "from": "unformalized",
       "to": "open"
     },
     {
-      "id": "mo-102915",
+      "id": "mo-136668",
       "from": "unformalized",
       "to": "open"
     },
     {
-      "id": "mo-103761",
+      "id": "mo-136801",
       "from": "unformalized",
       "to": "open"
     },
     {
-      "id": "mo-104453",
+      "id": "mo-138423",
       "from": "unformalized",
       "to": "open"
     },
     {
-      "id": "mo-104559",
+      "id": "mo-138619",
       "from": "unformalized",
       "to": "open"
     },
     {
-      "id": "mo-107779",
+      "id": "mo-139007",
       "from": "unformalized",
       "to": "open"
     },
     {
-      "id": "mo-108722",
+      "id": "mo-142069",
       "from": "unformalized",
       "to": "open"
     },
     {
-      "id": "mo-108963",
+      "id": "mo-142334",
       "from": "unformalized",
       "to": "open"
     },
     {
-      "id": "mo-109521",
+      "id": "mo-148730",
       "from": "unformalized",
       "to": "open"
     },
     {
-      "id": "mo-10958",
+      "id": "mo-152938",
       "from": "unformalized",
       "to": "open"
     },
     {
-      "id": "mo-109620",
+      "id": "mo-153870",
       "from": "unformalized",
       "to": "open"
     },
     {
-      "id": "mo-109636",
+      "id": "mo-155125",
       "from": "unformalized",
       "to": "open"
     },
     {
-      "id": "mo-110052",
+      "id": "mo-156881",
       "from": "unformalized",
       "to": "open"
     },
     {
-      "id": "mo-112295",
+      "id": "mo-157826",
       "from": "unformalized",
       "to": "open"
     },
     {
-      "id": "mo-115003",
+      "id": "mo-162284",
       "from": "unformalized",
       "to": "open"
     },
     {
-      "id": "mo-115341",
+      "id": "mo-16417",
       "from": "unformalized",
       "to": "open"
     },
     {
-      "id": "mo-115747",
+      "id": "mo-165929",
       "from": "unformalized",
       "to": "open"
     },
     {
-      "id": "mo-116080",
+      "id": "mo-168079",
       "from": "unformalized",
       "to": "open"
     },
     {
-      "id": "mo-117369",
+      "id": "mo-171633",
       "from": "unformalized",
       "to": "open"
     },
     {
-      "id": "mo-11865",
+      "id": "mo-172577",
       "from": "unformalized",
       "to": "open"
     },
     {
-      "id": "mo-118931",
+      "id": "mo-178234",
       "from": "unformalized",
       "to": "open"
     },
     {
-      "id": "mo-119318",
+      "id": "mo-184197",
       "from": "unformalized",
       "to": "open"
     },
     {
-      "id": "mo-119906",
+      "id": "mo-186183",
       "from": "unformalized",
       "to": "open"
     },
     {
-      "id": "mo-120316",
+      "id": "mo-186478",
       "from": "unformalized",
       "to": "open"
     },
     {
-      "id": "mo-121251",
+      "id": "mo-188241",
       "from": "unformalized",
       "to": "open"
     },
     {
-      "id": "mo-121589",
+      "id": "mo-198471",
       "from": "unformalized",
       "to": "open"
     },
     {
-      "id": "mo-121879",
+      "id": "mo-200298",
       "from": "unformalized",
       "to": "open"
     },
     {
-      "id": "mo-122039",
+      "id": "mo-200744",
       "from": "unformalized",
       "to": "open"
     },
     {
-      "id": "mo-123478",
+      "id": "mo-202052",
       "from": "unformalized",
       "to": "open"
     },
     {
-      "id": "mo-124802",
+      "id": "mo-202443",
       "from": "unformalized",
       "to": "open"
     },
     {
-      "id": "mo-126682",
+      "id": "mo-202581",
       "from": "unformalized",
       "to": "open"
     },
     {
-      "id": "mo-126788",
+      "id": "mo-203547",
       "from": "unformalized",
       "to": "open"
     },
     {
-      "id": "mo-128668",
+      "id": "mo-203935",
       "from": "unformalized",
       "to": "open"
     },
     {
-      "id": "mo-130575",
+      "id": "mo-204402",
       "from": "unformalized",
       "to": "open"
     },
     {
-      "id": "mo-130696",
-      "from": "unformalized",
-      "to": "open"
-    },
-    {
-      "id": "mo-131171",
-      "from": "unformalized",
-      "to": "open"
-    },
-    {
-      "id": "mo-131802",
-      "from": "unformalized",
-      "to": "open"
-    },
-    {
-      "id": "mo-131982",
+      "id": "mo-206362",
       "from": "unformalized",
       "to": "open"
     }

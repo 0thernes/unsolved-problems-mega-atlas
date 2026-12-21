@@ -2,7 +2,7 @@
   "schema_version": "1.0.0",
   "source": "https://lefttosolve.com/programs",
   "api": "https://lefttosolve.com/api/problems",
-  "retrieved_utc": "2026-12-20T06:19:51Z",
+  "retrieved_utc": "2026-12-21T06:27:33Z",
   "kept_fields": [
     "id",
     "title",
@@ -17,21 +17,21 @@
   "crosswalk_matches": 282,
   "solved_by_kind": {
     "open": 3919,
-    "known": 9164,
+    "known": 9178,
     "warmup": 82,
     "unformalized": 0
   },
-  "reported_total": 62779,
-  "fetched_total": 62779,
+  "reported_total": 62781,
+  "fetched_total": 62781,
   "upstream": {
     "repo": "https://github.com/google-deepmind/formal-conjectures",
     "commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53"
   },
   "catalog": {
-    "open": 45188,
-    "known": 9448,
+    "open": 45485,
+    "known": 9463,
     "warmup": 82,
-    "unformalized": 8061
+    "unformalized": 7751
   },
   "reported_program_totals": {
     "AI Science Tracker (Marcello Pichini)": 23,
@@ -47,7 +47,7 @@
     "Literature (not formalized)": 14,
     "Litt's Problems": 3,
     "MathOverflow": 21,
-    "MathOverflow (not formalized)": 35758,
+    "MathOverflow (not formalized)": 35760,
     "Mathematics Stack Exchange (not formalized)": 394,
     "Millennium Prize": 6,
     "OEIS": 461,
@@ -72,18 +72,18 @@
       "program": "MathOverflow (not formalized)",
       "slug": "mathoverflow-not-formalized",
       "url": "https://lefttosolve.com/programs/MathOverflow%20%28not%20formalized%29",
-      "total": 35758,
+      "total": 35760,
       "by_kind": {
-        "open": 26380,
-        "known": 1699,
+        "open": 26674,
+        "known": 1712,
         "warmup": 0,
-        "unformalized": 7679
+        "unformalized": 7374
       },
-      "formalized_in_lean": 28079,
-      "solved": 2050,
+      "formalized_in_lean": 28386,
+      "solved": 2062,
       "solved_by_kind": {
         "open": 391,
-        "known": 1659,
+        "known": 1671,
         "warmup": 0,
         "unformalized": 0
       },
@@ -108,15 +108,15 @@
       "total": 18445,
       "by_kind": {
         "open": 13632,
-        "known": 4797,
+        "known": 4799,
         "warmup": 0,
-        "unformalized": 16
+        "unformalized": 14
       },
-      "formalized_in_lean": 18429,
-      "solved": 7944,
+      "formalized_in_lean": 18431,
+      "solved": 7946,
       "solved_by_kind": {
         "open": 3166,
-        "known": 4778,
+        "known": 4780,
         "warmup": 0,
         "unformalized": 0
       },
@@ -267,12 +267,12 @@
       "url": "https://lefttosolve.com/programs/Mathematics%20Stack%20Exchange%20%28not%20formalized%29",
       "total": 394,
       "by_kind": {
-        "open": 273,
+        "open": 275,
         "known": 89,
         "warmup": 0,
-        "unformalized": 32
+        "unformalized": 30
       },
-      "formalized_in_lean": 362,
+      "formalized_in_lean": 364,
       "solved": 103,
       "solved_by_kind": {
         "open": 21,
@@ -523,12 +523,12 @@
       "url": "https://lefttosolve.com/programs/Community%20proposals",
       "total": 33,
       "by_kind": {
-        "open": 19,
+        "open": 20,
         "known": 0,
         "warmup": 0,
-        "unformalized": 14
+        "unformalized": 13
       },
-      "formalized_in_lean": 19,
+      "formalized_in_lean": 20,
       "solved": 1,
       "solved_by_kind": {
         "open": 1,
