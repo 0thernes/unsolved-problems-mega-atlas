@@ -2781,7 +2781,7 @@
           "id": "Bloch.blochConstant_exact_value",
           "title": "Bloch and Landau constants — blochConstant exact value",
           "program": "Wikipedia",
-          "kind": "open",
+          "kind": "known",
           "solved": false,
           "relation": "primary",
           "via": "curated-override",

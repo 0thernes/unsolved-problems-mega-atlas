@@ -2,7 +2,7 @@
   "schema_version": "1.0.0",
   "source": "https://lefttosolve.com/programs",
   "api": "https://lefttosolve.com/api/problems",
-  "retrieved_utc": "2026-12-21T06:27:33Z",
+  "retrieved_utc": "2026-12-22T06:22:14Z",
   "kept_fields": [
     "id",
     "title",
@@ -17,21 +17,21 @@
   "crosswalk_matches": 282,
   "solved_by_kind": {
     "open": 3919,
-    "known": 9178,
+    "known": 9182,
     "warmup": 82,
     "unformalized": 0
   },
-  "reported_total": 62781,
-  "fetched_total": 62781,
+  "reported_total": 62782,
+  "fetched_total": 62782,
   "upstream": {
     "repo": "https://github.com/google-deepmind/formal-conjectures",
     "commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53"
   },
   "catalog": {
-    "open": 45485,
-    "known": 9463,
+    "open": 45790,
+    "known": 9467,
     "warmup": 82,
-    "unformalized": 7751
+    "unformalized": 7443
   },
   "reported_program_totals": {
     "AI Science Tracker (Marcello Pichini)": 23,
@@ -51,7 +51,7 @@
     "Mathematics Stack Exchange (not formalized)": 394,
     "Millennium Prize": 6,
     "OEIS": 461,
-    "OEIS conjectures (not formalized)": 18445,
+    "OEIS conjectures (not formalized)": 18446,
     "Open Problem Garden": 316,
     "Open Quantum Problems": 20,
     "Open problems in information theory (gokhanmergen)": 6,
@@ -74,16 +74,16 @@
       "url": "https://lefttosolve.com/programs/MathOverflow%20%28not%20formalized%29",
       "total": 35760,
       "by_kind": {
-        "open": 26674,
-        "known": 1712,
+        "open": 26978,
+        "known": 1713,
         "warmup": 0,
-        "unformalized": 7374
+        "unformalized": 7069
       },
-      "formalized_in_lean": 28386,
-      "solved": 2062,
+      "formalized_in_lean": 28691,
+      "solved": 2063,
       "solved_by_kind": {
         "open": 391,
-        "known": 1671,
+        "known": 1672,
         "warmup": 0,
         "unformalized": 0
       },
@@ -105,18 +105,18 @@
       "program": "OEIS conjectures (not formalized)",
       "slug": "oeis-conjectures-not-formalized",
       "url": "https://lefttosolve.com/programs/OEIS%20conjectures%20%28not%20formalized%29",
-      "total": 18445,
+      "total": 18446,
       "by_kind": {
-        "open": 13632,
-        "known": 4799,
+        "open": 13631,
+        "known": 4801,
         "warmup": 0,
         "unformalized": 14
       },
-      "formalized_in_lean": 18431,
-      "solved": 7946,
+      "formalized_in_lean": 18432,
+      "solved": 7948,
       "solved_by_kind": {
         "open": 3166,
-        "known": 4780,
+        "known": 4782,
         "warmup": 0,
         "unformalized": 0
       },
@@ -177,10 +177,10 @@
         "unformalized": 0
       },
       "formalized_in_lean": 2068,
-      "solved": 1289,
+      "solved": 1290,
       "solved_by_kind": {
         "open": 11,
-        "known": 1264,
+        "known": 1265,
         "warmup": 14,
         "unformalized": 0
       },
@@ -203,8 +203,8 @@
       "url": "https://lefttosolve.com/programs/Wikipedia",
       "total": 614,
       "by_kind": {
-        "open": 318,
-        "known": 291,
+        "open": 317,
+        "known": 292,
         "warmup": 5,
         "unformalized": 0
       },
@@ -267,12 +267,12 @@
       "url": "https://lefttosolve.com/programs/Mathematics%20Stack%20Exchange%20%28not%20formalized%29",
       "total": 394,
       "by_kind": {
-        "open": 275,
+        "open": 276,
         "known": 89,
         "warmup": 0,
-        "unformalized": 30
+        "unformalized": 29
       },
-      "formalized_in_lean": 364,
+      "formalized_in_lean": 365,
       "solved": 103,
       "solved_by_kind": {
         "open": 21,
@@ -523,12 +523,12 @@
       "url": "https://lefttosolve.com/programs/Community%20proposals",
       "total": 33,
       "by_kind": {
-        "open": 20,
+        "open": 22,
         "known": 0,
         "warmup": 0,
-        "unformalized": 13
+        "unformalized": 11
       },
-      "formalized_in_lean": 20,
+      "formalized_in_lean": 22,
       "solved": 1,
       "solved_by_kind": {
         "open": 1,

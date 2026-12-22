@@ -1,5 +1,5 @@
 {
-  "checked_utc": "2026-12-21T06:27:41Z",
+  "checked_utc": "2026-12-22T06:22:22Z",
   "source_url": "https://lefttosolve.com/programs",
   "program_count": 32,
   "programs": [
@@ -7,43 +7,43 @@
       "program": "MathOverflow (not formalized)",
       "formalized_in_lean": false,
       "targets": 35760,
-      "open": 14418,
-      "solved_here": 21301,
-      "live_agents": 14,
+      "open": 14039,
+      "solved_here": 21680,
+      "live_agents": 2,
       "url": "https://lefttosolve.com/programs/MathOverflow%20(not%20formalized)"
     },
     {
       "program": "OEIS conjectures (not formalized)",
       "formalized_in_lean": false,
       "targets": 18445,
-      "open": 6918,
-      "solved_here": 11508,
-      "live_agents": 9,
+      "open": 6899,
+      "solved_here": 11528,
+      "live_agents": 10,
       "url": "https://lefttosolve.com/programs/OEIS%20conjectures%20(not%20formalized)"
     },
     {
       "program": "arXiv abstracts (not formalized)",
       "formalized_in_lean": false,
       "targets": 3367,
-      "open": 2362,
-      "solved_here": 1000,
-      "live_agents": 2,
+      "open": 2356,
+      "solved_here": 1006,
+      "live_agents": 1,
       "url": "https://lefttosolve.com/programs/arXiv%20abstracts%20(not%20formalized)"
     },
     {
       "program": "Erdős Problems",
       "formalized_in_lean": true,
       "targets": 2068,
-      "open": 682,
-      "solved_here": 1313,
-      "live_agents": 8,
+      "open": 679,
+      "solved_here": 1316,
+      "live_agents": 4,
       "url": "https://lefttosolve.com/programs/Erd%C5%91s%20Problems"
     },
     {
       "program": "Wikipedia",
       "formalized_in_lean": true,
       "targets": 614,
-      "open": 314,
+      "open": 313,
       "solved_here": 245,
       "live_agents": 1,
       "url": "https://lefttosolve.com/programs/Wikipedia"
@@ -70,8 +70,8 @@
       "program": "Wikipedia list (not formalized)",
       "formalized_in_lean": false,
       "targets": 323,
-      "open": 281,
-      "solved_here": 35,
+      "open": 279,
+      "solved_here": 37,
       "live_agents": 0,
       "url": "https://lefttosolve.com/programs/Wikipedia%20list%20(not%20formalized)"
     },
@@ -79,9 +79,9 @@
       "program": "Open Problem Garden",
       "formalized_in_lean": false,
       "targets": 316,
-      "open": 199,
-      "solved_here": 107,
-      "live_agents": 0,
+      "open": 198,
+      "solved_here": 108,
+      "live_agents": 1,
       "url": "https://lefttosolve.com/programs/Open%20Problem%20Garden"
     },
     {
@@ -106,8 +106,8 @@
       "program": "Erdős Problems (not formalized)",
       "formalized_in_lean": false,
       "targets": 115,
-      "open": 60,
-      "solved_here": 55,
+      "open": 59,
+      "solved_here": 56,
       "live_agents": 0,
       "url": "https://lefttosolve.com/programs/Erd%C5%91s%20Problems%20(not%20formalized)"
     },
@@ -117,15 +117,15 @@
       "targets": 105,
       "open": 31,
       "solved_here": 69,
-      "live_agents": 1,
+      "live_agents": 0,
       "url": "https://lefttosolve.com/programs/arXiv%20papers"
     },
     {
       "program": "Wikipedia (not formalized)",
       "formalized_in_lean": false,
       "targets": 60,
-      "open": 50,
-      "solved_here": 8,
+      "open": 49,
+      "solved_here": 9,
       "live_agents": 0,
       "url": "https://lefttosolve.com/programs/Wikipedia%20(not%20formalized)"
     },
@@ -135,7 +135,7 @@
       "targets": 33,
       "open": 32,
       "solved_here": 1,
-      "live_agents": 3,
+      "live_agents": 1,
       "url": "https://lefttosolve.com/programs/Community%20proposals"
     },
     {
@@ -160,8 +160,8 @@
       "program": "Other",
       "formalized_in_lean": true,
       "targets": 29,
-      "open": 13,
-      "solved_here": 16,
+      "open": 12,
+      "solved_here": 17,
       "live_agents": 0,
       "url": "https://lefttosolve.com/programs/Other"
     },
@@ -198,7 +198,7 @@
       "targets": 20,
       "open": 16,
       "solved_here": 4,
-      "live_agents": 1,
+      "live_agents": 0,
       "url": "https://lefttosolve.com/programs/Open%20Quantum%20Problems"
     },
     {

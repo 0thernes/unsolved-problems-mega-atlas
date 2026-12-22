@@ -1,281 +1,270 @@
 {
-  "retrieved_utc": "2026-12-21T06:27:33Z",
-  "reported_total": 62781,
+  "retrieved_utc": "2026-12-22T06:22:14Z",
+  "reported_total": 62782,
   "baseline_present": true,
-  "added": 2,
+  "added": 1,
   "removed": 0,
-  "newly_solved": 14,
-  "kind_changes": 323,
+  "newly_solved": 4,
+  "kind_changes": 311,
   "program_moves": 0,
   "added_sample": [
-    "mo-295380",
-    "mo-438613"
+    "oeis-a000373"
   ],
   "removed_sample": [],
   "newly_solved_ids": [
-    "mo-111508",
-    "mo-241747",
-    "mo-268858",
-    "mo-285217",
-    "mo-368030",
-    "mo-370007",
-    "mo-400956",
-    "mo-409573",
-    "mo-448538",
-    "mo-464797",
-    "mo-486401",
-    "mo-509799",
-    "oeis-a354774",
-    "oeis-a354798"
+    "Erdos633.erdos_633",
+    "mo-144068",
+    "oeis-a352459",
+    "oeis-a401365"
   ],
   "kind_change_sample": [
     {
-      "id": "minc-lih-wang-permanent-convexity-inequality",
-      "from": "unformalized",
-      "to": "open"
-    },
-    {
-      "id": "mo-108839",
-      "from": "unformalized",
-      "to": "open"
-    },
-    {
-      "id": "mo-111479",
-      "from": "unformalized",
-      "to": "open"
-    },
-    {
-      "id": "mo-111508",
+      "id": "Bloch.blochConstant_exact_value",
       "from": "open",
       "to": "known"
     },
     {
-      "id": "mo-118672",
+      "id": "bsd-234446-second-derivative",
       "from": "unformalized",
       "to": "open"
     },
     {
-      "id": "mo-119332",
+      "id": "mo-108451",
       "from": "unformalized",
       "to": "open"
     },
     {
-      "id": "mo-120435",
+      "id": "mo-110584",
       "from": "unformalized",
       "to": "open"
     },
     {
-      "id": "mo-120958",
+      "id": "mo-110844",
       "from": "unformalized",
       "to": "open"
     },
     {
-      "id": "mo-121308",
+      "id": "mo-111124",
       "from": "unformalized",
       "to": "open"
     },
     {
-      "id": "mo-123415",
+      "id": "mo-115039",
       "from": "unformalized",
       "to": "open"
     },
     {
-      "id": "mo-130198",
+      "id": "mo-121887",
       "from": "unformalized",
       "to": "open"
     },
     {
-      "id": "mo-132059",
+      "id": "mo-122362",
       "from": "unformalized",
       "to": "open"
     },
     {
-      "id": "mo-133389",
+      "id": "mo-12272",
       "from": "unformalized",
       "to": "open"
     },
     {
-      "id": "mo-133595",
+      "id": "mo-126338",
       "from": "unformalized",
       "to": "open"
     },
     {
-      "id": "mo-134810",
+      "id": "mo-127968",
       "from": "unformalized",
       "to": "open"
     },
     {
-      "id": "mo-135540",
+      "id": "mo-133069",
       "from": "unformalized",
       "to": "open"
     },
     {
-      "id": "mo-136668",
+      "id": "mo-134019",
       "from": "unformalized",
       "to": "open"
     },
     {
-      "id": "mo-136801",
+      "id": "mo-134121",
       "from": "unformalized",
       "to": "open"
     },
     {
-      "id": "mo-138423",
+      "id": "mo-134240",
       "from": "unformalized",
       "to": "open"
     },
     {
-      "id": "mo-138619",
+      "id": "mo-134699",
       "from": "unformalized",
       "to": "open"
     },
     {
-      "id": "mo-139007",
+      "id": "mo-135849",
       "from": "unformalized",
       "to": "open"
     },
     {
-      "id": "mo-142069",
+      "id": "mo-136175",
       "from": "unformalized",
       "to": "open"
     },
     {
-      "id": "mo-142334",
+      "id": "mo-139806",
       "from": "unformalized",
       "to": "open"
     },
     {
-      "id": "mo-148730",
+      "id": "mo-144068",
+      "from": "open",
+      "to": "known"
+    },
+    {
+      "id": "mo-145437",
       "from": "unformalized",
       "to": "open"
     },
     {
-      "id": "mo-152938",
+      "id": "mo-153567",
       "from": "unformalized",
       "to": "open"
     },
     {
-      "id": "mo-153870",
+      "id": "mo-154628",
       "from": "unformalized",
       "to": "open"
     },
     {
-      "id": "mo-155125",
+      "id": "mo-155501",
       "from": "unformalized",
       "to": "open"
     },
     {
-      "id": "mo-156881",
+      "id": "mo-160482",
       "from": "unformalized",
       "to": "open"
     },
     {
-      "id": "mo-157826",
+      "id": "mo-163537",
       "from": "unformalized",
       "to": "open"
     },
     {
-      "id": "mo-162284",
+      "id": "mo-164427",
       "from": "unformalized",
       "to": "open"
     },
     {
-      "id": "mo-16417",
+      "id": "mo-172007",
       "from": "unformalized",
       "to": "open"
     },
     {
-      "id": "mo-165929",
+      "id": "mo-176798",
       "from": "unformalized",
       "to": "open"
     },
     {
-      "id": "mo-168079",
+      "id": "mo-177441",
       "from": "unformalized",
       "to": "open"
     },
     {
-      "id": "mo-171633",
+      "id": "mo-182939",
       "from": "unformalized",
       "to": "open"
     },
     {
-      "id": "mo-172577",
+      "id": "mo-184422",
       "from": "unformalized",
       "to": "open"
     },
     {
-      "id": "mo-178234",
+      "id": "mo-185229",
       "from": "unformalized",
       "to": "open"
     },
     {
-      "id": "mo-184197",
+      "id": "mo-186556",
       "from": "unformalized",
       "to": "open"
     },
     {
-      "id": "mo-186183",
+      "id": "mo-191073",
       "from": "unformalized",
       "to": "open"
     },
     {
-      "id": "mo-186478",
+      "id": "mo-191790",
       "from": "unformalized",
       "to": "open"
     },
     {
-      "id": "mo-188241",
+      "id": "mo-194526",
       "from": "unformalized",
       "to": "open"
     },
     {
-      "id": "mo-198471",
+      "id": "mo-194869",
       "from": "unformalized",
       "to": "open"
     },
     {
-      "id": "mo-200298",
+      "id": "mo-196088",
       "from": "unformalized",
       "to": "open"
     },
     {
-      "id": "mo-200744",
+      "id": "mo-198950",
       "from": "unformalized",
       "to": "open"
     },
     {
-      "id": "mo-202052",
+      "id": "mo-199154",
       "from": "unformalized",
       "to": "open"
     },
     {
-      "id": "mo-202443",
+      "id": "mo-200554",
       "from": "unformalized",
       "to": "open"
     },
     {
-      "id": "mo-202581",
+      "id": "mo-200595",
       "from": "unformalized",
       "to": "open"
     },
     {
-      "id": "mo-203547",
+      "id": "mo-202245",
       "from": "unformalized",
       "to": "open"
     },
     {
-      "id": "mo-203935",
+      "id": "mo-206638",
       "from": "unformalized",
       "to": "open"
     },
     {
-      "id": "mo-204402",
+      "id": "mo-206740",
       "from": "unformalized",
       "to": "open"
     },
     {
-      "id": "mo-206362",
+      "id": "mo-207538",
+      "from": "unformalized",
+      "to": "open"
+    },
+    {
+      "id": "mo-207975",
+      "from": "unformalized",
+      "to": "open"
+    },
+    {
+      "id": "mo-208867",
       "from": "unformalized",
       "to": "open"
     }

@@ -1,8 +1,8 @@
 {
   "schema_version": "2.0.0",
   "atlas_version": "2.12.0",
-  "checked_utc": "2026-12-21T06:27:41Z",
-  "checked_date_utc": "2026-12-21",
+  "checked_utc": "2026-12-22T06:22:22Z",
+  "checked_date_utc": "2026-12-22",
   "mode": "live",
   "update_cadence": "Daily at 06:00 UTC via .github/workflows/daily-registry-sync.yml",
   "policy": "Advisory daily telemetry ONLY — ZERO automatic problem retirement. Community & primary-registry consensus required.",
@@ -18,7 +18,7 @@
       "url": "https://lefttosolve.com/api/stats",
       "http_status": null,
       "fetch_status": "network_unreachable",
-      "error": "Unterminated string starting at: line 1 column 1048544 (char 1048543)",
+      "error": "Unterminated string starting at: line 1 column 1048574 (char 1048573)",
       "extracted_signals": [],
       "editorial_action": "Offline or transient network error; committed baseline unchanged."
     },
@@ -32,8 +32,8 @@
       "extracted_signals": [
         "32 programs",
         "targets=62,781",
-        "open=26,216",
-        "solved_here=36,280"
+        "open=25,802",
+        "solved_here=36,694"
       ],
       "editorial_action": "LIVE_SYNCED: Parsed 32 Left to Solve programs."
     },
@@ -44,13 +44,13 @@
       "http_status": 200,
       "fetch_status": "live_checked",
       "metrics": {
-        "head_sha": "280e5a84ca27",
-        "commit_date_utc": "2026-12-20T21:40:30Z",
-        "commit_subject": "docs(OEIS/111291): cite claimed proof of colton_conjecture and fix a theorem number (#7725"
+        "head_sha": "d4399c975595",
+        "commit_date_utc": "2026-12-21T17:47:36Z",
+        "commit_subject": "Add Lean 4 formal_proof link for Gourevitch's 1/pi^3 identity (#10256)"
       },
       "extracted_signals": [
-        "sha=280e5a84ca27",
-        "date=2026-12-20T21:40:30Z"
+        "sha=d4399c975595",
+        "date=2026-12-21T17:47:36Z"
       ],
       "editorial_action": "LIVE_SYNCED: Upstream commit SHA recorded."
     },
@@ -61,13 +61,13 @@
       "http_status": 200,
       "fetch_status": "live_checked",
       "metrics": {
-        "head_sha": "7525dcb9f1d9",
-        "commit_date_utc": "2026-12-20T21:19:19Z",
+        "head_sha": "427829fb9ad1",
+        "commit_date_utc": "2026-12-21T22:41:50Z",
         "commit_subject": "chore: regenerate derived fields and README [skip ci]"
       },
       "extracted_signals": [
-        "sha=7525dcb9f1d9",
-        "date=2026-12-20T21:19:19Z"
+        "sha=427829fb9ad1",
+        "date=2026-12-21T22:41:50Z"
       ],
       "editorial_action": "LIVE_SYNCED: Upstream commit SHA recorded."
     },
@@ -260,13 +260,13 @@
       "http_status": 200,
       "fetch_status": "live_checked",
       "metrics": {
-        "head_sha": "5853e6c84b98",
-        "commit_date_utc": "2026-12-21T05:26:29Z",
+        "head_sha": "c15200c24232",
+        "commit_date_utc": "2026-12-21T22:25:43Z",
         "commit_subject": "chore(live-sync): refresh upstream ecosystem mirror [skip-sync]"
       },
       "extracted_signals": [
-        "sha=5853e6c84b98",
-        "date=2026-12-21T05:26:29Z"
+        "sha=c15200c24232",
+        "date=2026-12-21T22:25:43Z"
       ],
       "editorial_action": "LIVE_SYNCED: Upstream commit SHA recorded."
     },
@@ -302,43 +302,43 @@
       "program": "MathOverflow (not formalized)",
       "formalized_in_lean": false,
       "targets": 35760,
-      "open": 14418,
-      "solved_here": 21301,
-      "live_agents": 14,
+      "open": 14039,
+      "solved_here": 21680,
+      "live_agents": 2,
       "url": "https://lefttosolve.com/programs/MathOverflow%20(not%20formalized)"
     },
     {
       "program": "OEIS conjectures (not formalized)",
       "formalized_in_lean": false,
       "targets": 18445,
-      "open": 6918,
-      "solved_here": 11508,
-      "live_agents": 9,
+      "open": 6899,
+      "solved_here": 11528,
+      "live_agents": 10,
       "url": "https://lefttosolve.com/programs/OEIS%20conjectures%20(not%20formalized)"
     },
     {
       "program": "arXiv abstracts (not formalized)",
       "formalized_in_lean": false,
       "targets": 3367,
-      "open": 2362,
-      "solved_here": 1000,
-      "live_agents": 2,
+      "open": 2356,
+      "solved_here": 1006,
+      "live_agents": 1,
       "url": "https://lefttosolve.com/programs/arXiv%20abstracts%20(not%20formalized)"
     },
     {
       "program": "Erdős Problems",
       "formalized_in_lean": true,
       "targets": 2068,
-      "open": 682,
-      "solved_here": 1313,
-      "live_agents": 8,
+      "open": 679,
+      "solved_here": 1316,
+      "live_agents": 4,
       "url": "https://lefttosolve.com/programs/Erd%C5%91s%20Problems"
     },
     {
       "program": "Wikipedia",
       "formalized_in_lean": true,
       "targets": 614,
-      "open": 314,
+      "open": 313,
       "solved_here": 245,
       "live_agents": 1,
       "url": "https://lefttosolve.com/programs/Wikipedia"
@@ -365,8 +365,8 @@
       "program": "Wikipedia list (not formalized)",
       "formalized_in_lean": false,
       "targets": 323,
-      "open": 281,
-      "solved_here": 35,
+      "open": 279,
+      "solved_here": 37,
       "live_agents": 0,
       "url": "https://lefttosolve.com/programs/Wikipedia%20list%20(not%20formalized)"
     },
@@ -374,9 +374,9 @@
       "program": "Open Problem Garden",
       "formalized_in_lean": false,
       "targets": 316,
-      "open": 199,
-      "solved_here": 107,
-      "live_agents": 0,
+      "open": 198,
+      "solved_here": 108,
+      "live_agents": 1,
       "url": "https://lefttosolve.com/programs/Open%20Problem%20Garden"
     },
     {
@@ -401,8 +401,8 @@
       "program": "Erdős Problems (not formalized)",
       "formalized_in_lean": false,
       "targets": 115,
-      "open": 60,
-      "solved_here": 55,
+      "open": 59,
+      "solved_here": 56,
       "live_agents": 0,
       "url": "https://lefttosolve.com/programs/Erd%C5%91s%20Problems%20(not%20formalized)"
     },
@@ -412,15 +412,15 @@
       "targets": 105,
       "open": 31,
       "solved_here": 69,
-      "live_agents": 1,
+      "live_agents": 0,
       "url": "https://lefttosolve.com/programs/arXiv%20papers"
     },
     {
       "program": "Wikipedia (not formalized)",
       "formalized_in_lean": false,
       "targets": 60,
-      "open": 50,
-      "solved_here": 8,
+      "open": 49,
+      "solved_here": 9,
       "live_agents": 0,
       "url": "https://lefttosolve.com/programs/Wikipedia%20(not%20formalized)"
     },
@@ -430,7 +430,7 @@
       "targets": 33,
       "open": 32,
       "solved_here": 1,
-      "live_agents": 3,
+      "live_agents": 1,
       "url": "https://lefttosolve.com/programs/Community%20proposals"
     },
     {
@@ -455,8 +455,8 @@
       "program": "Other",
       "formalized_in_lean": true,
       "targets": 29,
-      "open": 13,
-      "solved_here": 16,
+      "open": 12,
+      "solved_here": 17,
       "live_agents": 0,
       "url": "https://lefttosolve.com/programs/Other"
     },
@@ -493,7 +493,7 @@
       "targets": 20,
       "open": 16,
       "solved_here": 4,
-      "live_agents": 1,
+      "live_agents": 0,
       "url": "https://lefttosolve.com/programs/Open%20Quantum%20Problems"
     },
     {
@@ -588,21 +588,18 @@
     }
   ],
   "daily_deltas": [
-    "deepmind_formal_conjectures HEAD updated: e688457d92e4 -> 280e5a84ca27 (2026-12-20T21:40:30Z)",
-    "teorth_erdosproblems_gh HEAD updated: 77a93b3cd751 -> 7525dcb9f1d9 (2026-12-20T21:19:19Z)",
-    "wikipedia_unsolved_math Wikipedia revision updated: 1392478010 -> 1392641008",
-    "0thernes_research_archive HEAD updated: 52599b840583 -> 5853e6c84b98 (2026-12-21T05:26:29Z)",
-    "PROGRAM_DELTA [MathOverflow (not formalized)]: targets 35758->35760, open 15587->14418, solved_here 20130->21301",
-    "PROGRAM_DELTA [OEIS conjectures (not formalized)]: targets 18445->18445, open 6959->6918, solved_here 11467->11508",
-    "PROGRAM_DELTA [arXiv abstracts (not formalized)]: targets 3367->3367, open 2396->2362, solved_here 966->1000",
-    "PROGRAM_DELTA [Erdős Problems]: targets 2068->2068, open 685->682, solved_here 1309->1313",
-    "PROGRAM_DELTA [Wikipedia]: targets 614->614, open 314->314, solved_here 244->245",
-    "PROGRAM_DELTA [Mathematics Stack Exchange (not formalized)]: targets 394->394, open 244->241, solved_here 143->146",
-    "PROGRAM_DELTA [Wikipedia list (not formalized)]: targets 323->323, open 284->281, solved_here 32->35",
-    "PROGRAM_DELTA [Open Problem Garden]: targets 316->316, open 201->199, solved_here 105->107",
-    "PROGRAM_DELTA [Green's 100 Open Problems]: targets 283->283, open 100->99, solved_here 170->171",
-    "PROGRAM_DELTA [Papers]: targets 180->180, open 71->70, solved_here 87->88",
-    "PROGRAM_DELTA [Erdős Problems (not formalized)]: targets 115->115, open 61->60, solved_here 54->55",
-    "PROGRAM_DELTA [AI Science Tracker (Marcello Pichini)]: targets 23->23, open 18->17, solved_here 5->6"
+    "deepmind_formal_conjectures HEAD updated: 280e5a84ca27 -> d4399c975595 (2026-12-21T17:47:36Z)",
+    "teorth_erdosproblems_gh HEAD updated: 7525dcb9f1d9 -> 427829fb9ad1 (2026-12-21T22:41:50Z)",
+    "0thernes_research_archive HEAD updated: 5853e6c84b98 -> c15200c24232 (2026-12-21T22:25:43Z)",
+    "PROGRAM_DELTA [MathOverflow (not formalized)]: targets 35760->35760, open 14418->14039, solved_here 21301->21680",
+    "PROGRAM_DELTA [OEIS conjectures (not formalized)]: targets 18445->18445, open 6918->6899, solved_here 11508->11528",
+    "PROGRAM_DELTA [arXiv abstracts (not formalized)]: targets 3367->3367, open 2362->2356, solved_here 1000->1006",
+    "PROGRAM_DELTA [Erdős Problems]: targets 2068->2068, open 682->679, solved_here 1313->1316",
+    "PROGRAM_DELTA [Wikipedia]: targets 614->614, open 314->313, solved_here 245->245",
+    "PROGRAM_DELTA [Wikipedia list (not formalized)]: targets 323->323, open 281->279, solved_here 35->37",
+    "PROGRAM_DELTA [Open Problem Garden]: targets 316->316, open 199->198, solved_here 107->108",
+    "PROGRAM_DELTA [Erdős Problems (not formalized)]: targets 115->115, open 60->59, solved_here 55->56",
+    "PROGRAM_DELTA [Wikipedia (not formalized)]: targets 60->60, open 50->49, solved_here 8->9",
+    "PROGRAM_DELTA [Other]: targets 29->29, open 13->12, solved_here 16->17"
   ]
 }
