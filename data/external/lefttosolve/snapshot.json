@@ -2,7 +2,7 @@
   "schema_version": "1.0.0",
   "source": "https://lefttosolve.com/programs",
   "api": "https://lefttosolve.com/api/problems",
-  "retrieved_utc": "2026-12-22T06:22:14Z",
+  "retrieved_utc": "2026-12-23T06:21:11Z",
   "kept_fields": [
     "id",
     "title",
@@ -17,26 +17,26 @@
   "crosswalk_matches": 282,
   "solved_by_kind": {
     "open": 3919,
-    "known": 9182,
+    "known": 9289,
     "warmup": 82,
     "unformalized": 0
   },
-  "reported_total": 62782,
-  "fetched_total": 62782,
+  "reported_total": 62827,
+  "fetched_total": 62827,
   "upstream": {
     "repo": "https://github.com/google-deepmind/formal-conjectures",
     "commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53"
   },
   "catalog": {
-    "open": 45790,
-    "known": 9467,
+    "open": 46141,
+    "known": 9568,
     "warmup": 82,
-    "unformalized": 7443
+    "unformalized": 7036
   },
   "reported_program_totals": {
     "AI Science Tracker (Marcello Pichini)": 23,
     "Books": 26,
-    "Community proposals": 33,
+    "Community proposals": 54,
     "Conjectures of Luc Gillibert": 3,
     "Erdős Problems": 2068,
     "Erdős Problems (not formalized)": 115,
@@ -47,7 +47,7 @@
     "Literature (not formalized)": 14,
     "Litt's Problems": 3,
     "MathOverflow": 21,
-    "MathOverflow (not formalized)": 35760,
+    "MathOverflow (not formalized)": 35764,
     "Mathematics Stack Exchange (not formalized)": 394,
     "Millennium Prize": 6,
     "OEIS": 461,
@@ -59,6 +59,7 @@
     "Optimization Constants": 31,
     "Other": 29,
     "Papers": 180,
+    "Physics (Lean)": 20,
     "Related to the Millennium Prize problems": 15,
     "Wikipedia": 614,
     "Wikipedia (not formalized)": 60,
@@ -72,18 +73,18 @@
       "program": "MathOverflow (not formalized)",
       "slug": "mathoverflow-not-formalized",
       "url": "https://lefttosolve.com/programs/MathOverflow%20%28not%20formalized%29",
-      "total": 35760,
+      "total": 35764,
       "by_kind": {
-        "open": 26978,
-        "known": 1713,
+        "open": 27325,
+        "known": 1778,
         "warmup": 0,
-        "unformalized": 7069
+        "unformalized": 6661
       },
-      "formalized_in_lean": 28691,
-      "solved": 2063,
+      "formalized_in_lean": 29103,
+      "solved": 2125,
       "solved_by_kind": {
         "open": 391,
-        "known": 1672,
+        "known": 1734,
         "warmup": 0,
         "unformalized": 0
       },
@@ -107,16 +108,16 @@
       "url": "https://lefttosolve.com/programs/OEIS%20conjectures%20%28not%20formalized%29",
       "total": 18446,
       "by_kind": {
-        "open": 13631,
-        "known": 4801,
+        "open": 13602,
+        "known": 4833,
         "warmup": 0,
-        "unformalized": 14
+        "unformalized": 11
       },
-      "formalized_in_lean": 18432,
-      "solved": 7948,
+      "formalized_in_lean": 18435,
+      "solved": 7981,
       "solved_by_kind": {
         "open": 3166,
-        "known": 4782,
+        "known": 4815,
         "warmup": 0,
         "unformalized": 0
       },
@@ -139,16 +140,16 @@
       "url": "https://lefttosolve.com/programs/arXiv%20abstracts%20%28not%20formalized%29",
       "total": 3367,
       "by_kind": {
-        "open": 2519,
-        "known": 538,
+        "open": 2540,
+        "known": 540,
         "warmup": 0,
-        "unformalized": 310
+        "unformalized": 287
       },
-      "formalized_in_lean": 3057,
-      "solved": 819,
+      "formalized_in_lean": 3080,
+      "solved": 821,
       "solved_by_kind": {
         "open": 286,
-        "known": 533,
+        "known": 535,
         "warmup": 0,
         "unformalized": 0
       },
@@ -171,16 +172,16 @@
       "url": "https://lefttosolve.com/programs/Erd%C5%91s%20Problems",
       "total": 2068,
       "by_kind": {
-        "open": 717,
-        "known": 1337,
+        "open": 716,
+        "known": 1338,
         "warmup": 14,
         "unformalized": 0
       },
       "formalized_in_lean": 2068,
-      "solved": 1290,
+      "solved": 1291,
       "solved_by_kind": {
         "open": 11,
-        "known": 1265,
+        "known": 1266,
         "warmup": 14,
         "unformalized": 0
       },
@@ -209,10 +210,10 @@
         "unformalized": 0
       },
       "formalized_in_lean": 614,
-      "solved": 243,
+      "solved": 247,
       "solved_by_kind": {
         "open": 2,
-        "known": 236,
+        "known": 240,
         "warmup": 5,
         "unformalized": 0
       },
@@ -267,12 +268,12 @@
       "url": "https://lefttosolve.com/programs/Mathematics%20Stack%20Exchange%20%28not%20formalized%29",
       "total": 394,
       "by_kind": {
-        "open": 276,
+        "open": 279,
         "known": 89,
         "warmup": 0,
-        "unformalized": 29
+        "unformalized": 26
       },
-      "formalized_in_lean": 365,
+      "formalized_in_lean": 368,
       "solved": 103,
       "solved_by_kind": {
         "open": 21,
@@ -331,12 +332,12 @@
       "url": "https://lefttosolve.com/programs/Open%20Problem%20Garden",
       "total": 316,
       "by_kind": {
-        "open": 221,
+        "open": 222,
         "known": 94,
         "warmup": 0,
-        "unformalized": 1
+        "unformalized": 0
       },
-      "formalized_in_lean": 315,
+      "formalized_in_lean": 316,
       "solved": 96,
       "solved_by_kind": {
         "open": 12,
@@ -401,10 +402,10 @@
         "unformalized": 0
       },
       "formalized_in_lean": 180,
-      "solved": 87,
+      "solved": 90,
       "solved_by_kind": {
         "open": 3,
-        "known": 79,
+        "known": 82,
         "warmup": 5,
         "unformalized": 0
       },
@@ -427,16 +428,16 @@
       "url": "https://lefttosolve.com/programs/Erd%C5%91s%20Problems%20%28not%20formalized%29",
       "total": 115,
       "by_kind": {
-        "open": 75,
-        "known": 40,
+        "open": 74,
+        "known": 41,
         "warmup": 0,
         "unformalized": 0
       },
       "formalized_in_lean": 115,
-      "solved": 41,
+      "solved": 42,
       "solved_by_kind": {
         "open": 1,
-        "known": 40,
+        "known": 41,
         "warmup": 0,
         "unformalized": 0
       },
@@ -465,10 +466,10 @@
         "unformalized": 0
       },
       "formalized_in_lean": 105,
-      "solved": 66,
+      "solved": 67,
       "solved_by_kind": {
         "open": 2,
-        "known": 61,
+        "known": 62,
         "warmup": 3,
         "unformalized": 0
       },
@@ -491,12 +492,12 @@
       "url": "https://lefttosolve.com/programs/Wikipedia%20%28not%20formalized%29",
       "total": 60,
       "by_kind": {
-        "open": 48,
+        "open": 49,
         "known": 10,
         "warmup": 0,
-        "unformalized": 2
+        "unformalized": 1
       },
-      "formalized_in_lean": 58,
+      "formalized_in_lean": 59,
       "solved": 8,
       "solved_by_kind": {
         "open": 0,
@@ -521,14 +522,14 @@
       "program": "Community proposals",
       "slug": "community-proposals",
       "url": "https://lefttosolve.com/programs/Community%20proposals",
-      "total": 33,
+      "total": 54,
       "by_kind": {
-        "open": 22,
+        "open": 31,
         "known": 0,
         "warmup": 0,
-        "unformalized": 11
+        "unformalized": 23
       },
-      "formalized_in_lean": 22,
+      "formalized_in_lean": 31,
       "solved": 1,
       "solved_by_kind": {
         "open": 1,
@@ -540,8 +541,8 @@
       "mean_difficulty": 60.0,
       "top_fields": [
         "Combinatorics",
-        "Linear Algebra",
         "Number Theory",
+        "Linear Algebra",
         "Graph Theory",
         "Convex & Discrete Geometry"
       ],
@@ -765,6 +766,38 @@
       ],
       "files": [
         "programs/open-quantum-problems.jsonl"
+      ]
+    },
+    {
+      "program": "Physics (Lean)",
+      "slug": "physics-lean",
+      "url": "https://lefttosolve.com/programs/Physics%20%28Lean%29",
+      "total": 20,
+      "by_kind": {
+        "open": 0,
+        "known": 0,
+        "warmup": 0,
+        "unformalized": 20
+      },
+      "formalized_in_lean": 0,
+      "solved": 0,
+      "solved_by_kind": {
+        "open": 0,
+        "known": 0,
+        "warmup": 0,
+        "unformalized": 0
+      },
+      "with_prize": 0,
+      "mean_difficulty": 60.0,
+      "top_fields": [
+        "Quantum Information",
+        "Mathematical Physics",
+        "Quantum Mechanics",
+        "Classical Mechanics",
+        "Statistical Mechanics"
+      ],
+      "files": [
+        "programs/physics-lean.jsonl"
       ]
     },
     {

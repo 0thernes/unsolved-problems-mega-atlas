@@ -1,70 +1,69 @@
 # Daily External Open-Problem Registry & Left-to-Solve Tracker (`v2.12.0`)
 
-> **Auto-Updated Daily (`06:00 UTC`):** `.github/workflows/daily-registry-sync.yml` · **Last Checked (UTC):** `2026-12-22T06:22:22Z` · **Mode:** `live`
+> **Auto-Updated Daily (`06:00 UTC`):** `.github/workflows/daily-registry-sync.yml` · **Last Checked (UTC):** `2026-12-23T06:21:19Z` · **Mode:** `live`
 
 - **Committed Registries Benchmarked:** `17`
 - **Live Public Trackers Polled Daily:** `17`
-- **Left to Solve Live Fronts (`lefttosolve.com/programs`):** `32` programs (`62,781` targets · `25,802` open · `1,668` Lean-4 formalized open · `36,694` solved-here)
+- **Left to Solve Live Fronts (`lefttosolve.com/programs`):** `32` programs (`62,782` targets · `25,647` open · `1,665` Lean-4 formalized open · `36,850` solved-here)
 - **Unretired Fall/Nov 2026 AI Claim Targets:** `12` (all remain `ai-claim-under-audit-nov2026`)
 - **Epistemic Policy:** Advisory daily telemetry ONLY — ZERO automatic problem retirement. Community & primary-registry consensus required.
 
 ## 1. Latest Day-over-Day Changes & Alerts
 
-- deepmind_formal_conjectures HEAD updated: 280e5a84ca27 -> d4399c975595 (2026-12-21T17:47:36Z)
-- teorth_erdosproblems_gh HEAD updated: 7525dcb9f1d9 -> 427829fb9ad1 (2026-12-21T22:41:50Z)
-- 0thernes_research_archive HEAD updated: 5853e6c84b98 -> c15200c24232 (2026-12-21T22:25:43Z)
-- PROGRAM_DELTA [MathOverflow (not formalized)]: targets 35760->35760, open 14418->14039, solved_here 21301->21680
-- PROGRAM_DELTA [OEIS conjectures (not formalized)]: targets 18445->18445, open 6918->6899, solved_here 11508->11528
-- PROGRAM_DELTA [arXiv abstracts (not formalized)]: targets 3367->3367, open 2362->2356, solved_here 1000->1006
-- PROGRAM_DELTA [Erdős Problems]: targets 2068->2068, open 682->679, solved_here 1313->1316
-- PROGRAM_DELTA [Wikipedia]: targets 614->614, open 314->313, solved_here 245->245
-- PROGRAM_DELTA [Wikipedia list (not formalized)]: targets 323->323, open 281->279, solved_here 35->37
-- PROGRAM_DELTA [Open Problem Garden]: targets 316->316, open 199->198, solved_here 107->108
-- PROGRAM_DELTA [Erdős Problems (not formalized)]: targets 115->115, open 60->59, solved_here 55->56
-- PROGRAM_DELTA [Wikipedia (not formalized)]: targets 60->60, open 50->49, solved_here 8->9
-- PROGRAM_DELTA [Other]: targets 29->29, open 13->12, solved_here 16->17
+- deepmind_formal_conjectures HEAD updated: d4399c975595 -> e1e1fae55a4e (2026-12-22T21:03:58Z)
+- teorth_erdosproblems_gh HEAD updated: 427829fb9ad1 -> 704768c7cd0d (2026-12-23T00:10:30Z)
+- wikipedia_unsolved_math Wikipedia revision updated: 1392641008 -> 1392902114
+- 0thernes_research_archive HEAD updated: c15200c24232 -> 8bfbc7a8d7fc (2026-12-23T06:20:52Z)
+- PROGRAM_DELTA [MathOverflow (not formalized)]: targets 35760->35760, open 14039->13901, solved_here 21680->21818
+- PROGRAM_DELTA [OEIS conjectures (not formalized)]: targets 18445->18446, open 6899->6896, solved_here 11528->11531
+- PROGRAM_DELTA [arXiv abstracts (not formalized)]: targets 3367->3367, open 2356->2352, solved_here 1006->1010
+- PROGRAM_DELTA [Erdős Problems]: targets 2068->2068, open 679->677, solved_here 1316->1319
+- PROGRAM_DELTA [Wikipedia list (not formalized)]: targets 323->323, open 279->276, solved_here 37->40
+- PROGRAM_DELTA [Open Problem Garden]: targets 316->316, open 198->196, solved_here 108->110
+- PROGRAM_DELTA [Wikipedia (not formalized)]: targets 60->60, open 49->47, solved_here 9->11
+- PROGRAM_DELTA [Community proposals]: targets 33->33, open 32->31, solved_here 1->2
 
 ## 2. All 17 Daily-Polled Global Open-Problem Registries
 
 | Registry | URL | HTTP | Status | Extracted Signals | Editorial Action |
 |---|---|---|---|---|---|
 | **Left to Solve Live Catalog Stats API** | https://lefttosolve.com/api/stats | `—` | `network_unreachable` | *(none / JS-rendered)* | Offline or transient network error; committed baseline unchanged. |
-| **Left to Solve — All Live Mathematical Programs** | https://lefttosolve.com/programs | `200` | `live_checked` | 32 programs; targets=62,781; open=25,802; solved_here=36,694 | LIVE_SYNCED: Parsed 32 Left to Solve programs. |
-| **Google DeepMind formal-conjectures (GitHub)** | https://api.github.com/repos/google-deepmind/formal-conjectures/commits/main | `200` | `live_checked` | sha=d4399c975595; date=2026-12-21T17:47:36Z | LIVE_SYNCED: Upstream commit SHA recorded. |
-| **Terence Tao / Thomas Bloom erdosproblems (GitHub)** | https://api.github.com/repos/teorth/erdosproblems/commits/main | `200` | `live_checked` | sha=427829fb9ad1; date=2026-12-21T22:41:50Z | LIVE_SYNCED: Upstream commit SHA recorded. |
+| **Left to Solve — All Live Mathematical Programs** | https://lefttosolve.com/programs | `200` | `live_checked` | 32 programs; targets=62,782; open=25,647; solved_here=36,850 | LIVE_SYNCED: Parsed 32 Left to Solve programs. |
+| **Google DeepMind formal-conjectures (GitHub)** | https://api.github.com/repos/google-deepmind/formal-conjectures/commits/main | `200` | `live_checked` | sha=e1e1fae55a4e; date=2026-12-22T21:03:58Z | LIVE_SYNCED: Upstream commit SHA recorded. |
+| **Terence Tao / Thomas Bloom erdosproblems (GitHub)** | https://api.github.com/repos/teorth/erdosproblems/commits/main | `200` | `live_checked` | sha=704768c7cd0d; date=2026-12-23T00:10:30Z | LIVE_SYNCED: Upstream commit SHA recorded. |
 | **Clay Mathematics Institute Millennium Prize Problems** | https://www.claymath.org/millennium-problems/ | `200` | `live_checked` | Millennium Prize Problems; Poincaré Conjecture; Poincaré conjecture | NO_RETIREMENT_DETECTED: committed baseline remains consistent. |
 | **Erdős Problems Database (Thomas F. Bloom)** | https://www.erdosproblems.com/ | `200` | `live_checked` | 1221 problems; Erdős Problems; Erdős problems | NO_RETIREMENT_DETECTED: committed baseline remains consistent. |
 | **ProofAtlas Open Problems Dataset** | https://proofatlas.ai/open-problems/ | `200` | `live_checked` | 500 open problems; Top 500; ProofAtlas | NO_RETIREMENT_DETECTED: committed baseline remains consistent. |
 | **Open Problem Garden** | https://www.openproblemgarden.org/ | `200` | `live_checked` | Open Problem Garden | NO_RETIREMENT_DETECTED: committed baseline remains consistent. |
-| **Wikipedia: List of Unsolved Problems in Mathematics** | https://en.wikipedia.org/api/rest_v1/page/summary/List_of_unsolved_problems_in_mathematics | `200` | `live_checked` | rev=1392641008; updated=2026-12-21T05:18:05Z | LIVE_SYNCED: Wikipedia revision tracked. |
+| **Wikipedia: List of Unsolved Problems in Mathematics** | https://en.wikipedia.org/api/rest_v1/page/summary/List_of_unsolved_problems_in_mathematics | `200` | `live_checked` | rev=1392902114; updated=2026-12-22T22:08:52Z | LIVE_SYNCED: Wikipedia revision tracked. |
 | **Wikipedia: List of Unsolved Problems in Physics** | https://en.wikipedia.org/api/rest_v1/page/summary/List_of_unsolved_problems_in_physics | `200` | `live_checked` | rev=1391041949; updated=2026-12-12T01:23:52Z | LIVE_SYNCED: Wikipedia revision tracked. |
 | **Wikipedia: List of Unsolved Problems in Computer Science** | https://en.wikipedia.org/api/rest_v1/page/summary/List_of_unsolved_problems_in_computer_science | `200` | `live_checked` | rev=1391164816; updated=2026-12-12T19:15:48Z | LIVE_SYNCED: Wikipedia revision tracked. |
 | **The Busy Beaver Challenge (BB(6) / Antihydra)** | https://bbchallenge.org/ | `200` | `live_checked` | BB(5) = 47,176,870; bbchallenge; busy beaver | NO_RETIREMENT_DETECTED: committed baseline remains consistent. |
 | **Kourovka Notebook (arXiv:1401.0300)** | https://arxiv.org/abs/1401.0300 | `200` | `live_checked` | [v1]; [v2]; [v3]; [v4]; [v5]; [v6]; [v7]; [v8]; [v9]; [v10] | NO_RETIREMENT_DETECTED: committed baseline remains consistent. |
 | **IQOQI Vienna Open Quantum Problems** | https://oqp.iqoqi.oeaw.ac.at/ | `200` | `live_checked` | Open Quantum Problems | NO_RETIREMENT_DETECTED: committed baseline remains consistent. |
 | **Lean FRO & Mathlib Initiative RH Verification Statement** | https://leanprover-community.github.io/blog/posts/riemann-hypothesis/ | `200` | `live_checked` | Riemann Hypothesis; Mathlib; Lean FRO | NO_RETIREMENT_DETECTED: committed baseline remains consistent. |
-| **0thernes Master Research Archive (GitHub)** | https://api.github.com/repos/0thernes/0thernes-research-archive/commits/main | `200` | `live_checked` | sha=c15200c24232; date=2026-12-21T22:25:43Z | LIVE_SYNCED: Upstream commit SHA recorded. |
+| **0thernes Master Research Archive (GitHub)** | https://api.github.com/repos/0thernes/0thernes-research-archive/commits/main | `200` | `live_checked` | sha=8bfbc7a8d7fc; date=2026-12-23T06:20:52Z | LIVE_SYNCED: Upstream commit SHA recorded. |
 | **Discovered Materials Grand Challenges** | https://discoveredmaterials.com/grand-challenges/ | `200` | `live_checked` | challenges=5/5; prize_pool=$1,000,000; submission=grandchallenges@discoveredmaterials.com | LIVE_SYNCED: Discovered Materials grand-challenge index recorded. Advisory only; zero automatic retirement. |
 
 ## 3. All 32 Live Fronts on Left to Solve (`https://lefttosolve.com/programs`)
 
 | # | Program / Front | Lean 4 Formalized | Targets | Open | Solved Here | Live Agents |
 |---:|---|---|---:|---:|---:|---:|
-| 1 | [MathOverflow (not formalized)](https://lefttosolve.com/programs/MathOverflow%20(not%20formalized)) | No | 35,760 | 14,039 | 21,680 | 2 |
-| 2 | [OEIS conjectures (not formalized)](https://lefttosolve.com/programs/OEIS%20conjectures%20(not%20formalized)) | No | 18,445 | 6,899 | 11,528 | 10 |
-| 3 | [arXiv abstracts (not formalized)](https://lefttosolve.com/programs/arXiv%20abstracts%20(not%20formalized)) | No | 3,367 | 2,356 | 1,006 | 1 |
-| 4 | [Erdős Problems](https://lefttosolve.com/programs/Erd%C5%91s%20Problems) | Yes | 2,068 | 679 | 1,316 | 4 |
+| 1 | [MathOverflow (not formalized)](https://lefttosolve.com/programs/MathOverflow%20(not%20formalized)) | No | 35,760 | 13,901 | 21,818 | 3 |
+| 2 | [OEIS conjectures (not formalized)](https://lefttosolve.com/programs/OEIS%20conjectures%20(not%20formalized)) | No | 18,446 | 6,896 | 11,531 | 7 |
+| 3 | [arXiv abstracts (not formalized)](https://lefttosolve.com/programs/arXiv%20abstracts%20(not%20formalized)) | No | 3,367 | 2,352 | 1,010 | 0 |
+| 4 | [Erdős Problems](https://lefttosolve.com/programs/Erd%C5%91s%20Problems) | Yes | 2,068 | 677 | 1,319 | 2 |
 | 5 | [Wikipedia](https://lefttosolve.com/programs/Wikipedia) | Yes | 614 | 313 | 245 | 1 |
 | 6 | [OEIS](https://lefttosolve.com/programs/OEIS) | Yes | 461 | 337 | 118 | 0 |
 | 7 | [Mathematics Stack Exchange (not formalized)](https://lefttosolve.com/programs/Mathematics%20Stack%20Exchange%20(not%20formalized)) | No | 394 | 241 | 146 | 0 |
-| 8 | [Wikipedia list (not formalized)](https://lefttosolve.com/programs/Wikipedia%20list%20(not%20formalized)) | No | 323 | 279 | 37 | 0 |
-| 9 | [Open Problem Garden](https://lefttosolve.com/programs/Open%20Problem%20Garden) | No | 316 | 198 | 108 | 1 |
+| 8 | [Wikipedia list (not formalized)](https://lefttosolve.com/programs/Wikipedia%20list%20(not%20formalized)) | No | 323 | 276 | 40 | 0 |
+| 9 | [Open Problem Garden](https://lefttosolve.com/programs/Open%20Problem%20Garden) | No | 316 | 196 | 110 | 1 |
 | 10 | [Green's 100 Open Problems](https://lefttosolve.com/programs/Green%27s%20100%20Open%20Problems) | Yes | 283 | 99 | 171 | 0 |
 | 11 | [Papers](https://lefttosolve.com/programs/Papers) | Yes | 180 | 70 | 88 | 0 |
 | 12 | [Erdős Problems (not formalized)](https://lefttosolve.com/programs/Erd%C5%91s%20Problems%20(not%20formalized)) | No | 115 | 59 | 56 | 0 |
-| 13 | [arXiv papers](https://lefttosolve.com/programs/arXiv%20papers) | Yes | 105 | 31 | 69 | 0 |
-| 14 | [Wikipedia (not formalized)](https://lefttosolve.com/programs/Wikipedia%20(not%20formalized)) | No | 60 | 49 | 9 | 0 |
-| 15 | [Community proposals](https://lefttosolve.com/programs/Community%20proposals) | Yes | 33 | 32 | 1 | 1 |
+| 13 | [arXiv papers](https://lefttosolve.com/programs/arXiv%20papers) | Yes | 105 | 31 | 69 | 2 |
+| 14 | [Wikipedia (not formalized)](https://lefttosolve.com/programs/Wikipedia%20(not%20formalized)) | No | 60 | 47 | 11 | 0 |
+| 15 | [Community proposals](https://lefttosolve.com/programs/Community%20proposals) | Yes | 33 | 31 | 2 | 1 |
 | 16 | [Optimization Constants](https://lefttosolve.com/programs/Optimization%20Constants) | Yes | 31 | 6 | 17 | 0 |
 | 17 | [Written on the Wall II](https://lefttosolve.com/programs/Written%20on%20the%20Wall%20II) | Yes | 31 | 3 | 28 | 0 |
 | 18 | [Other](https://lefttosolve.com/programs/Other) | Yes | 29 | 12 | 17 | 0 |
@@ -82,7 +81,7 @@
 | 30 | [Conjectures of Luc Gillibert](https://lefttosolve.com/programs/Conjectures%20of%20Luc%20Gillibert) | Yes | 3 | 1 | 2 | 0 |
 | 31 | [Litt's Problems](https://lefttosolve.com/programs/Litt%27s%20Problems) | Yes | 3 | 2 | 1 | 0 |
 | 32 | [Graph labeling conjectures](https://lefttosolve.com/programs/Graph%20labeling%20conjectures) | Yes | 1 | 0 | 1 | 0 |
-| — | **Total (32 Programs)** | — | **62,781** | **25,802** | **36,694** | **20** |
+| — | **Total (32 Programs)** | — | **62,782** | **25,647** | **36,850** | **17** |
 
 ## 4. Manual / Local Reproduction
 
