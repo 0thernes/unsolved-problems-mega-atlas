@@ -1,9 +1,9 @@
 {
   "status": "ok",
-  "method": "Across the 29 formal/curated programs (excluding raw unformalized Q&A/OEIS/arXiv-abstract streams), exact normalized base-title matching (NFKD, lowercase, parenthetical/possessive/stop-word removal) combined with reviewed curated overrides in data/external/lefttosolve/crosswalk_overrides.json",
+  "method": "Across the 31 formal/curated programs (excluding raw unformalized Q&A/OEIS/arXiv-abstract streams), exact normalized base-title matching (NFKD, lowercase, parenthetical/possessive/stop-word removal) combined with reviewed curated overrides in data/external/lefttosolve/crosswalk_overrides.json",
   "policy": "Advisory only. A Left to Solve 'solved' flag, kind reclassification (including open or unformalized to known), or catalogue removal never modifies the status of any curated Mega-Atlas problem. Matching solved flags are listed under external_solved_signals and absent curated ids under retired_upstream_ids for human review (links are title/identity-level, not statement-fidelity certifications).",
   "atlas_problems": 2006,
-  "curated_programs_scanned": 29,
+  "curated_programs_scanned": 31,
   "matched_atlas_problems": 282,
   "curated_override_problems": 276,
   "external_solved_signals": [
@@ -266,6 +266,16 @@
       "kind": "known",
       "relation": "primary",
       "url": "https://lefttosolve.com/p/wp-second-neighborhood-problem"
+    },
+    {
+      "atlas_id": "COMB-028",
+      "atlas_name": "Ryser's Conjecture on r-Partite Hypergraph Matchings and Covers (r ≥ 4)",
+      "lts_id": "wp-ryser-s-conjecture",
+      "lts_title": "Ryser's conjecture",
+      "program": "Wikipedia list (not formalized)",
+      "kind": "known",
+      "relation": "primary",
+      "url": "https://lefttosolve.com/p/wp-ryser-s-conjecture"
     },
     {
       "atlas_id": "XNT-001",
@@ -3260,7 +3270,7 @@
           "title": "Ryser's conjecture",
           "program": "Wikipedia list (not formalized)",
           "kind": "known",
-          "solved": false,
+          "solved": true,
           "relation": "primary",
           "via": "curated-override",
           "url": "https://lefttosolve.com/p/wp-ryser-s-conjecture"
