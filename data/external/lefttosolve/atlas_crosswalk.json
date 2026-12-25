@@ -1026,7 +1026,7 @@
           "id": "ChowlaLiouvilleConjecture.chowla_liouville_conjecture",
           "title": "Chowla's Conjecture",
           "program": "Wikipedia",
-          "kind": "open",
+          "kind": "known",
           "solved": false,
           "relation": "primary",
           "via": "curated-override",
@@ -3599,7 +3599,7 @@
       "lefttosolve": [
         {
           "id": "wp-generalized-continuum-hypothesis",
-          "title": "Does GCH imply diamondsuit (E^(λ⁺)_cf(λ)) for every singular cardinal λ?",
+          "title": "Does GCH imply diamondsuit (E^(λ⁺)_(cf(λ))) for every singular cardinal λ?",
           "program": "Wikipedia list (not formalized)",
           "kind": "open",
           "solved": false,
@@ -5511,7 +5511,7 @@
       "lefttosolve": [
         {
           "id": "OeisA110475.conjecture",
-          "title": "Number of symbols '' and '^' to write the canonical prime factorization of n",
+          "title": "Number of symbols '*' and '^' to write the canonical prime factorization of n",
           "program": "OEIS",
           "kind": "open",
           "solved": false,
@@ -5630,7 +5630,7 @@
       "lefttosolve": [
         {
           "id": "MathOverflow434111.restricted_prime_number_theorem",
-          "title": "Are prime numbers among sums of prime numbers distributed as frac n2ln(n)?",
+          "title": "Are prime numbers among sums of prime numbers distributed as (n)/(2ln(n))?",
           "program": "MathOverflow",
           "kind": "open",
           "solved": false,
