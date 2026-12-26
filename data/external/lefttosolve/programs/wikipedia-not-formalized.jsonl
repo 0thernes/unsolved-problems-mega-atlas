@@ -56,5 +56,5 @@
 {"difficulty":95,"fields":["Computational Complexity"],"id":"wpc-vp-vs-vnp","kind":"known","prize":null,"solved":false,"title":"VP versus VNP (Valiant's conjecture)","url":"https://lefttosolve.com/p/wpc-vp-vs-vnp"}
 {"difficulty":92,"fields":["Differential Geometry"],"id":"wpc-weak-cosmic-censorship","kind":"open","prize":null,"solved":false,"title":"Weak cosmic censorship conjecture","url":"https://lefttosolve.com/p/wpc-weak-cosmic-censorship"}
 {"difficulty":74,"fields":["Computer Science"],"id":"wpc-x-plus-y-sorting","kind":"open","prize":null,"solved":false,"title":"X + Y sorting","url":"https://lefttosolve.com/p/wpc-x-plus-y-sorting"}
-{"difficulty":100,"fields":["Quantum Theory"],"id":"wpc-yang-mills-existence-and-mass-gap","kind":"open","prize":null,"solved":false,"title":"Yang–Mills existence and mass gap","url":"https://lefttosolve.com/p/wpc-yang-mills-existence-and-mass-gap"}
+{"difficulty":100,"fields":["Quantum Theory"],"id":"wpc-yang-mills-existence-and-mass-gap","kind":"open","prize":"$1,000,000","solved":false,"title":"Yang–Mills existence and mass gap","url":"https://lefttosolve.com/p/wpc-yang-mills-existence-and-mass-gap"}
 {"difficulty":90,"fields":["Number Theory"],"id":"wpc-zeta-5-irrational","kind":"open","prize":null,"solved":false,"title":"Is ζ(5) irrational?","url":"https://lefttosolve.com/p/wpc-zeta-5-irrational"}
