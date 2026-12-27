@@ -2123,7 +2123,7 @@
           "id": "PoincareConjecture.poincare_conjecture.variants.smooth_dimension_four",
           "title": "PoincareConjecture — smooth dimension four",
           "program": "Related to the Millennium Prize problems",
-          "kind": "open",
+          "kind": "known",
           "solved": false,
           "relation": "primary",
           "via": "curated-override",
