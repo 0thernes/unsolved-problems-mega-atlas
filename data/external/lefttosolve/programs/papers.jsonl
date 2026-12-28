@@ -23,7 +23,7 @@
 {"difficulty":58,"fields":["PDEs"],"id":"DeGiorgi.DeGiorgi_eight","kind":"open","prize":null,"solved":false,"title":"De Giorgi's conjecture — DeGiorgi eight","url":"https://lefttosolve.com/p/DeGiorgi.DeGiorgi_eight"}
 {"difficulty":58,"fields":["PDEs"],"id":"DeGiorgi.DeGiorgi_five","kind":"open","prize":null,"solved":false,"title":"De Giorgi's conjecture — DeGiorgi five","url":"https://lefttosolve.com/p/DeGiorgi.DeGiorgi_five"}
 {"difficulty":58,"fields":["PDEs"],"id":"DeGiorgi.DeGiorgi_four","kind":"open","prize":null,"solved":false,"title":"De Giorgi's conjecture — DeGiorgi four","url":"https://lefttosolve.com/p/DeGiorgi.DeGiorgi_four"}
-{"difficulty":42,"fields":["PDEs"],"id":"DeGiorgi.DeGiorgi_ge_nine","kind":"known","prize":null,"solved":false,"title":"De Giorgi's conjecture — DeGiorgi ge nine","url":"https://lefttosolve.com/p/DeGiorgi.DeGiorgi_ge_nine"}
+{"difficulty":42,"fields":["PDEs"],"id":"DeGiorgi.DeGiorgi_ge_nine","kind":"known","prize":null,"solved":true,"title":"De Giorgi's conjecture — DeGiorgi ge nine","url":"https://lefttosolve.com/p/DeGiorgi.DeGiorgi_ge_nine"}
 {"difficulty":58,"fields":["PDEs"],"id":"DeGiorgi.DeGiorgi_le_eight","kind":"open","prize":null,"solved":false,"title":"De Giorgi's conjecture — DeGiorgi le eight","url":"https://lefttosolve.com/p/DeGiorgi.DeGiorgi_le_eight"}
 {"difficulty":58,"fields":["PDEs"],"id":"DeGiorgi.DeGiorgi_seven","kind":"open","prize":null,"solved":false,"title":"De Giorgi's conjecture — DeGiorgi seven","url":"https://lefttosolve.com/p/DeGiorgi.DeGiorgi_seven"}
 {"difficulty":58,"fields":["PDEs"],"id":"DeGiorgi.DeGiorgi_six","kind":"open","prize":null,"solved":false,"title":"De Giorgi's conjecture — DeGiorgi six","url":"https://lefttosolve.com/p/DeGiorgi.DeGiorgi_six"}
