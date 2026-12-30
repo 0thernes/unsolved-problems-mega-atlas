@@ -102,7 +102,7 @@
 {"difficulty":60,"fields":["Combinatorics"],"id":"erdos-811","kind":"open","prize":null,"solved":false,"title":"Erdős Problem 811","url":"https://lefttosolve.com/p/erdos-811"}
 {"difficulty":60,"fields":["Combinatorics"],"id":"erdos-836","kind":"known","prize":null,"solved":true,"title":"Erdős Problem 836","url":"https://lefttosolve.com/p/erdos-836"}
 {"difficulty":60,"fields":["Combinatorics"],"id":"erdos-84","kind":"open","prize":null,"solved":false,"title":"Erdős Problem 84","url":"https://lefttosolve.com/p/erdos-84"}
-{"difficulty":60,"fields":["Combinatorics","Number Theory"],"id":"erdos-866","kind":"open","prize":null,"solved":false,"title":"Erdős Problem 866","url":"https://lefttosolve.com/p/erdos-866"}
+{"difficulty":60,"fields":["Combinatorics","Number Theory"],"id":"erdos-866","kind":"known","prize":null,"solved":true,"title":"Erdős Problem 866","url":"https://lefttosolve.com/p/erdos-866"}
 {"difficulty":60,"fields":["Number Theory"],"id":"erdos-870","kind":"open","prize":null,"solved":false,"title":"Erdős Problem 870","url":"https://lefttosolve.com/p/erdos-870"}
 {"difficulty":60,"fields":["Number Theory"],"id":"erdos-879","kind":"open","prize":null,"solved":false,"title":"Erdős Problem 879","url":"https://lefttosolve.com/p/erdos-879"}
 {"difficulty":60,"fields":["Number Theory"],"id":"erdos-892","kind":"open","prize":null,"solved":false,"title":"Erdős Problem 892","url":"https://lefttosolve.com/p/erdos-892"}
