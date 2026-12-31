@@ -198,6 +198,16 @@
       "url": "https://lefttosolve.com/p/Erdos90.erdos_90"
     },
     {
+      "atlas_id": "ANL-028",
+      "atlas_name": "Falconer's Distance Set Conjecture (n ≥ 2)",
+      "lts_id": "wp-falconer-s-conjecture",
+      "lts_title": "Falconer's conjecture",
+      "program": "Wikipedia list (not formalized)",
+      "kind": "known",
+      "relation": "primary",
+      "url": "https://lefttosolve.com/p/wp-falconer-s-conjecture"
+    },
+    {
       "atlas_id": "ANL-030",
       "atlas_name": "Brennan's Conjecture on Integrability of Conformal Map Derivatives",
       "lts_id": "BrennanConjecture.brennan_universalSpectrumBounded",
@@ -276,6 +286,16 @@
       "kind": "known",
       "relation": "primary",
       "url": "https://lefttosolve.com/p/wp-ryser-s-conjecture"
+    },
+    {
+      "atlas_id": "CS-016",
+      "atlas_name": "Unique Games Conjecture (UGC) & Optimal Approximation Thresholds",
+      "lts_id": "wp-unique-games-conjecture",
+      "lts_title": "Unique games conjecture",
+      "program": "Wikipedia list (not formalized)",
+      "kind": "known",
+      "relation": "primary",
+      "url": "https://lefttosolve.com/p/wp-unique-games-conjecture"
     },
     {
       "atlas_id": "XNT-001",
@@ -1900,7 +1920,7 @@
           "title": "Bounded Burnside problem",
           "program": "Wikipedia",
           "kind": "known",
-          "solved": false,
+          "solved": true,
           "relation": "related",
           "via": "curated-override",
           "url": "https://lefttosolve.com/p/BoundedBurnsideProblem.bounded_burnside_problem"
@@ -2724,7 +2744,7 @@
           "title": "Falconer's conjecture",
           "program": "Wikipedia list (not formalized)",
           "kind": "known",
-          "solved": false,
+          "solved": true,
           "relation": "primary",
           "via": "curated-override",
           "url": "https://lefttosolve.com/p/wp-falconer-s-conjecture"
@@ -3545,6 +3565,16 @@
           "relation": "primary",
           "via": "curated-override",
           "url": "https://lefttosolve.com/p/wp-no-three-in-line-problem"
+        },
+        {
+          "id": "wp-no-three-in-line-problem-c2",
+          "title": "No-three-in-line problem",
+          "program": "Wikipedia list (not formalized)",
+          "kind": "open",
+          "solved": false,
+          "relation": "primary",
+          "via": "normalized-title",
+          "url": "https://lefttosolve.com/p/wp-no-three-in-line-problem-c2"
         }
       ]
     },
@@ -3789,7 +3819,7 @@
           "title": "Unique games conjecture",
           "program": "Wikipedia list (not formalized)",
           "kind": "known",
-          "solved": false,
+          "solved": true,
           "relation": "primary",
           "via": "curated-override",
           "url": "https://lefttosolve.com/p/wp-unique-games-conjecture"
