@@ -138,6 +138,16 @@
       "url": "https://lefttosolve.com/p/wp-nagata-s-conjecture-on-curves"
     },
     {
+      "atlas_id": "GEOM-040",
+      "atlas_name": "Kashaev–Murakami–Murakami Volume Conjecture",
+      "lts_id": "wp-volume-conjecture",
+      "lts_title": "Volume conjecture",
+      "program": "Wikipedia list (not formalized)",
+      "kind": "known",
+      "relation": "primary",
+      "url": "https://lefttosolve.com/p/wp-volume-conjecture"
+    },
+    {
       "atlas_id": "GEOM-057",
       "atlas_name": "Mahler's Conjecture on the Volume Product of Centrally Symmetric Convex Bodies (d ≥ 4)",
       "lts_id": "wpc-mahler-conjecture",
@@ -186,6 +196,16 @@
       "kind": "known",
       "relation": "variant",
       "url": "https://lefttosolve.com/p/MoserWorm.mosers_worm_problem_upper_bound"
+    },
+    {
+      "atlas_id": "GEOM-067",
+      "atlas_name": "Heilbronn Triangle Problem",
+      "lts_id": "wp-improving-lower-and-upper-bounds-for-the-heilbronn-triangle-problem",
+      "lts_title": "Improving lower and upper bounds for the Heilbronn triangle problem.",
+      "program": "Wikipedia list (not formalized)",
+      "kind": "known",
+      "relation": "primary",
+      "url": "https://lefttosolve.com/p/wp-improving-lower-and-upper-bounds-for-the-heilbronn-triangle-problem"
     },
     {
       "atlas_id": "GEOM-069",
@@ -436,6 +456,16 @@
       "kind": "warmup",
       "relation": "variant",
       "url": "https://lefttosolve.com/p/Erdos23.erdos_23.variants.n1"
+    },
+    {
+      "atlas_id": "XCOMB-026",
+      "atlas_name": "Erdős Problem #23 (Making Triangle-Free Graphs Bipartite by Deleting ≤ n^2/25 Edges)",
+      "lts_id": "Erdos23.erdos_23.variants.n5",
+      "lts_title": "Erdős Problem 23 — n5",
+      "program": "Erdős Problems",
+      "kind": "known",
+      "relation": "variant",
+      "url": "https://lefttosolve.com/p/Erdos23.erdos_23.variants.n5"
     },
     {
       "atlas_id": "XCOMB-026",
@@ -1405,8 +1435,8 @@
           "id": "wp-for-which-number-fields-does-hilbert-s-tenth-problem-hold",
           "title": "For which number fields does Hilbert's tenth problem hold?",
           "program": "Wikipedia list (not formalized)",
-          "kind": "open",
-          "solved": false,
+          "kind": "known",
+          "solved": true,
           "relation": "related",
           "via": "curated-override",
           "url": "https://lefttosolve.com/p/wp-for-which-number-fields-does-hilbert-s-tenth-problem-hold"
@@ -2357,8 +2387,8 @@
           "id": "wp-volume-conjecture",
           "title": "Volume conjecture",
           "program": "Wikipedia list (not formalized)",
-          "kind": "open",
-          "solved": false,
+          "kind": "known",
+          "solved": true,
           "relation": "primary",
           "via": "curated-override",
           "url": "https://lefttosolve.com/p/wp-volume-conjecture"
@@ -2580,8 +2610,8 @@
           "id": "wp-improving-lower-and-upper-bounds-for-the-heilbronn-triangle-problem",
           "title": "Improving lower and upper bounds for the Heilbronn triangle problem.",
           "program": "Wikipedia list (not formalized)",
-          "kind": "open",
-          "solved": false,
+          "kind": "known",
+          "solved": true,
           "relation": "primary",
           "via": "curated-override",
           "url": "https://lefttosolve.com/p/wp-improving-lower-and-upper-bounds-for-the-heilbronn-triangle-problem"
@@ -4613,7 +4643,7 @@
           "title": "Erdős Problem 23 — n5",
           "program": "Erdős Problems",
           "kind": "known",
-          "solved": false,
+          "solved": true,
           "relation": "variant",
           "via": "normalized-title",
           "url": "https://lefttosolve.com/p/Erdos23.erdos_23.variants.n5"
@@ -5594,7 +5624,7 @@
           "id": "Mathoverflow21003.mathoverflow_21003",
           "title": "Mathoverflow 21003",
           "program": "MathOverflow",
-          "kind": "open",
+          "kind": "known",
           "solved": false,
           "relation": "primary",
           "via": "curated-override",

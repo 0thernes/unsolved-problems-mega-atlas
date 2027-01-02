@@ -2,7 +2,7 @@
   "schema_version": "1.0.0",
   "source": "https://lefttosolve.com/programs",
   "api": "https://lefttosolve.com/api/problems",
-  "retrieved_utc": "2026-12-31T06:22:09Z",
+  "retrieved_utc": "2027-01-02T06:20:32Z",
   "kept_fields": [
     "id",
     "title",
@@ -17,21 +17,21 @@
   "crosswalk_matches": 282,
   "solved_by_kind": {
     "open": 3928,
-    "known": 11974,
+    "known": 12643,
     "warmup": 82,
     "unformalized": 0
   },
-  "reported_total": 65220,
-  "fetched_total": 65220,
+  "reported_total": 70151,
+  "fetched_total": 70151,
   "upstream": {
     "repo": "https://github.com/google-deepmind/formal-conjectures",
     "commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53"
   },
   "catalog": {
-    "open": 52315,
-    "known": 12133,
+    "open": 56718,
+    "known": 12844,
     "warmup": 82,
-    "unformalized": 690
+    "unformalized": 507
   },
   "reported_program_totals": {
     "AI Science Tracker (Marcello Pichini)": 23,
@@ -41,21 +41,21 @@
     "Computer science (Lean)": 455,
     "Conjectures of Luc Gillibert": 3,
     "Erdős Problems": 2068,
-    "Erdős Problems (not formalized)": 115,
+    "Erdős Problems (not formalized)": 120,
     "Graph labeling conjectures": 1,
     "Green's 100 Open Problems": 283,
     "Hilbert's Problems": 8,
     "Kourovka Notebook": 9,
-    "Literature (not formalized)": 14,
+    "Literature (not formalized)": 15,
     "Litt's Problems": 3,
     "MathOverflow": 21,
-    "MathOverflow (not formalized)": 36461,
-    "Mathematics Stack Exchange (not formalized)": 412,
+    "MathOverflow (not formalized)": 40196,
+    "Mathematics Stack Exchange (not formalized)": 456,
     "Millennium Prize": 6,
     "Neurology (Lean)": 63,
     "OEIS": 461,
-    "OEIS conjectures (not formalized)": 18925,
-    "Open Problem Garden": 316,
+    "OEIS conjectures (not formalized)": 19756,
+    "Open Problem Garden": 325,
     "Open Quantum Problems": 20,
     "Open problems in information theory (gokhanmergen)": 6,
     "Open problems of Krzysztof Burdzy": 11,
@@ -66,9 +66,9 @@
     "Related to the Millennium Prize problems": 15,
     "Wikipedia": 614,
     "Wikipedia (not formalized)": 60,
-    "Wikipedia list (not formalized)": 328,
+    "Wikipedia list (not formalized)": 331,
     "Written on the Wall II": 31,
-    "arXiv abstracts (not formalized)": 3484,
+    "arXiv abstracts (not formalized)": 3787,
     "arXiv papers": 105
   },
   "programs": [
@@ -76,18 +76,18 @@
       "program": "MathOverflow (not formalized)",
       "slug": "mathoverflow-not-formalized",
       "url": "https://lefttosolve.com/programs/MathOverflow%20%28not%20formalized%29",
-      "total": 36461,
+      "total": 40196,
       "by_kind": {
-        "open": 31846,
-        "known": 3977,
+        "open": 35268,
+        "known": 4450,
         "warmup": 0,
-        "unformalized": 638
+        "unformalized": 478
       },
-      "formalized_in_lean": 35823,
-      "solved": 4364,
+      "formalized_in_lean": 39718,
+      "solved": 4832,
       "solved_by_kind": {
         "open": 396,
-        "known": 3968,
+        "known": 4436,
         "warmup": 0,
         "unformalized": 0
       },
@@ -102,30 +102,31 @@
       ],
       "files": [
         "programs/mathoverflow-not-formalized.part-001.jsonl",
-        "programs/mathoverflow-not-formalized.part-002.jsonl"
+        "programs/mathoverflow-not-formalized.part-002.jsonl",
+        "programs/mathoverflow-not-formalized.part-003.jsonl"
       ]
     },
     {
       "program": "OEIS conjectures (not formalized)",
       "slug": "oeis-conjectures-not-formalized",
       "url": "https://lefttosolve.com/programs/OEIS%20conjectures%20%28not%20formalized%29",
-      "total": 18925,
+      "total": 19756,
       "by_kind": {
-        "open": 13755,
-        "known": 5170,
+        "open": 14413,
+        "known": 5343,
         "warmup": 0,
         "unformalized": 0
       },
-      "formalized_in_lean": 18925,
-      "solved": 8321,
+      "formalized_in_lean": 19756,
+      "solved": 8470,
       "solved_by_kind": {
         "open": 3166,
-        "known": 5155,
+        "known": 5304,
         "warmup": 0,
         "unformalized": 0
       },
       "with_prize": 0,
-      "mean_difficulty": 43.39,
+      "mean_difficulty": 43.36,
       "top_fields": [
         "Number Theory",
         "Combinatorics",
@@ -141,18 +142,18 @@
       "program": "arXiv abstracts (not formalized)",
       "slug": "arxiv-abstracts-not-formalized",
       "url": "https://lefttosolve.com/programs/arXiv%20abstracts%20%28not%20formalized%29",
-      "total": 3484,
+      "total": 3787,
       "by_kind": {
-        "open": 2920,
-        "known": 554,
+        "open": 3203,
+        "known": 582,
         "warmup": 0,
-        "unformalized": 10
+        "unformalized": 2
       },
-      "formalized_in_lean": 3474,
-      "solved": 842,
+      "formalized_in_lean": 3785,
+      "solved": 864,
       "solved_by_kind": {
         "open": 290,
-        "known": 552,
+        "known": 574,
         "warmup": 0,
         "unformalized": 0
       },
@@ -175,16 +176,16 @@
       "url": "https://lefttosolve.com/programs/Erd%C5%91s%20Problems",
       "total": 2068,
       "by_kind": {
-        "open": 711,
-        "known": 1343,
+        "open": 710,
+        "known": 1344,
         "warmup": 14,
         "unformalized": 0
       },
       "formalized_in_lean": 2068,
-      "solved": 1323,
+      "solved": 1326,
       "solved_by_kind": {
         "open": 11,
-        "known": 1298,
+        "known": 1301,
         "warmup": 14,
         "unformalized": 0
       },
@@ -213,10 +214,10 @@
         "unformalized": 0
       },
       "formalized_in_lean": 614,
-      "solved": 265,
+      "solved": 266,
       "solved_by_kind": {
         "open": 2,
-        "known": 258,
+        "known": 259,
         "warmup": 5,
         "unformalized": 0
       },
@@ -239,12 +240,12 @@
       "url": "https://lefttosolve.com/programs/Community%20proposals",
       "total": 504,
       "by_kind": {
-        "open": 482,
+        "open": 485,
         "known": 0,
         "warmup": 0,
-        "unformalized": 22
+        "unformalized": 19
       },
-      "formalized_in_lean": 482,
+      "formalized_in_lean": 485,
       "solved": 1,
       "solved_by_kind": {
         "open": 1,
@@ -298,17 +299,49 @@
       ]
     },
     {
+      "program": "Mathematics Stack Exchange (not formalized)",
+      "slug": "mathematics-stack-exchange-not-formalized",
+      "url": "https://lefttosolve.com/programs/Mathematics%20Stack%20Exchange%20%28not%20formalized%29",
+      "total": 456,
+      "by_kind": {
+        "open": 352,
+        "known": 100,
+        "warmup": 0,
+        "unformalized": 4
+      },
+      "formalized_in_lean": 452,
+      "solved": 112,
+      "solved_by_kind": {
+        "open": 21,
+        "known": 91,
+        "warmup": 0,
+        "unformalized": 0
+      },
+      "with_prize": 0,
+      "mean_difficulty": 53.67,
+      "top_fields": [
+        "Number Theory",
+        "Combinatorics",
+        "Real Functions",
+        "General Algebra",
+        "General Topology"
+      ],
+      "files": [
+        "programs/mathematics-stack-exchange-not-formalized.jsonl"
+      ]
+    },
+    {
       "program": "Computer science (Lean)",
       "slug": "computer-science-lean",
       "url": "https://lefttosolve.com/programs/Computer%20science%20%28Lean%29",
       "total": 455,
       "by_kind": {
-        "open": 443,
+        "open": 452,
         "known": 0,
         "warmup": 0,
-        "unformalized": 12
+        "unformalized": 3
       },
-      "formalized_in_lean": 443,
+      "formalized_in_lean": 452,
       "solved": 0,
       "solved_by_kind": {
         "open": 0,
@@ -330,53 +363,21 @@
       ]
     },
     {
-      "program": "Mathematics Stack Exchange (not formalized)",
-      "slug": "mathematics-stack-exchange-not-formalized",
-      "url": "https://lefttosolve.com/programs/Mathematics%20Stack%20Exchange%20%28not%20formalized%29",
-      "total": 412,
-      "by_kind": {
-        "open": 313,
-        "known": 93,
-        "warmup": 0,
-        "unformalized": 6
-      },
-      "formalized_in_lean": 406,
-      "solved": 107,
-      "solved_by_kind": {
-        "open": 21,
-        "known": 86,
-        "warmup": 0,
-        "unformalized": 0
-      },
-      "with_prize": 0,
-      "mean_difficulty": 53.63,
-      "top_fields": [
-        "Number Theory",
-        "Combinatorics",
-        "Real Functions",
-        "General Algebra",
-        "Geometry"
-      ],
-      "files": [
-        "programs/mathematics-stack-exchange-not-formalized.jsonl"
-      ]
-    },
-    {
       "program": "Wikipedia list (not formalized)",
       "slug": "wikipedia-list-not-formalized",
       "url": "https://lefttosolve.com/programs/Wikipedia%20list%20%28not%20formalized%29",
-      "total": 328,
+      "total": 331,
       "by_kind": {
-        "open": 291,
-        "known": 37,
+        "open": 282,
+        "known": 49,
         "warmup": 0,
         "unformalized": 0
       },
-      "formalized_in_lean": 328,
-      "solved": 34,
+      "formalized_in_lean": 331,
+      "solved": 41,
       "solved_by_kind": {
         "open": 0,
-        "known": 34,
+        "known": 41,
         "warmup": 0,
         "unformalized": 0
       },
@@ -397,28 +398,28 @@
       "program": "Open Problem Garden",
       "slug": "open-problem-garden",
       "url": "https://lefttosolve.com/programs/Open%20Problem%20Garden",
-      "total": 316,
+      "total": 325,
       "by_kind": {
-        "open": 221,
-        "known": 95,
+        "open": 225,
+        "known": 100,
         "warmup": 0,
         "unformalized": 0
       },
-      "formalized_in_lean": 316,
-      "solved": 102,
+      "formalized_in_lean": 325,
+      "solved": 105,
       "solved_by_kind": {
         "open": 12,
-        "known": 90,
+        "known": 93,
         "warmup": 0,
         "unformalized": 0
       },
       "with_prize": 0,
-      "mean_difficulty": 74.01,
+      "mean_difficulty": 73.92,
       "top_fields": [
         "Combinatorics",
         "General Topology",
-        "Geometry",
         "Number Theory",
+        "Geometry",
         "Computer Science"
       ],
       "files": [
@@ -431,16 +432,16 @@
       "url": "https://lefttosolve.com/programs/Green%27s%20100%20Open%20Problems",
       "total": 283,
       "by_kind": {
-        "open": 109,
-        "known": 174,
+        "open": 108,
+        "known": 175,
         "warmup": 0,
         "unformalized": 0
       },
       "formalized_in_lean": 283,
-      "solved": 167,
+      "solved": 168,
       "solved_by_kind": {
         "open": 0,
-        "known": 167,
+        "known": 168,
         "warmup": 0,
         "unformalized": 0
       },
@@ -493,18 +494,18 @@
       "program": "Erdős Problems (not formalized)",
       "slug": "erdos-problems-not-formalized",
       "url": "https://lefttosolve.com/programs/Erd%C5%91s%20Problems%20%28not%20formalized%29",
-      "total": 115,
+      "total": 120,
       "by_kind": {
-        "open": 73,
-        "known": 42,
+        "open": 71,
+        "known": 49,
         "warmup": 0,
         "unformalized": 0
       },
-      "formalized_in_lean": 115,
-      "solved": 43,
+      "formalized_in_lean": 120,
+      "solved": 50,
       "solved_by_kind": {
         "open": 1,
-        "known": 42,
+        "known": 49,
         "warmup": 0,
         "unformalized": 0
       },
@@ -527,16 +528,16 @@
       "url": "https://lefttosolve.com/programs/arXiv%20papers",
       "total": 105,
       "by_kind": {
-        "open": 36,
-        "known": 66,
+        "open": 35,
+        "known": 67,
         "warmup": 3,
         "unformalized": 0
       },
       "formalized_in_lean": 105,
-      "solved": 67,
+      "solved": 68,
       "solved_by_kind": {
         "open": 2,
-        "known": 62,
+        "known": 63,
         "warmup": 3,
         "unformalized": 0
       },
@@ -621,15 +622,15 @@
       "total": 60,
       "by_kind": {
         "open": 49,
-        "known": 10,
+        "known": 11,
         "warmup": 0,
-        "unformalized": 1
+        "unformalized": 0
       },
-      "formalized_in_lean": 59,
-      "solved": 9,
+      "formalized_in_lean": 60,
+      "solved": 10,
       "solved_by_kind": {
         "open": 0,
-        "known": 9,
+        "known": 10,
         "warmup": 0,
         "unformalized": 0
       },
@@ -658,10 +659,10 @@
         "unformalized": 0
       },
       "formalized_in_lean": 31,
-      "solved": 22,
+      "solved": 23,
       "solved_by_kind": {
         "open": 0,
-        "known": 22,
+        "known": 23,
         "warmup": 0,
         "unformalized": 0
       },
@@ -806,8 +807,8 @@
       "url": "https://lefttosolve.com/programs/AI%20Science%20Tracker%20%28Marcello%20Pichini%29",
       "total": 23,
       "by_kind": {
-        "open": 20,
-        "known": 3,
+        "open": 19,
+        "known": 4,
         "warmup": 0,
         "unformalized": 0
       },
@@ -838,8 +839,8 @@
       "url": "https://lefttosolve.com/programs/MathOverflow",
       "total": 21,
       "by_kind": {
-        "open": 8,
-        "known": 13,
+        "open": 7,
+        "known": 14,
         "warmup": 0,
         "unformalized": 0
       },
@@ -897,6 +898,38 @@
       ]
     },
     {
+      "program": "Literature (not formalized)",
+      "slug": "literature-not-formalized",
+      "url": "https://lefttosolve.com/programs/Literature%20%28not%20formalized%29",
+      "total": 15,
+      "by_kind": {
+        "open": 15,
+        "known": 0,
+        "warmup": 0,
+        "unformalized": 0
+      },
+      "formalized_in_lean": 15,
+      "solved": 0,
+      "solved_by_kind": {
+        "open": 0,
+        "known": 0,
+        "warmup": 0,
+        "unformalized": 0
+      },
+      "with_prize": 0,
+      "mean_difficulty": 87.33,
+      "top_fields": [
+        "Combinatorics",
+        "Convex Geometry",
+        "Geometry of Numbers",
+        "Group Theory",
+        "Algebraic Geometry"
+      ],
+      "files": [
+        "programs/literature-not-formalized.jsonl"
+      ]
+    },
+    {
       "program": "Related to the Millennium Prize problems",
       "slug": "related-to-the-millennium-prize-problems",
       "url": "https://lefttosolve.com/programs/Related%20to%20the%20Millennium%20Prize%20problems",
@@ -926,38 +959,6 @@
       ],
       "files": [
         "programs/related-to-the-millennium-prize-problems.jsonl"
-      ]
-    },
-    {
-      "program": "Literature (not formalized)",
-      "slug": "literature-not-formalized",
-      "url": "https://lefttosolve.com/programs/Literature%20%28not%20formalized%29",
-      "total": 14,
-      "by_kind": {
-        "open": 14,
-        "known": 0,
-        "warmup": 0,
-        "unformalized": 0
-      },
-      "formalized_in_lean": 14,
-      "solved": 0,
-      "solved_by_kind": {
-        "open": 0,
-        "known": 0,
-        "warmup": 0,
-        "unformalized": 0
-      },
-      "with_prize": 0,
-      "mean_difficulty": 87.14,
-      "top_fields": [
-        "Combinatorics",
-        "Convex Geometry",
-        "Geometry of Numbers",
-        "Group Theory",
-        "Algebraic Geometry"
-      ],
-      "files": [
-        "programs/literature-not-formalized.jsonl"
       ]
     },
     {
